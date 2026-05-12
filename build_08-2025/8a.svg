@@ -1,0 +1,63 @@
+<svg version="1.1" width="210mm" height="297mm" viewBox="0 0 210 297" xmlns="http://www.w3.org/2000/svg">
+
+            <style>
+            text { font-family: 'Cantarell'; }
+            .year { font-size: 18px; font-weight: 900; }
+            .title, .artist, .footer { font-size: 5.2px; font-weight: 400; }
+            .title { font-style: italic; }
+            rect, line { stroke: black; stroke-width: 0.2; }
+            </style>
+            
+<line x1="12.0" y1="7.0" x2="12.0" y2="11.0" /><line x1="12.0" y1="261.0" x2="12.0" y2="265.0" />
+<line x1="74.0" y1="7.0" x2="74.0" y2="11.0" /><line x1="74.0" y1="261.0" x2="74.0" y2="265.0" />
+<line x1="136.0" y1="7.0" x2="136.0" y2="11.0" /><line x1="136.0" y1="261.0" x2="136.0" y2="265.0" />
+<line x1="198.0" y1="7.0" x2="198.0" y2="11.0" /><line x1="198.0" y1="261.0" x2="198.0" y2="265.0" />
+<line x1="7.0" y1="12.0" x2="11.0" y2="12.0" /><line x1="199.0" y1="12.0" x2="203.0" y2="12.0" />
+<line x1="7.0" y1="74.0" x2="11.0" y2="74.0" /><line x1="199.0" y1="74.0" x2="203.0" y2="74.0" />
+<line x1="7.0" y1="136.0" x2="11.0" y2="136.0" /><line x1="199.0" y1="136.0" x2="203.0" y2="136.0" />
+<line x1="7.0" y1="198.0" x2="11.0" y2="198.0" /><line x1="199.0" y1="198.0" x2="203.0" y2="198.0" />
+<line x1="7.0" y1="260.0" x2="11.0" y2="260.0" /><line x1="199.0" y1="260.0" x2="203.0" y2="260.0" />
+<text x="43.0" y="49.5" text-anchor="middle" class="year">1996</text>
+<text x="43.0" y="27.0" text-anchor="middle" class="artist">Die Filue</text>
+<text x="43.0" y="64.0" text-anchor="middle" class="title">10 Liter Kölsch</text>
+<text x="105.0" y="49.5" text-anchor="middle" class="year">1996</text>
+<text x="105.0" y="27.0" text-anchor="middle" class="artist">Höhner</text>
+<text x="105.0" y="64.0" text-anchor="middle" class="title">Lust auf Leben</text>
+<text x="167.0" y="49.5" text-anchor="middle" class="year">1997</text>
+<text x="167.0" y="27.0" text-anchor="middle" class="artist">Höhner</text>
+<text x="167.0" y="61.0" text-anchor="middle" class="title">Die Karawane zieht weiter...</text>
+<text x="167.0" y="67.0" text-anchor="middle" class="title">dä Sultan hät Doosch!</text>
+<text x="43.0" y="111.5" text-anchor="middle" class="year">1997</text>
+<text x="43.0" y="89.0" text-anchor="middle" class="artist">Bläck Fööss</text>
+<text x="43.0" y="126.0" text-anchor="middle" class="title">Polterovend</text>
+<text x="105.0" y="111.5" text-anchor="middle" class="year">1998</text>
+<text x="105.0" y="89.0" text-anchor="middle" class="artist">Höhner</text>
+<text x="105.0" y="123.0" text-anchor="middle" class="title">Jetzt geht&#x27;s los</text>
+<text x="105.0" y="129.0" text-anchor="middle" class="title">- Jahrmarkt-Mix</text>
+<text x="167.0" y="111.5" text-anchor="middle" class="year">1998</text>
+<text x="167.0" y="89.0" text-anchor="middle" class="artist">Höhner</text>
+<text x="167.0" y="123.0" text-anchor="middle" class="title">Mer stonn zo dir, FC Kölle</text>
+<text x="167.0" y="129.0" text-anchor="middle" class="title">- Hymne auf den 1. FC Köln</text>
+<text x="43.0" y="173.5" text-anchor="middle" class="year">1999</text>
+<text x="43.0" y="151.0" text-anchor="middle" class="artist">Blom un Blömcher</text>
+<text x="43.0" y="188.0" text-anchor="middle" class="title">Wat es en Stadt</text>
+<text x="105.0" y="173.5" text-anchor="middle" class="year">2000</text>
+<text x="105.0" y="151.0" text-anchor="middle" class="artist">Paveier</text>
+<text x="105.0" y="188.0" text-anchor="middle" class="title">Bütz mich hück Naach</text>
+<text x="167.0" y="173.5" text-anchor="middle" class="year">2000</text>
+<text x="167.0" y="151.0" text-anchor="middle" class="artist">Paveier</text>
+<text x="167.0" y="185.0" text-anchor="middle" class="title">Mir sin Kölsche</text>
+<text x="167.0" y="191.0" text-anchor="middle" class="title">us Kölle am Rhing</text>
+<text x="43.0" y="235.5" text-anchor="middle" class="year">2000</text>
+<text x="43.0" y="213.0" text-anchor="middle" class="artist">Brings</text>
+<text x="43.0" y="247.0" text-anchor="middle" class="title">Superjeilezick -</text>
+<text x="43.0" y="253.0" text-anchor="middle" class="title">Original Version</text>
+<text x="105.0" y="235.5" text-anchor="middle" class="year">2001</text>
+<text x="105.0" y="213.0" text-anchor="middle" class="artist">Höhner</text>
+<text x="105.0" y="247.0" text-anchor="middle" class="title">Dicke Mädchen</text>
+<text x="105.0" y="253.0" text-anchor="middle" class="title">haben schöne Namen</text>
+<text x="167.0" y="235.5" text-anchor="middle" class="year">2001</text>
+<text x="167.0" y="213.0" text-anchor="middle" class="artist">De Strossefäjer</text>
+<text x="167.0" y="250.0" text-anchor="middle" class="title">Endlich widder Karneval</text>
+<text x="198.0" y="285.0" text-anchor="end" class="footer">8a</text>
+</svg>

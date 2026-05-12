@@ -1,0 +1,63 @@
+<svg version="1.1" width="210mm" height="297mm" viewBox="0 0 210 297" xmlns="http://www.w3.org/2000/svg">
+
+            <style>
+            text { font-family: 'Cantarell'; }
+            .year { font-size: 18px; font-weight: 900; }
+            .title, .artist, .footer { font-size: 5.2px; font-weight: 400; }
+            .title { font-style: italic; }
+            rect, line { stroke: black; stroke-width: 0.2; }
+            </style>
+            
+<line x1="12.0" y1="7.0" x2="12.0" y2="11.0" /><line x1="12.0" y1="261.0" x2="12.0" y2="265.0" />
+<line x1="74.0" y1="7.0" x2="74.0" y2="11.0" /><line x1="74.0" y1="261.0" x2="74.0" y2="265.0" />
+<line x1="136.0" y1="7.0" x2="136.0" y2="11.0" /><line x1="136.0" y1="261.0" x2="136.0" y2="265.0" />
+<line x1="198.0" y1="7.0" x2="198.0" y2="11.0" /><line x1="198.0" y1="261.0" x2="198.0" y2="265.0" />
+<line x1="7.0" y1="12.0" x2="11.0" y2="12.0" /><line x1="199.0" y1="12.0" x2="203.0" y2="12.0" />
+<line x1="7.0" y1="74.0" x2="11.0" y2="74.0" /><line x1="199.0" y1="74.0" x2="203.0" y2="74.0" />
+<line x1="7.0" y1="136.0" x2="11.0" y2="136.0" /><line x1="199.0" y1="136.0" x2="203.0" y2="136.0" />
+<line x1="7.0" y1="198.0" x2="11.0" y2="198.0" /><line x1="199.0" y1="198.0" x2="203.0" y2="198.0" />
+<line x1="7.0" y1="260.0" x2="11.0" y2="260.0" /><line x1="199.0" y1="260.0" x2="203.0" y2="260.0" />
+<text x="43.0" y="49.5" text-anchor="middle" class="year">2001</text>
+<text x="43.0" y="27.0" text-anchor="middle" class="artist">Bernd Stelter</text>
+<text x="43.0" y="61.0" text-anchor="middle" class="title">Ich hab&#x27; 3 Haare</text>
+<text x="43.0" y="67.0" text-anchor="middle" class="title">auf der Brust</text>
+<text x="105.0" y="49.5" text-anchor="middle" class="year">2001</text>
+<text x="105.0" y="27.0" text-anchor="middle" class="artist">Colör</text>
+<text x="105.0" y="61.0" text-anchor="middle" class="title">Männerstrip im Waschsalon</text>
+<text x="105.0" y="67.0" text-anchor="middle" class="title">(Rama Lama Ding Dong)</text>
+<text x="167.0" y="49.5" text-anchor="middle" class="year">2002</text>
+<text x="167.0" y="27.0" text-anchor="middle" class="artist">Bläck Fööss</text>
+<text x="167.0" y="64.0" text-anchor="middle" class="title">Du - bes die Stadt</text>
+<text x="43.0" y="111.5" text-anchor="middle" class="year">2002</text>
+<text x="43.0" y="89.0" text-anchor="middle" class="artist">Boore</text>
+<text x="43.0" y="126.0" text-anchor="middle" class="title">Rut sin de Ruse</text>
+<text x="105.0" y="111.5" text-anchor="middle" class="year">2003</text>
+<text x="105.0" y="89.0" text-anchor="middle" class="artist">Räuber</text>
+<text x="105.0" y="126.0" text-anchor="middle" class="title">Die Rose</text>
+<text x="167.0" y="111.5" text-anchor="middle" class="year">2004</text>
+<text x="167.0" y="89.0" text-anchor="middle" class="artist">BB Jürgen</text>
+<text x="167.0" y="123.0" text-anchor="middle" class="title">Heute fährt die 18</text>
+<text x="167.0" y="129.0" text-anchor="middle" class="title">bis nach Istanbul</text>
+<text x="43.0" y="173.5" text-anchor="middle" class="year">2004</text>
+<text x="43.0" y="151.0" text-anchor="middle" class="artist">Bernd Stelter</text>
+<text x="43.0" y="188.0" text-anchor="middle" class="title">Mahatma</text>
+<text x="105.0" y="173.5" text-anchor="middle" class="year">2004</text>
+<text x="105.0" y="151.0" text-anchor="middle" class="artist">Brings</text>
+<text x="105.0" y="185.0" text-anchor="middle" class="title">Su lang mer noch am</text>
+<text x="105.0" y="191.0" text-anchor="middle" class="title">Lääve sin - Radio Version</text>
+<text x="167.0" y="173.5" text-anchor="middle" class="year">2005</text>
+<text x="167.0" y="151.0" text-anchor="middle" class="artist">Höhner</text>
+<text x="167.0" y="185.0" text-anchor="middle" class="title">Ohne dich</text>
+<text x="167.0" y="191.0" text-anchor="middle" class="title">geht es nicht!</text>
+<text x="43.0" y="235.5" text-anchor="middle" class="year">2006</text>
+<text x="43.0" y="213.0" text-anchor="middle" class="artist">Bläck Fööss</text>
+<text x="43.0" y="250.0" text-anchor="middle" class="title">Am Bickendorfer Büdche</text>
+<text x="105.0" y="235.5" text-anchor="middle" class="year">2006</text>
+<text x="105.0" y="213.0" text-anchor="middle" class="artist">Stefan Knittler</text>
+<text x="105.0" y="250.0" text-anchor="middle" class="title">Kumm loss mer singe</text>
+<text x="167.0" y="235.5" text-anchor="middle" class="year">2006</text>
+<text x="167.0" y="213.0" text-anchor="middle" class="artist">Bläck Fööss</text>
+<text x="167.0" y="247.0" text-anchor="middle" class="title">Mir sin die</text>
+<text x="167.0" y="253.0" text-anchor="middle" class="title">Weltmeister vum Rhing</text>
+<text x="198.0" y="285.0" text-anchor="end" class="footer">9a</text>
+</svg>

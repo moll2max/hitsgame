@@ -1,0 +1,67 @@
+<svg version="1.1" width="210mm" height="297mm" viewBox="0 0 210 297" xmlns="http://www.w3.org/2000/svg">
+
+            <style>
+            text { font-family: 'Cantarell'; }
+            .year { font-size: 18px; font-weight: 900; }
+            .title, .artist, .footer { font-size: 5.2px; font-weight: 400; }
+            .title { font-style: italic; }
+            rect, line { stroke: black; stroke-width: 0.2; }
+            </style>
+            
+<line x1="12.0" y1="7.0" x2="12.0" y2="11.0" /><line x1="12.0" y1="261.0" x2="12.0" y2="265.0" />
+<line x1="74.0" y1="7.0" x2="74.0" y2="11.0" /><line x1="74.0" y1="261.0" x2="74.0" y2="265.0" />
+<line x1="136.0" y1="7.0" x2="136.0" y2="11.0" /><line x1="136.0" y1="261.0" x2="136.0" y2="265.0" />
+<line x1="198.0" y1="7.0" x2="198.0" y2="11.0" /><line x1="198.0" y1="261.0" x2="198.0" y2="265.0" />
+<line x1="7.0" y1="12.0" x2="11.0" y2="12.0" /><line x1="199.0" y1="12.0" x2="203.0" y2="12.0" />
+<line x1="7.0" y1="74.0" x2="11.0" y2="74.0" /><line x1="199.0" y1="74.0" x2="203.0" y2="74.0" />
+<line x1="7.0" y1="136.0" x2="11.0" y2="136.0" /><line x1="199.0" y1="136.0" x2="203.0" y2="136.0" />
+<line x1="7.0" y1="198.0" x2="11.0" y2="198.0" /><line x1="199.0" y1="198.0" x2="203.0" y2="198.0" />
+<line x1="7.0" y1="260.0" x2="11.0" y2="260.0" /><line x1="199.0" y1="260.0" x2="203.0" y2="260.0" />
+<text x="43.0" y="49.5" text-anchor="middle" class="year">1950</text>
+<text x="43.0" y="27.0" text-anchor="middle" class="artist">Willy Schneider</text>
+<text x="43.0" y="61.0" text-anchor="middle" class="title">Wenn das Wasser im</text>
+<text x="43.0" y="67.0" text-anchor="middle" class="title">Rhein goldner Wein wär</text>
+<text x="105.0" y="49.5" text-anchor="middle" class="year">1951</text>
+<text x="105.0" y="27.0" text-anchor="middle" class="artist">Dietmar Kivel</text>
+<text x="105.0" y="61.0" text-anchor="middle" class="title">Du Darfst Mich Lieben</text>
+<text x="105.0" y="67.0" text-anchor="middle" class="title">Für Drei Tolle Tage</text>
+<text x="167.0" y="49.5" text-anchor="middle" class="year">1952</text>
+<text x="167.0" y="27.0" text-anchor="middle" class="artist">Toni Steingass</text>
+<text x="167.0" y="61.0" text-anchor="middle" class="title">De Hauptsach es</text>
+<text x="167.0" y="67.0" text-anchor="middle" class="title">et Hätz es good</text>
+<text x="43.0" y="111.5" text-anchor="middle" class="year">1952</text>
+<text x="43.0" y="89.0" text-anchor="middle" class="artist">De vier Botze</text>
+<text x="43.0" y="126.0" text-anchor="middle" class="title">Der Knallkopp</text>
+<text x="105.0" y="111.5" text-anchor="middle" class="year">1952</text>
+<text x="105.0" y="89.0" text-anchor="middle" class="artist">Eilemann Trio</text>
+<text x="105.0" y="126.0" text-anchor="middle" class="title">Etz kütt et rut</text>
+<text x="167.0" y="111.5" text-anchor="middle" class="year">1953</text>
+<text x="167.0" y="89.0" text-anchor="middle" class="artist">Jupp Schmitz</text>
+<text x="167.0" y="123.0" text-anchor="middle" class="title">Am Aschermittwoch</text>
+<text x="167.0" y="129.0" text-anchor="middle" class="title">ist alles vorbei</text>
+<text x="43.0" y="173.5" text-anchor="middle" class="year">1953</text>
+<text x="43.0" y="151.0" text-anchor="middle" class="artist">Jupp Schmitz</text>
+<text x="43.0" y="185.0" text-anchor="middle" class="title">Wir kommen alle</text>
+<text x="43.0" y="191.0" text-anchor="middle" class="title">in den Himmel</text>
+<text x="105.0" y="173.5" text-anchor="middle" class="year">1954</text>
+<text x="105.0" y="151.0" text-anchor="middle" class="artist">Karl Berbuer</text>
+<text x="105.0" y="185.0" text-anchor="middle" class="title">Camping Leed (Da</text>
+<text x="105.0" y="191.0" text-anchor="middle" class="title">laachst dich kapott)</text>
+<text x="167.0" y="173.5" text-anchor="middle" class="year">1954</text>
+<text x="167.0" y="148.0" text-anchor="middle" class="artist">Das Steingass-Terzett,</text>
+<text x="167.0" y="154.0" text-anchor="middle" class="artist">Jupp Schlösser</text>
+<text x="167.0" y="185.0" text-anchor="middle" class="title">Dat Glockespill</text>
+<text x="167.0" y="191.0" text-anchor="middle" class="title">vom Rothuusturm</text>
+<text x="43.0" y="235.5" text-anchor="middle" class="year">1954</text>
+<text x="43.0" y="213.0" text-anchor="middle" class="artist">Jupp Schmitz</text>
+<text x="43.0" y="247.0" text-anchor="middle" class="title">Ich fahr&#x27; mit</text>
+<text x="43.0" y="253.0" text-anchor="middle" class="title">meiner Lisa</text>
+<text x="105.0" y="235.5" text-anchor="middle" class="year">1955</text>
+<text x="105.0" y="213.0" text-anchor="middle" class="artist">Jupp Schmitz</text>
+<text x="105.0" y="250.0" text-anchor="middle" class="title">Es war im Zillertal</text>
+<text x="167.0" y="235.5" text-anchor="middle" class="year">1955</text>
+<text x="167.0" y="213.0" text-anchor="middle" class="artist">Toni Steingass</text>
+<text x="167.0" y="247.0" text-anchor="middle" class="title">Der Raderbergerboorebürgerspillverei</text>
+<text x="167.0" y="253.0" text-anchor="middle" class="title"></text>
+<text x="198.0" y="285.0" text-anchor="end" class="footer">3a</text>
+</svg>

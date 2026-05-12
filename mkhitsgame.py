@@ -15,6 +15,9 @@ import os.path
 import subprocess
 import sys
 import tomllib
+import hashlib
+import shutil
+import json
 
 import qrcode  # type: ignore
 
@@ -24,16 +27,60 @@ from collections import Counter
 from qrcode.image.svg import SvgPathImage  # type: ignore
 
 
-def metaflac_get_tags(fname: str) -> Tuple[str, Dict[str, str]]:
+PAGE_WIDTH_MM = 210.0
+PAGE_HEIGHT_MM = 297.0
+CARD_SIDE_MM = 62.0
+CARD_RADIUS_MM = 4.0
+CARD_INSET_MM = 2.4
+CARD_WIDTH = 3
+CARD_HEIGHT = 4
+FOOTER_MARGIN_MM = 12.0
+TRACK_CACHE_PATH = os.path.join("build", "track_cache.json")
+
+
+def check_tool_availability():
+    """
+    Check if required tools are available.
+    """
+    tools = {
+        'ffprobe': shutil.which('ffprobe'),
+        'ffmpeg': shutil.which('ffmpeg'),
+        'metaflac': shutil.which('metaflac')
+    }
+    
+    missing_tools = [tool for tool, path in tools.items() if path is None]
+    if missing_tools:
+        print(f"Error: The following required tools are not found in PATH: {', '.join(missing_tools)}")
+        print("Please install FFmpeg and FLAC tools and ensure they are in your PATH.")
+        print("For Windows:")
+        print("  - FFmpeg: Download from https://ffmpeg.org/download.html")
+        print("  - FLAC tools: Download from https://xiph.org/flac/download.html")
+        print("  - Or install via chocolatey: choco install ffmpeg flac")
+        print("  - Or install via winget: winget install FFmpeg.FFmpeg && winget install FLAC.FLAC")
+        sys.exit(1)
+    
+    return tools
+
+
+def metaflac_get_tags(fname: str) -> Tuple[str, Dict[str, str], Dict[str, str]]:
     """
     Return the metadata tags (Vorbis comments) from the file. If a tag is
     repeated, only the last value is kept. Returns the audio data md5sum as
     well.
+    Returns: (md5sum, normalized_tags, raw_tags)
     """
-    out = subprocess.check_output(
-        ["metaflac", "--show-md5sum", "--export-tags-to=-", fname],
-        encoding="utf-8",
-    )
+    try:
+        out = subprocess.check_output(
+            ["metaflac", "--show-md5sum", "--export-tags-to=-", fname],
+            encoding="utf-8",
+        )
+    except FileNotFoundError:
+        print(f"Error: metaflac not found. Please install FLAC tools and ensure they are in your PATH.")
+        sys.exit(1)
+    except subprocess.CalledProcessError as e:
+        print(f"Error running metaflac on {fname}: {e}")
+        sys.exit(1)
+        
     lines = out.splitlines()
     md5sum = lines[0]
     if md5sum == "00000000000000000000000000000000":
@@ -41,7 +88,150 @@ def metaflac_get_tags(fname: str) -> Tuple[str, Dict[str, str]]:
         sys.exit(1)
     tags = [line.split("=", maxsplit=1) for line in lines[1:]]
     tags = [t for t in tags if len(t) == 2]
-    return md5sum, {k.upper(): v for k, v in tags}
+    raw_tags = {k: v for k, v in tags}
+    normalized_tags = {k.upper(): v for k, v in tags}
+    return md5sum, normalized_tags, raw_tags
+
+
+def ffprobe_get_tags(fname: str) -> Tuple[str, Dict[str, str], Dict[str, str]]:
+    """
+    Return the metadata tags from MP3 files using ffprobe.
+    Since MP3 files don't have embedded MD5 checksums, we calculate one from the file content.
+    Returns: (md5sum, normalized_tags, raw_tags)
+    """
+    try:
+        # Get metadata using ffprobe
+        out = subprocess.check_output([
+            "ffprobe", "-v", "quiet", "-print_format", "json", "-show_format", fname
+        ], encoding="utf-8", stderr=subprocess.DEVNULL)
+    except FileNotFoundError:
+        print(f"Error: ffprobe not found. Please install FFmpeg and ensure it's in your PATH.")
+        sys.exit(1)
+    except subprocess.CalledProcessError as e:
+        print(f"Error running ffprobe on {fname}: {e}")
+        sys.exit(1)
+    
+    import json
+    try:
+        data = json.loads(out)
+    except json.JSONDecodeError:
+        print(f"Error: Invalid JSON output from ffprobe for {fname}")
+        sys.exit(1)
+    
+    # Extract tags from the format section
+    format_tags = data.get("format", {}).get("tags", {})
+    
+    # Normalize tag names to uppercase (similar to FLAC Vorbis comments)
+    tags = {}
+    for key, value in format_tags.items():
+        # Handle common MP3 tag variations
+        key_upper = key.upper()
+        if key_upper in ["ARTIST", "TITLE", "DATE", "ORIGINALDATE"]:
+            tags[key_upper] = value
+        elif key_upper == "TPE1":  # ID3v2 artist tag
+            tags["ARTIST"] = value
+        elif key_upper == "TIT2":  # ID3v2 title tag
+            tags["TITLE"] = value
+        elif key_upper == "TDRC":  # ID3v2 recording date
+            tags["DATE"] = value
+        elif key_upper == "TDOR":  # ID3v2 original release date
+            tags["ORIGINALDATE"] = value
+    
+    # Calculate MD5 hash of the file content
+    md5_hash = hashlib.md5()
+    try:
+        with open(fname, "rb") as f:
+            for chunk in iter(lambda: f.read(4096), b""):
+                md5_hash.update(chunk)
+        md5sum = md5_hash.hexdigest()
+    except IOError as e:
+        print(f"Error reading file {fname}: {e}")
+        sys.exit(1)
+    
+    return md5sum, tags, format_tags
+
+
+def get_audio_metadata(fname: str) -> Tuple[str, Dict[str, str], Dict[str, str]]:
+    """
+    Get metadata from audio files. Supports both FLAC and MP3 formats.
+    Returns: (md5sum, normalized_tags, raw_tags)
+    """
+    if fname.lower().endswith('.flac'):
+        return metaflac_get_tags(fname)
+    elif fname.lower().endswith('.mp3'):
+        return ffprobe_get_tags(fname)
+    else:
+        raise ValueError(f"Unsupported file format: {fname}")
+
+
+def get_track_cache_key(fname: str) -> str:
+    return os.path.normcase(os.path.abspath(fname))
+
+
+def get_track_cache_signature(fname: str) -> Dict[str, int]:
+    stat = os.stat(fname)
+    return {
+        "size": stat.st_size,
+        "mtime_ns": stat.st_mtime_ns,
+    }
+
+
+def load_track_cache() -> Dict[str, Dict[str, object]]:
+    try:
+        with open(TRACK_CACHE_PATH, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        if isinstance(data, dict):
+            return data
+    except FileNotFoundError:
+        pass
+    except json.JSONDecodeError:
+        pass
+    return {}
+
+
+def save_track_cache(cache: Dict[str, Dict[str, object]]) -> None:
+    with open(TRACK_CACHE_PATH, "w", encoding="utf-8") as f:
+        json.dump(cache, f, indent=2, sort_keys=True)
+
+
+def get_cached_track(
+    cache: Dict[str, Dict[str, object]], config: Config, fname: str
+) -> Track | None:
+    cache_key = get_track_cache_key(fname)
+    entry = cache.get(cache_key)
+    if not isinstance(entry, dict):
+        return None
+
+    signature = get_track_cache_signature(fname)
+    if entry.get("size") != signature["size"] or entry.get("mtime_ns") != signature["mtime_ns"]:
+        return None
+
+    try:
+        md5sum = str(entry["md5sum"])
+        return Track(
+            int(entry["year"]),
+            fname,
+            str(entry["title"]),
+            str(entry["artist"]),
+            md5sum,
+            config.url_prefix + md5sum + ".mp4",
+        )
+    except (KeyError, TypeError, ValueError):
+        return None
+
+
+def update_track_cache(
+    cache: Dict[str, Dict[str, object]], track: Track
+) -> None:
+    signature = get_track_cache_signature(track.fname)
+    cache[get_track_cache_key(track.fname)] = {
+        "artist": track.artist,
+        "md5sum": track.md5sum,
+        "mtime_ns": signature["mtime_ns"],
+        "size": signature["size"],
+        "title": track.title,
+        "year": track.year,
+    }
 
 
 class Track(NamedTuple):
@@ -53,35 +243,58 @@ class Track(NamedTuple):
     url: str
 
     @staticmethod
-    def load(config: Config, fname: str) -> Track:
+    def load(config: Config, fname: str, cache: Dict[str, Dict[str, object]] | None = None) -> Track:
         """
-        Create a track from an input filename.
+        Create a track from an input filename. Supports both FLAC and MP3.
         """
-        md5sum, tags = metaflac_get_tags(fname)
+        if cache is not None:
+            cached_track = get_cached_track(cache, config, fname)
+            if cached_track is not None:
+                return cached_track
+
+        md5sum, tags, raw_tags = get_audio_metadata(fname)
         title = tags.get("TITLE")
         artist = tags.get("ARTIST")
         date = tags.get("ORIGINALDATE", tags.get("DATE"))
+        
+        def show_available_tags_and_exit(missing_tag: str):
+            print(f"\n{fname}: No {missing_tag} tag present.")
+            print("Available tags in this file:")
+            if raw_tags:
+                for key, value in raw_tags.items():
+                    # Truncate very long values for display
+                    display_value = value if len(value) <= 50 else value[:47] + "..."
+                    print(f"  {key}: {display_value}")
+                print("\nPlease add or fix the metadata tags in your audio file.")
+                print("Common tag mappings:")
+                print("  For ARTIST: use 'ARTIST' or 'TPE1' (for MP3)")
+                print("  For TITLE: use 'TITLE' or 'TIT2' (for MP3)")
+                print("  For DATE: use 'DATE', 'ORIGINALDATE', 'TDRC', or 'TDOR' (for MP3)")
+            else:
+                print("  No metadata tags found in this file.")
+            sys.exit(1)
+        
         if title is None:
-            print(f"{fname}: No TITLE tag present.")
-            sys.exit(1)
+            show_available_tags_and_exit("TITLE")
         if artist is None:
-            print(f"{fname}: No ARTIST tag present.")
-            sys.exit(1)
+            show_available_tags_and_exit("ARTIST")
         if date is None:
-            print(f"{fname}: No ORIGINALDATE or DATE tag present.")
-            sys.exit(1)
+            show_available_tags_and_exit("ORIGINALDATE or DATE")
 
         url = config.url_prefix + md5sum + ".mp4"
         year = int(date[0:4])
 
-        return Track(year, fname, title, artist, md5sum, url)
+        track = Track(year, fname, title, artist, md5sum, url)
+        if cache is not None:
+            update_track_cache(cache, track)
+        return track
 
     def out_fname(self) -> str:
         return self.md5sum + ".mp4"
 
     def encode_to_out(self) -> None:
         """
-        Encode the input flac file to an mp4 file in the output directory,
+        Encode the input audio file (FLAC or MP3) to an mp4 file in the output directory,
         under an unpredictable (but reproducible) name based on the audio
         md5sum. The resulting file has all metadata removed on purpose.
         """
@@ -139,11 +352,25 @@ class Config(NamedTuple):
     # Whether to include crop marks in the output that indicate where to cut.
     crop_marks: bool
 
+    page_gradient_start: str = "#fff2dd"
+    page_gradient_mid: str = "#ffe9ef"
+    page_gradient_end: str = "#dff4ff"
+    qr_page_background: str = "#f7fbff"
+
     @staticmethod
     def load(fname: str) -> Config:
         with open(fname, "rb") as f:
             toml = tomllib.load(f)
-            return Config(**toml)
+            return Config(
+                url_prefix=toml["url_prefix"],
+                font=toml["font"],
+                page_gradient_start=toml.get("page_gradient_start", "#fff2dd"),
+                page_gradient_mid=toml.get("page_gradient_mid", "#ffe9ef"),
+                page_gradient_end=toml.get("page_gradient_end", "#dff4ff"),
+                qr_page_background=toml.get("qr_page_background", "#f7fbff"),
+                grid=toml["grid"],
+                crop_marks=toml["crop_marks"],
+            )
 
 
 def line_break_text(s: str) -> List[str]:
@@ -190,6 +417,54 @@ def render_text_svg(x_mm: float, y_mm: float, s: str, class_: str) -> Iterable[s
         )
 
 
+def page_svg_prefix() -> str:
+    return (
+        f'<svg version="1.1" width="{PAGE_WIDTH_MM}mm" height="{PAGE_HEIGHT_MM}mm" '
+        f'viewBox="0 0 {PAGE_WIDTH_MM} {PAGE_HEIGHT_MM}" '
+        'xmlns="http://www.w3.org/2000/svg">'
+    )
+
+
+def render_page_style(config: Config) -> str:
+    return f"""
+            <defs>
+              <linearGradient id="pageGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="{config.page_gradient_start}" />
+                <stop offset="48%" stop-color="{config.page_gradient_mid}" />
+                <stop offset="100%" stop-color="{config.page_gradient_end}" />
+              </linearGradient>
+            </defs>
+            <style>
+            text {{ font-family: {config.font!r}; fill: #1f2933; }}
+            .cut-line {{ stroke: #2f3e46; stroke-width: 0.2; }}
+            .grid-line {{ stroke: #9aa5ad; stroke-width: 0.16; }}
+            .qr-safe-circle {{ fill: #ffffff; }}
+            .year {{ font-size: 16px; font-weight: 900; fill: #1f2933; }}
+            .artist {{ font-size: 5.2px; font-weight: 700; }}
+            .title {{ font-size: 5.2px; font-weight: 500; font-style: italic; fill: #41525f; }}
+            .footer {{ font-size: 4.2px; font-weight: 700; letter-spacing: 0.7px; fill: #52606d; }}
+            </style>
+            """
+
+
+def render_page_background(parts: List[str], config: Config, mode: Literal["qr"] | Literal["title"]) -> None:
+    fill = config.qr_page_background if mode == "qr" else "url(#pageGlow)"
+    parts.append(
+        f'<rect x="0" y="0" width="{PAGE_WIDTH_MM}" height="{PAGE_HEIGHT_MM}" fill="{fill}" />'
+    )
+
+
+def render_qr_safe_circle(parts: List[str], x_mm: float, y_mm: float, side_mm: float, qr_mm: float) -> None:
+    radius_mm = qr_mm / 2 + 4.2
+    cx_mm = x_mm + side_mm / 2
+    cy_mm = y_mm + side_mm / 2
+    parts.append(f'<circle cx="{cx_mm}" cy="{cy_mm}" r="{radius_mm}" class="qr-safe-circle" />')
+
+
+def build_pdf_command(pdf_inputs: List[str]) -> List[str]:
+    return ["rsvg-convert", "--format=pdf", "--output=build/cards.pdf", *pdf_inputs]
+
+
 class Table(NamedTuple):
     """
     A table of cards laid out on two-sided paper.
@@ -200,11 +475,11 @@ class Table(NamedTuple):
     # Hitster cards are 65mm wide, so on a 210mm wide A4 paper, we can fit
     # 3 columns and still have 7mm margin on both sides. That may be a bit
     # tight but either way, let's do 3 columns.
-    width: int = 3
+    width: int = CARD_WIDTH
 
     # In the 297mm A4 paper, if we put 4 rows of 65mm that leaves 37mm of
     # margin, about 20mm top and bottom.
-    height: int = 4
+    height: int = CARD_HEIGHT
 
     @staticmethod
     def new() -> Table:
@@ -225,58 +500,35 @@ class Table(NamedTuple):
         """
         Render the front of the page as svg. The units are in millimeters.
         """
-        # Size of the page.
-        w_mm = 210
-        h_mm = 297
-        # Size of the cards / table cells. In the Hitster game I have, the
-        # cards have a side length of 65mm. But then fitting the table on A4
-        # paper, it is possible, but the margins get very small to the point
-        # where the crop marks may fall into the non-printable region. So make
-        # the cards slightly smaller so they are safe to print.
-        side_mm = 62
+        side_mm = CARD_SIDE_MM
 
         tw_mm = side_mm * self.width
         th_mm = side_mm * self.height
-        hmargin_mm = (w_mm - tw_mm) / 2
-        vmargin_mm = (h_mm - th_mm) / 2
-        # Align the table top-left with a fixed margin and leave more space at
-        # the bottom, so we can put a page number there.
-        vmargin_mm = hmargin_mm
+        hmargin_mm = (PAGE_WIDTH_MM - tw_mm) / 2
+        available_height_mm = PAGE_HEIGHT_MM - FOOTER_MARGIN_MM
+        vmargin_mm = (available_height_mm - th_mm) / 2
 
         parts: List[str] = []
-        parts.append(
-            '<svg version="1.1" width="210mm" height="297mm" '
-            'viewBox="0 0 210 297" '
-            'xmlns="http://www.w3.org/2000/svg">'
-        )
-        parts.append(
-            f"""
-            <style>
-            text {{ font-family: {config.font!r}; }}
-            .year {{ font-size: 18px; font-weight: 900; }}
-            .title, .artist, .footer {{ font-size: 5.2px; font-weight: 400; }}
-            .title {{ font-style: italic; }}
-            rect, line {{ stroke: black; stroke-width: 0.2; }}
-            </style>
-            """
-        )
+        parts.append(page_svg_prefix())
+        parts.append(render_page_style(config))
+        render_page_background(parts, config, mode)
         if config.grid:
             parts.append(
                 f'<rect x="{hmargin_mm}" y="{vmargin_mm}" '
                 f'width="{tw_mm}" height="{th_mm}" '
-                'fill="transparent" stroke-linejoin="miter"/>'
+                'fill="transparent" class="grid-line" stroke-linejoin="miter"/>'
             )
         for ix in range(0, self.width + 1):
             x_mm = hmargin_mm + ix * side_mm
             if config.grid and ix > 0 and ix <= self.width:
                 parts.append(
                     f'<line x1="{x_mm}" y1="{vmargin_mm}" '
-                    f'x2="{x_mm}" y2="{vmargin_mm + th_mm}" />'
+                    f'x2="{x_mm}" y2="{vmargin_mm + th_mm}" class="grid-line" />'
                 )
             if config.crop_marks:
                 parts.append(
-                    f'<line x1="{x_mm}" y1="{vmargin_mm - 5}" x2="{x_mm}" y2="{vmargin_mm - 1}" />'
-                    f'<line x1="{x_mm}" y1="{vmargin_mm + th_mm + 1}" x2="{x_mm}" y2="{vmargin_mm + th_mm + 5}" />'
+                    f'<line x1="{x_mm}" y1="{vmargin_mm - 5}" x2="{x_mm}" y2="{vmargin_mm - 1}" class="cut-line" />'
+                    f'<line x1="{x_mm}" y1="{vmargin_mm + th_mm + 1}" x2="{x_mm}" y2="{vmargin_mm + th_mm + 5}" class="cut-line" />'
                 )
 
         for iy in range(0, self.height + 1):
@@ -284,12 +536,12 @@ class Table(NamedTuple):
             if config.grid and iy > 0 and iy <= self.height:
                 parts.append(
                     f'<line x1="{hmargin_mm}" y1="{y_mm}" '
-                    f'x2="{hmargin_mm + tw_mm}" y2="{y_mm}" />'
+                    f'x2="{hmargin_mm + tw_mm}" y2="{y_mm}" class="grid-line" />'
                 )
             if config.crop_marks:
                 parts.append(
-                    f'<line x1="{hmargin_mm - 5}" y1="{y_mm}" x2="{hmargin_mm - 1}" y2="{y_mm}" />'
-                    f'<line x1="{hmargin_mm + tw_mm + 1}" y1="{y_mm}" x2="{hmargin_mm + tw_mm + 5}" y2="{y_mm}" />'
+                    f'<line x1="{hmargin_mm - 5}" y1="{y_mm}" x2="{hmargin_mm - 1}" y2="{y_mm}" class="cut-line" />'
+                    f'<line x1="{hmargin_mm + tw_mm + 1}" y1="{y_mm}" x2="{hmargin_mm + tw_mm + 5}" y2="{y_mm}" class="cut-line" />'
                 )
 
         for i, track in enumerate(self.cells):
@@ -298,12 +550,15 @@ class Table(NamedTuple):
                 # when printed double-sided.
                 ix = self.width - 1 - (i % self.width)
                 iy = i // self.width
+                cell_x_mm = hmargin_mm + ix * side_mm
+                cell_y_mm = vmargin_mm + iy * side_mm
                 qr_path, qr_mm = track.qr_svg()
+                render_qr_safe_circle(parts, cell_x_mm, cell_y_mm, side_mm, qr_mm)
                 # I'm lazy so we center the QR codes, we don't resize them. If
                 # the urls get longer, then the QR codes will cover a larger
                 # area of the cards.
-                x_mm = hmargin_mm + ix * side_mm + (side_mm - qr_mm) / 2
-                y_mm = vmargin_mm + iy * side_mm + (side_mm - qr_mm) / 2
+                x_mm = cell_x_mm + (side_mm - qr_mm) / 2
+                y_mm = cell_y_mm + (side_mm - qr_mm) / 2
                 parts.append(f'<g transform="translate({x_mm}, {y_mm})">')
                 parts.append(qr_path)
                 parts.append(f"</g>")
@@ -311,20 +566,22 @@ class Table(NamedTuple):
             if mode == "title":
                 ix = i % self.width
                 iy = i // self.width
-                x_mm = hmargin_mm + (ix + 0.5) * side_mm
-                y_mm = vmargin_mm + (iy + 0.5) * side_mm
+                cell_x_mm = hmargin_mm + ix * side_mm
+                cell_y_mm = vmargin_mm + iy * side_mm
+                x_mm = cell_x_mm + 0.5 * side_mm
+                y_mm = cell_y_mm + 0.5 * side_mm
                 parts.append(
-                    f'<text x="{x_mm}" y="{y_mm + 6.5}" text-anchor="middle" '
+                    f'<text x="{x_mm}" y="{y_mm + 6.8}" text-anchor="middle" '
                     f'class="year">{track.year}</text>'
                 )
-                for part in render_text_svg(x_mm, y_mm - 19, track.artist, "artist"):
+                for part in render_text_svg(x_mm, y_mm - 17, track.artist, "artist"):
                     parts.append(part)
-                for part in render_text_svg(x_mm, y_mm + 18, track.title, "title"):
+                for part in render_text_svg(x_mm, y_mm + 23, track.title, "title"):
                     parts.append(part)
 
         parts.append(
-            f'<text x="{w_mm - hmargin_mm}" y="{h_mm - hmargin_mm}" text-anchor="end" '
-            f'class="footer">{html.escape(page_footer)}</text>'
+            f'<text x="{PAGE_WIDTH_MM - hmargin_mm}" y="{PAGE_HEIGHT_MM - 6.5}" text-anchor="end" '
+            f'class="footer">A4 PRINT READY · {html.escape(page_footer)}</text>'
         )
 
         parts.append("</svg>")
@@ -333,10 +590,14 @@ class Table(NamedTuple):
 
 
 def main() -> None:
+    # Check if all required tools are available
+    check_tool_availability()
+    
     config = Config.load("mkhitsgame.toml")
     os.makedirs("out", exist_ok=True)
     os.makedirs("build", exist_ok=True)
     track_dir = "tracks"
+    track_cache = load_track_cache()
 
     table = Table.new()
     tables: List[Table] = []
@@ -346,10 +607,12 @@ def main() -> None:
     decade_counts: Counter[int] = Counter()
 
     for fname in os.listdir(track_dir):
-        if not fname.endswith(".flac"):
+        # Support both FLAC and MP3 files
+        if not (fname.lower().endswith(".flac") or fname.lower().endswith(".mp3")):
             continue
         fname_full = os.path.join(track_dir, fname)
-        track = Track.load(config, fname_full)
+        print(f"Processing: {fname}")
+        track = Track.load(config, fname_full, track_cache)
         track.encode_to_out()
         tracks.append(track)
 
@@ -393,8 +656,9 @@ def main() -> None:
             f.write(table.render_svg(config, "qr", f"{p}b"))
 
     # Combine the svgs into a single pdf for easy printing.
-    cmd = ["rsvg-convert", "--format=pdf", "--output=build/cards.pdf", *pdf_inputs]
+    cmd = build_pdf_command(pdf_inputs)
     subprocess.check_call(cmd)
+    save_track_cache(track_cache)
 
 
 if __name__ == "__main__":

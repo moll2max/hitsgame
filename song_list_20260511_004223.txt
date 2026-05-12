@@ -1,0 +1,1304 @@
+HITSGAME - PROCESSED SONGS REPORT
+==================================================
+Generated: 2026-05-11 00:42:23
+Total songs: 203
+==================================================
+
+SUMMARY STATISTICS
+--------------------
+Year range: 1907 - 2025
+Most represented year: 2023 (10 songs)
+Total artists: 78
+Most represented artist: Bläck Fööss (18 songs)
+
+DECADE BREAKDOWN
+----------------
+1900s:  1 #
+1910s:  2 ##
+1920s:  3 ###
+1930s: 11 ###########
+1940s:  6 ######
+1950s: 16 ################
+1960s:  8 ########
+1970s: 16 ################
+1980s: 11 ###########
+1990s: 17 #################
+2000s: 27 ###########################
+2010s: 54 ######################################################
+2020s: 31 ###############################
+
+TOP 10 YEARS
+------------
+2023: 10 ##########
+2016:  8 ########
+2024:  8 ########
+2012:  7 #######
+2019:  7 #######
+2022:  7 #######
+2014:  6 ######
+2015:  6 ######
+2018:  6 ######
+2013:  5 #####
+
+TOP 10 ARTISTS
+--------------
+Bläck Fööss                    18 ##################
+Höhner                         15 ###############
+Willi Ostermann                11 ###########
+Miljö                           9 #########
+Jupp Schmitz                    8 ########
+Räuber                          8 ########
+Brings                          8 ########
+Querbeat                        7 #######
+Paveier                         6 ######
+Kasalla                         6 ######
+
+COMPLETE SONG LIST
+==================
+Format: [Year] Artist - Title (UID: filename)
+------------------------------------------------------------
+
+=== 1907 ===
+[1907] Willi Ostermann - Däm Schmitz sing Frau es durchgebrannt
+     UID: 4540b1df6c870462b561da2943fec85e
+     File: Kölner Karneval Klassiker - Willi Ostermann - Däm Schmitz sing Frau eß durchgebrannt.mp3
+     URL: https://www.jeckster.net/a/4540b1df6c870462b561da2943fec85e.mp4
+
+
+
+=== 1911 ===
+[1911] Willi Ostermann - Die Wienanz han 'nen Has em Pott
+     UID: 8dbeae3330892998a82801b2e12fb2ec
+     File: Die Wienanz han 'nen Has em Pott.mp3
+     URL: https://www.jeckster.net/a/8dbeae3330892998a82801b2e12fb2ec.mp4
+
+
+
+=== 1913 ===
+[1913] Willi Ostermann - Villa Billa (Jetz hät dat Schmitze Billa)
+     UID: 70c676a28b26e0ede55ab5ee7260268e
+     File: Villa Billa (Jetz hät dat Schmitze Billa).mp3
+     URL: https://www.jeckster.net/a/70c676a28b26e0ede55ab5ee7260268e.mp4
+
+
+
+=== 1929 ===
+[1929] Willi Ostermann - Denn einmal nur im Jahr ist Karneval
+     UID: b472a17514a445f0bf635a70e9e51f6a
+     File: Willi Ostermann - Denn einmal nur im Jahr ist Karneval.mp3
+     URL: https://www.jeckster.net/a/b472a17514a445f0bf635a70e9e51f6a.mp4
+
+[1929] Willi Ostermann - Rheinlandmädel
+     UID: c7848f44dc1e93c352f52dd27ce5bab5
+     File: Rheinlandmädel - Willi Ostermann (1929).mp3
+     URL: https://www.jeckster.net/a/c7848f44dc1e93c352f52dd27ce5bab5.mp4
+
+[1929] Willi Ostermann - Wenn du (noch) eine Schwiegermutter has
+     UID: 5d3bd0c028b5a55e60e26251bbbf9c10
+     File: Wenn du (noch) eine Schwiegermutter hast.mp3
+     URL: https://www.jeckster.net/a/5d3bd0c028b5a55e60e26251bbbf9c10.mp4
+
+
+
+=== 1930 ===
+[1930] Willi Ostermann - Die Mösch
+     UID: ed8427eaae7bb08994afb37c82dce591
+     File: Kölner Karneval Klassiker - Willi Ostermann - Die Mösch.mp3
+     URL: https://www.jeckster.net/a/ed8427eaae7bb08994afb37c82dce591.mp4
+
+[1930] Willi Ostermann - Kut erop! Kut erop! Kut erop!
+     UID: 931fe7d77d60eab17bd78b80c640bff7
+     File: Kölner Karneval Klassiker - Willi Ostermann - Kut erop! Kut erop! Kut erop!.mp3
+     URL: https://www.jeckster.net/a/931fe7d77d60eab17bd78b80c640bff7.mp4
+
+
+
+=== 1931 ===
+[1931] Willi Ostermann - Kölsche Mädcher Künnen bütze
+     UID: b3315c450dcbfae53dd0dfadeb57ccf3
+     File: Kölner Karneval Klassiker - Willi Ostermann - Kölsche Mädcher Künnen bütze.mp3
+     URL: https://www.jeckster.net/a/b3315c450dcbfae53dd0dfadeb57ccf3.mp4
+
+
+
+=== 1933 ===
+[1933] Willi Ostermann - Och wat wor dat fröher schön doch en Colonia
+     UID: 701e3f77b3df78795df29a9904a1e3f4
+     File: Och wat wor dat fröher schön doch en Colonia.mp3
+     URL: https://www.jeckster.net/a/701e3f77b3df78795df29a9904a1e3f4.mp4
+
+
+
+=== 1936 ===
+[1936] Karl Berbuer - Heidewitzka, Herr Kapitän
+     UID: f445058f5c97560219578dae23bc4ac2
+     File: Heidewitzka, Herr Kapitän - Karl Berbuer (1936).mp3
+     URL: https://www.jeckster.net/a/f445058f5c97560219578dae23bc4ac2.mp4
+
+[1936] Willi Ostermann - Heimweh nach Köl
+     UID: f215415229d4cb2b3eff9b7e281c99c3
+     File: Kölner Karneval Klassiker - Willi Ostermann - Heimweh nach Köln.mp3
+     URL: https://www.jeckster.net/a/f215415229d4cb2b3eff9b7e281c99c3.mp4
+
+
+
+=== 1937 ===
+[1937] Willy Schneider - Kornblumenblau
+     UID: 74b281224b3c49d443e164b1456723cf
+     File: Kornblumenblau - Willy Schneider (1937).mp3
+     URL: https://www.jeckster.net/a/74b281224b3c49d443e164b1456723cf.mp4
+
+
+
+=== 1938 ===
+[1938] De vier Botze - Jo die uss dr Spillmannsgass
+     UID: 96b2cbb95eba067146780424f4362db7
+     File: Vier Botze - Jo die uss dr Spillmannsgass.mp3
+     URL: https://www.jeckster.net/a/96b2cbb95eba067146780424f4362db7.mp4
+
+[1938] Jupp Schlösser - Die hinger der Gadinge stonn un spingse
+     UID: c438269af5c3c84a0dd9344cb01a233a
+     File: JUPP SCHLÖSSER - Die hinger der Gadinge stonn un spingse - 1938.mp3
+     URL: https://www.jeckster.net/a/c438269af5c3c84a0dd9344cb01a233a.mp4
+
+[1938] Karl Berbuer - Das kannst du nicht ahnen
+     UID: 8c59df232daf8096182998fa01335a5b
+     File: Das kannst du nicht ahnen - Karl Berbuer (1938).mp3
+     URL: https://www.jeckster.net/a/8c59df232daf8096182998fa01335a5b.mp4
+
+[1938] Willi Breuer - Die Hüs’cher bunt om Aldermaat
+     UID: 41d6bf6cb9a142cc7cb9b98c60d2ee03
+     File: Die Hüs’cher bunt om Aldermaat.mp3
+     URL: https://www.jeckster.net/a/41d6bf6cb9a142cc7cb9b98c60d2ee03.mp4
+
+
+
+=== 1945 ===
+[1945] De vier Botze - En d'r Kayjass Nummero Null
+     UID: 14147adcb41e6fbe5f904848f0766821
+     File: En d'r Kayjass Nummero Null - De vier Botze (1945).mp3
+     URL: https://www.jeckster.net/a/14147adcb41e6fbe5f904848f0766821.mp4
+
+
+
+=== 1948 ===
+[1948] Jean Farina - Am Dom zu Kölle
+     UID: 95c65c2fadc9297bc5fe97a5bf1eeb86
+     File: Am Dom zo Kölle - Jean Farina (1948).mp3
+     URL: https://www.jeckster.net/a/95c65c2fadc9297bc5fe97a5bf1eeb86.mp4
+
+[1948] Jupp Schlösser - Sag ens Blootwoosch
+     UID: af5803eecb69dc37a86e7c859f1ec997
+     File: Sag ens Blootwoosch - Jupp Schlösser (1948).mp3
+     URL: https://www.jeckster.net/a/af5803eecb69dc37a86e7c859f1ec997.mp4
+
+[1948] Karl Berbuer - Wir Sind Die Eingeborenen Von Trizonesien
+     UID: d1cd5c670d4595adcbdf3d35eea67c65
+     File: Wir Sind Die Eingeborenen Von Trizonesien.mp3
+     URL: https://www.jeckster.net/a/d1cd5c670d4595adcbdf3d35eea67c65.mp4
+
+
+
+=== 1949 ===
+[1949] Jupp Schmitz - Et Plöckleed
+     UID: 036b61ff24a9e6dfefe5576f272a2991
+     File: Et Plöckleed - Karl Berbuer (1949).mp3
+     URL: https://www.jeckster.net/a/036b61ff24a9e6dfefe5576f272a2991.mp4
+
+[1949] Jupp Schmitz - Wer soll das  bezahlen
+     UID: 0a1f4ee170f5e4041c4364186b893dab
+     File: Wer soll das  bezahlen_ - Jupp Schmitz (1949).mp3
+     URL: https://www.jeckster.net/a/0a1f4ee170f5e4041c4364186b893dab.mp4
+
+
+
+=== 1950 ===
+[1950] Toni Steingass - Es mer op en Kinddäuf enjelade
+     UID: 3afdb9c107779e1d019fd50606731a22
+     File: Toni Steingass - Es mer op en Kinddäuf enjelade.mp3
+     URL: https://www.jeckster.net/a/3afdb9c107779e1d019fd50606731a22.mp4
+
+[1950] Willy Schneider - Wenn das Wasser im Rhein goldner Wein wär
+     UID: fd53c1f32e2344e41680bdb2b3774428
+     File: Wenn das Wasser im Rhein goldner Wein wär - Willy Schneider (1950).mp3
+     URL: https://www.jeckster.net/a/fd53c1f32e2344e41680bdb2b3774428.mp4
+
+
+
+=== 1951 ===
+[1951] Dietmar Kivel - Du Darfst Mich Lieben Für Drei Tolle Tage
+     UID: 2c05834120650eb82d0897cf74e7d080
+     File: Du Darfst Mich Lieben Für Drei Tolle Tage.mp3
+     URL: https://www.jeckster.net/a/2c05834120650eb82d0897cf74e7d080.mp4
+
+
+
+=== 1952 ===
+[1952] De vier Botze - Der Knallkopp
+     UID: eeccd5140b58b6d8b860623701f3068a
+     File: Der Knallkopp.mp3
+     URL: https://www.jeckster.net/a/eeccd5140b58b6d8b860623701f3068a.mp4
+
+[1952] Eilemann Trio - Etz kütt et rut
+     UID: 31e5c2cea570e5587e0cf4f903c74baa
+     File: Eilemann Trio_ Etz kütt et rut.mp3
+     URL: https://www.jeckster.net/a/31e5c2cea570e5587e0cf4f903c74baa.mp4
+
+[1952] Toni Steingass - De Hauptsach es et Hätz es good
+     UID: 06a45c63930bdc70f77002e590b0001b
+     File: De Hauptsach es et Hätz es good.mp3
+     URL: https://www.jeckster.net/a/06a45c63930bdc70f77002e590b0001b.mp4
+
+
+
+=== 1953 ===
+[1953] Jupp Schmitz - Am Aschermittwoch ist alles vorbei
+     UID: dde9ebe192cf08f6b2925a6c21f405e4
+     File: Am Aschermittwoch ist alles vorbei.mp3
+     URL: https://www.jeckster.net/a/dde9ebe192cf08f6b2925a6c21f405e4.mp4
+
+[1953] Jupp Schmitz - Wir kommen alle in den Himmel
+     UID: e1996cde3793c255c19e26f50516f411
+     File: Wir kommen alle in den Himmel - Jupp Schmitz (1952).mp3
+     URL: https://www.jeckster.net/a/e1996cde3793c255c19e26f50516f411.mp4
+
+
+
+=== 1954 ===
+[1954] Das Steingass-Terzett, Jupp Schlösser - Dat Glockespill vom Rothuusturm
+     UID: 6222b9663d2a9e0d6499fc9aa4497daf
+     File: Dat Glockespill vum Rothuusturm - Jupp Schlösser & Das Steingass-Terzett.mp3
+     URL: https://www.jeckster.net/a/6222b9663d2a9e0d6499fc9aa4497daf.mp4
+
+[1954] Jupp Schmitz - Ich fahr' mit meiner Lisa
+     UID: f1466d4c44a7abe86470e64c7eb448c5
+     File: Ich fahr' mit meiner Lisa.mp3
+     URL: https://www.jeckster.net/a/f1466d4c44a7abe86470e64c7eb448c5.mp4
+
+[1954] Karl Berbuer - Camping Leed (Da laachst dich kapott)
+     UID: c5c902bed32a857895478cc3f51a6207
+     File: Camping Leed (Da laachste dich kapott) - Karl Berbuer (1954).mp3
+     URL: https://www.jeckster.net/a/c5c902bed32a857895478cc3f51a6207.mp4
+
+
+
+=== 1955 ===
+[1955] Jupp Schmitz - Es war im Zillertal
+     UID: 918be603549d49956eade5aaa7bd70a5
+     File: Es war im Zillertal - Jupp Schmitz (1955).mp3
+     URL: https://www.jeckster.net/a/918be603549d49956eade5aaa7bd70a5.mp4
+
+[1955] Toni Steingass - Der Raderbergerboore bürgerspillverein
+     UID: 38aa6b74d38c21edc125b70a4edeee79
+     File: Toni Steingass - Der Raderbergerboorebürgerspillverein.mp3
+     URL: https://www.jeckster.net/a/38aa6b74d38c21edc125b70a4edeee79.mp4
+
+[1955] Toni Steingass - Kölsch dat is uns Muttersprooch
+     UID: 29f609a4b8b1cc375a9f5a60f3621dcc
+     File: Toni Steingass - Kölsch dat is uns Muttersprooch.mp3
+     URL: https://www.jeckster.net/a/29f609a4b8b1cc375a9f5a60f3621dcc.mp4
+
+
+
+=== 1958 ===
+[1958] De vier Botze - Kölsche Mädcher, die sin löstig
+     UID: 1fa809ea64fc245e2358152a017a47e0
+     File: Kölsche Mädcher, die sin löstig - De vier Botze.mp3
+     URL: https://www.jeckster.net/a/1fa809ea64fc245e2358152a017a47e0.mp4
+
+[1958] Jupp Schmitz - Der Schmucke Prinz
+     UID: 10149c1c4ffe34ba9dfc979b7bfa3601
+     File: Der schmucke Prinz - Jupp Schmitz.mp3
+     URL: https://www.jeckster.net/a/10149c1c4ffe34ba9dfc979b7bfa3601.mp4
+
+
+
+=== 1960 ===
+[1960] Harry Steier - Warum ist es am Rhein so schön
+     UID: b5bb97fdc8d2003574a17b9acab2ce53
+     File: Warum ist es am Rhein so schön_ - Sung by Harry Steier.wmv.mp3
+     URL: https://www.jeckster.net/a/b5bb97fdc8d2003574a17b9acab2ce53.mp4
+
+[1960] Karl Schmitz-Grön & Karl Berbuer - Kabeljau-Walzer
+     UID: 49e4c3900497c1c545826e3092f27f2a
+     File: Karl Schmitz-Grön & Karl Berbuer - Kabeljau-Walzer 1960.mp3
+     URL: https://www.jeckster.net/a/49e4c3900497c1c545826e3092f27f2a.mp4
+
+[1960] Trude Herr - Ich will keine Schokolade
+     UID: dc90db3607645d30c753cbf4c40bec6e
+     File: Trude Herr - Ich will keine Schokolade (1959).mp3
+     URL: https://www.jeckster.net/a/dc90db3607645d30c753cbf4c40bec6e.mp4
+
+[1960] Willy Millowitsch - Schnaps, das war sein letztes Wort
+     UID: e2f6ebb617af033d4006de4f00521739
+     File: Willy Millowitsch - Schnaps, das war sein letztes Wort.mp3
+     URL: https://www.jeckster.net/a/e2f6ebb617af033d4006de4f00521739.mp4
+
+
+
+=== 1966 ===
+[1966] Ernst Neger - Humbta-Tätärä
+     UID: 2531d242343fbbe5547ce13d73db2218
+     File: Humbta-Tätärä.mp3
+     URL: https://www.jeckster.net/a/2531d242343fbbe5547ce13d73db2218.mp4
+
+
+
+=== 1969 ===
+[1969] Eilemann Trio - Sie will ja ... nach Sevilla
+     UID: 51db6edadf8fb42117fa41da4053c62b
+     File: Sie will ja..nach Sevilla.mp3
+     URL: https://www.jeckster.net/a/51db6edadf8fb42117fa41da4053c62b.mp4
+
+[1969] Jupp Schmitz - Es ist noch Suppe da
+     UID: 2c3c8c57785c5448b903fd8152d546de
+     File: Jupp Schmitz - Es ist noch Suppe da 1969.mp3
+     URL: https://www.jeckster.net/a/2c3c8c57785c5448b903fd8152d546de.mp4
+
+[1969] Willy Schneider - Man müsste nochmal zwanzig sein
+     UID: 902081088bd3a12c6ddb3b38709a1b88
+     File: Man müsste nochmal zwanzig sein - WILLY SCHNEIDER.mp3
+     URL: https://www.jeckster.net/a/902081088bd3a12c6ddb3b38709a1b88.mp4
+
+
+
+=== 1970 ===
+[1970] Lotti Krekel - Mir schenke der Ahl e paar Blömcher
+     UID: c38ec3aaed1ce88a42722eb8493495dd
+     File: Mir schenke der Ahl e paar Blömcher_2.mp3
+     URL: https://www.jeckster.net/a/c38ec3aaed1ce88a42722eb8493495dd.mp4
+
+[1970] Margit Sponheimer - Am Rosenmontag bin ich geboren
+     UID: 0a68f7413fa30f0b2f8d44d6508573e9
+     File: Am Rosenmontag bin ich geboren.mp3
+     URL: https://www.jeckster.net/a/0a68f7413fa30f0b2f8d44d6508573e9.mp4
+
+
+
+=== 1971 ===
+[1971] Bläck Fööss - Drink doch eine met
+     UID: 279812fa38759badc1c6cfecd3694ac8
+     File: Drink doch eine met.mp3
+     URL: https://www.jeckster.net/a/279812fa38759badc1c6cfecd3694ac8.mp4
+
+[1971] Hans Knipp - Ene Besuch im Zoo
+     UID: fc1ea1874ceee12692a4f3d48c832fff
+     File: Hans Knipp - Ene Besuch im Zoo 1971.mp3
+     URL: https://www.jeckster.net/a/fc1ea1874ceee12692a4f3d48c832fff.mp4
+
+[1971] Karl Berbuer - Agrippina - Agrippinensis
+     UID: 7652e9afcf1770562c467cd5f4e4654f
+     File: Agrippina - Agrippinensis.mp3
+     URL: https://www.jeckster.net/a/7652e9afcf1770562c467cd5f4e4654f.mp4
+
+
+
+=== 1972 ===
+[1972] Marie-Luise Nikuta - Dat ahle Sofa us dr Kösch
+     UID: 4ac2f44fcd1a728faf0b1ba9540cbbca
+     File: Dat ahle Sofa us dr Kösch.mp3
+     URL: https://www.jeckster.net/a/4ac2f44fcd1a728faf0b1ba9540cbbca.mp4
+
+
+
+=== 1973 ===
+[1973] Bläck Fööss - Mer losse d'r Dom en Kölle
+     UID: b0dd7ff6be32d240a4660a7a102d7b36
+     File: Mer losse d'r Dom en Kölle.mp3
+     URL: https://www.jeckster.net/a/b0dd7ff6be32d240a4660a7a102d7b36.mp4
+
+[1973] Trude Herr - Mama, Ich Bin E so Bang
+     UID: 9190731c82b07e7bb9f7d4faaaeaa614
+     File: Mama, Ich Bin E so Bang.mp3
+     URL: https://www.jeckster.net/a/9190731c82b07e7bb9f7d4faaaeaa614.mp4
+
+
+
+=== 1974 ===
+[1974] Bläck Fööss - Do beste fies op et Föttche jefalle
+     UID: 5cfb86d7faa5073a513c08955f64588e
+     File: Do beste fies op et Föttche jefalle.mp3
+     URL: https://www.jeckster.net/a/5cfb86d7faa5073a513c08955f64588e.mp4
+
+[1974] Marie-Luise Nikuta - Wenn de Engelcher Ens Fastelovend Fiere
+     UID: 13f0df988dfae52b7033381fa432310a
+     File: Wenn de Engelcher Ens Fastelovend Fiere.mp3
+     URL: https://www.jeckster.net/a/13f0df988dfae52b7033381fa432310a.mp4
+
+
+
+=== 1975 ===
+[1975] Bläck Fööss - Wenn de Sonn schön schingk
+     UID: 45a3688a76dc55f6de6683ee30cc62ae
+     File: Wenn de Sonn schön schingk.mp3
+     URL: https://www.jeckster.net/a/45a3688a76dc55f6de6683ee30cc62ae.mp4
+
+
+
+=== 1976 ===
+[1976] Bläck Fööss - Ming eetste Fründin
+     UID: 6e0fd77e89bed4e4ccc5d67e3d0e1902
+     File: Ming eetste Fründin.mp3
+     URL: https://www.jeckster.net/a/6e0fd77e89bed4e4ccc5d67e3d0e1902.mp4
+
+
+
+=== 1977 ===
+[1977] Bläck Fööss - In unserem Veedel
+     UID: 41051fef6df193dc02d9706e6ef58a7f
+     File: In unserem Veedel.mp3
+     URL: https://www.jeckster.net/a/41051fef6df193dc02d9706e6ef58a7f.mp4
+
+
+
+=== 1978 ===
+[1978] Bläck Fööss - Kaffeebud
+     UID: 8107b9cd6d9742588837fe0ace571f5c
+     File: Kaffeebud.mp3
+     URL: https://www.jeckster.net/a/8107b9cd6d9742588837fe0ace571f5c.mp4
+
+[1978] Höhner - Blootwoosch, Kölsch un e lecker Mädchen
+     UID: 687b8b9eee69f070953c8fe1332ebaa8
+     File: Blootwoosch, Kölsch un e lecker Mädchen.mp3
+     URL: https://www.jeckster.net/a/687b8b9eee69f070953c8fe1332ebaa8.mp4
+
+
+
+=== 1979 ===
+[1979] Blom un Blömcher - Ob de Hohn bes oder Hahn
+     UID: ddab3d260e7049c312bd56ab66f07c4f
+     File: Ob de Hohn bes oder Hahn.mp3
+     URL: https://www.jeckster.net/a/ddab3d260e7049c312bd56ab66f07c4f.mp4
+
+
+
+=== 1981 ===
+[1981] BAP - Jraaduss
+     UID: 293db3a8c8c2f8324d7fc256f0890afd
+     File: Jraaduss.mp3
+     URL: https://www.jeckster.net/a/293db3a8c8c2f8324d7fc256f0890afd.mp4
+
+
+
+=== 1982 ===
+[1982] Höhner - Dat Hätz vun dr Welt
+     UID: 5f50bdb576f9a683f4ad12325bb41022
+     File: Dat Hätz vun dr Welt.mp3
+     URL: https://www.jeckster.net/a/5f50bdb576f9a683f4ad12325bb41022.mp4
+
+[1982] Klaus & Klaus - Da steht ein Pferd auf'm Flur
+     UID: ef1dc5539d193cf7c2ec8be62e412d18
+     File: Da steht ein Pferd auf'm Flur.mp3
+     URL: https://www.jeckster.net/a/ef1dc5539d193cf7c2ec8be62e412d18.mp4
+
+
+
+=== 1983 ===
+[1983] Bläck Fööss - Dat Wasser vun Kölle
+     UID: bd7f0e7b028ecda627353ed72ecb2ee9
+     File: Dat Wasser vun Kölle.mp3
+     URL: https://www.jeckster.net/a/bd7f0e7b028ecda627353ed72ecb2ee9.mp4
+
+[1983] Bläck Fööss - Polterovend..
+     UID: 853a9a7babf601ddcf7d638c341a6233
+     File: Polterovend...mp3
+     URL: https://www.jeckster.net/a/853a9a7babf601ddcf7d638c341a6233.mp4
+
+[1983] Die 3 Colonias - Bier un 'nen Appelkorn
+     UID: 9e79802c5c9f1d3ed5cb1b4a5e4d4867
+     File: Bier un 'nen Appelkorn.mp3
+     URL: https://www.jeckster.net/a/9e79802c5c9f1d3ed5cb1b4a5e4d4867.mp4
+
+
+
+=== 1988 ===
+[1988] Die 3 Colonias - Es war in Königswinter - Remake 2000
+     UID: c67e3f18c275b60c10f3a98a45c0d83c
+     File: Es war in Königswinter - Remake 2000.mp3
+     URL: https://www.jeckster.net/a/c67e3f18c275b60c10f3a98a45c0d83c.mp4
+
+[1988] Paveier - Buenos Dias Mathias
+     UID: e30571761d2c306ee52fee4ac7369b10
+     File: Buenos Dias Mathias.mp3
+     URL: https://www.jeckster.net/a/e30571761d2c306ee52fee4ac7369b10.mp4
+
+[1988] Willy Millowitsch - Der treue Husar
+     UID: e045824031bbbcfbac7ceb005e0ee3b5
+     File: Der treue Husar.mp3
+     URL: https://www.jeckster.net/a/e045824031bbbcfbac7ceb005e0ee3b5.mp4
+
+
+
+=== 1989 ===
+[1989] Klaus & Klaus - Der Eiermann
+     UID: 4c7721ec57a256c51f1be98916a73583
+     File: Der Eiermann.mp3
+     URL: https://www.jeckster.net/a/4c7721ec57a256c51f1be98916a73583.mp4
+
+[1989] Marita Köllner - Denn mir sin kölsche Mädcher
+     UID: c6de87134e26aadd2c2e7cba814ca25e
+     File: Denn mir sin kölsche Mädcher.mp3
+     URL: https://www.jeckster.net/a/c6de87134e26aadd2c2e7cba814ca25e.mp4
+
+
+
+=== 1990 ===
+[1990] Bläck Fööss - Schötzefess
+     UID: f69ee27bdb594e62290802fa4d3f6017
+     File: Schötzefess.mp3
+     URL: https://www.jeckster.net/a/f69ee27bdb594e62290802fa4d3f6017.mp4
+
+
+
+=== 1991 ===
+[1991] Höhner - Kumm loss mer fiere! - Classic Version
+     UID: ab0fe1e622f54823b74f53cee39e296d
+     File: Kumm loss mer fiere! - Classic Version.mp3
+     URL: https://www.jeckster.net/a/ab0fe1e622f54823b74f53cee39e296d.mp4
+
+
+
+=== 1992 ===
+[1992] Höhner - Hey Kölle - Du bes a Jeföhl
+     UID: 6002c2ce7e2c9ebd2908497aa4d0d131
+     File: Hey Kölle - Du bes a Jeföhl.mp3
+     URL: https://www.jeckster.net/a/6002c2ce7e2c9ebd2908497aa4d0d131.mp4
+
+[1992] L.S.E. - Für Et Hätz Un Jäjen D'r Kopp
+     UID: 309559ca69d4b815f77f4b0599d7cb8d
+     File: Für Et Hätz Un Jäjen D'r Kopp.mp3
+     URL: https://www.jeckster.net/a/309559ca69d4b815f77f4b0599d7cb8d.mp4
+
+[1992] Paveier - Heute brennt mein Iglu
+     UID: 011278e2bd95f9586627fbca5d1facec
+     File: Heute brennt mein Iglu.mp3
+     URL: https://www.jeckster.net/a/011278e2bd95f9586627fbca5d1facec.mp4
+
+
+
+=== 1993 ===
+[1993] Die 3 Colonias - Eimol Prinz zo sin en Kölle am Rhing
+     UID: 3cc76065cea471810f6bb091f57a81ff
+     File: Eimol Prinz zo sin en Kölle am Rhing.mp3
+     URL: https://www.jeckster.net/a/3cc76065cea471810f6bb091f57a81ff.mp4
+
+[1993] Räuber - Denn wenn et Trömmelche jeht
+     UID: 28dfeac9b610d2a3ac36ca78e6ee3f17
+     File: Denn wenn et Trömmelche jeht.mp3
+     URL: https://www.jeckster.net/a/28dfeac9b610d2a3ac36ca78e6ee3f17.mp4
+
+[1993] Räuber - Op dem Maat
+     UID: 8589a7074340eac25b049dc4ba3aa162
+     File: Op dem Maat.mp3
+     URL: https://www.jeckster.net/a/8589a7074340eac25b049dc4ba3aa162.mp4
+
+
+
+=== 1995 ===
+[1995] Räuber - Am Eigelstein es Musik
+     UID: 559a6286604a7ed702213c241aaee86b
+     File: Am Eigelstein es Musik.mp3
+     URL: https://www.jeckster.net/a/559a6286604a7ed702213c241aaee86b.mp4
+
+[1995] Räuber - Kölsche Junge bütze joot
+     UID: 83367268c82a643aebd6aa34613cd887
+     File: Kölsche Junge bütze joot.mp3
+     URL: https://www.jeckster.net/a/83367268c82a643aebd6aa34613cd887.mp4
+
+
+
+=== 1996 ===
+[1996] Die Filue - 10 Liter Kölsch
+     UID: caa855cfc7cad275c40a10b915b5d0d2
+     File: 10 Liter Kölsch.mp3
+     URL: https://www.jeckster.net/a/caa855cfc7cad275c40a10b915b5d0d2.mp4
+
+[1996] Höhner - Lust auf Leben
+     UID: 051f1f3cc4306d7a490db05b585e66c0
+     File: Lust auf Leben.mp3
+     URL: https://www.jeckster.net/a/051f1f3cc4306d7a490db05b585e66c0.mp4
+
+
+
+=== 1997 ===
+[1997] Bläck Fööss - Polterovend
+     UID: cbbcd39c557806fea73762afce64207b
+     File: Polterovend.mp3
+     URL: https://www.jeckster.net/a/cbbcd39c557806fea73762afce64207b.mp4
+
+[1997] Höhner - Die Karawane zieht weiter... dä Sultan hät Doosch!
+     UID: ccc4ec478f2d746a04e7e8aabd639012
+     File: Die Karawane zieht weiter... dä Sultan hät Doosch!.mp3
+     URL: https://www.jeckster.net/a/ccc4ec478f2d746a04e7e8aabd639012.mp4
+
+
+
+=== 1998 ===
+[1998] Höhner - Jetzt geht's los - Jahrmarkt-Mix
+     UID: 77c06736bf3b3bb4a28947b363b6acc2
+     File: Jetzt geht's los - Jahrmarkt-Mix.mp3
+     URL: https://www.jeckster.net/a/77c06736bf3b3bb4a28947b363b6acc2.mp4
+
+[1998] Höhner - Mer stonn zo dir, FC Kölle - Hymne auf den 1. FC Köln
+     UID: 0dd2106dbc2e3aff5617115a51383756
+     File: Mer stonn zo dir, FC Kölle - Hymne auf den 1. FC Köln.mp3
+     URL: https://www.jeckster.net/a/0dd2106dbc2e3aff5617115a51383756.mp4
+
+
+
+=== 1999 ===
+[1999] Blom un Blömcher - Wat es en Stadt
+     UID: d7dba477473099c4128e3c8f4e70ba22
+     File: Wat es en Stadt.mp3
+     URL: https://www.jeckster.net/a/d7dba477473099c4128e3c8f4e70ba22.mp4
+
+
+
+=== 2000 ===
+[2000] Brings - Superjeilezick - Original Version
+     UID: b68b7c8415c9a0ffc1d3c7f3dca7447f
+     File: Superjeilezick - Original Version.mp3
+     URL: https://www.jeckster.net/a/b68b7c8415c9a0ffc1d3c7f3dca7447f.mp4
+
+[2000] Paveier - Bütz mich hück Naach
+     UID: 35b79f719ba7817b834063e7452b5afd
+     File: Bütz mich hück Naach.mp3
+     URL: https://www.jeckster.net/a/35b79f719ba7817b834063e7452b5afd.mp4
+
+[2000] Paveier - Mir sin Kölsche us Kölle am Rhing
+     UID: 7d6558f139004cf21c17ff6cdaa0a190
+     File: Mir sin Kölsche us Kölle am Rhing.mp3
+     URL: https://www.jeckster.net/a/7d6558f139004cf21c17ff6cdaa0a190.mp4
+
+
+
+=== 2001 ===
+[2001] Bernd Stelter - Ich hab' 3 Haare auf der Brust
+     UID: fba84d1a5c2e67e3f7cd87551cea7762
+     File: Ich hab' 3 Haare auf der Brust.mp3
+     URL: https://www.jeckster.net/a/fba84d1a5c2e67e3f7cd87551cea7762.mp4
+
+[2001] Colör - Männerstrip im Waschsalon (Rama Lama Ding Dong)
+     UID: 05bc6c58306877978e28bc3e8fd8782e
+     File: Männerstrip im Waschsalon (Rama Lama Ding Dong).mp3
+     URL: https://www.jeckster.net/a/05bc6c58306877978e28bc3e8fd8782e.mp4
+
+[2001] De Strossefäjer - Endlich widder Karneval
+     UID: 1cca1ac6353ad599831c4b66123073ad
+     File: Endlich widder Karneval.mp3
+     URL: https://www.jeckster.net/a/1cca1ac6353ad599831c4b66123073ad.mp4
+
+[2001] Höhner - Dicke Mädchen haben schöne Namen
+     UID: 4ad8fcc8008f4a448f6b2697cf9a2586
+     File: Dicke Mädchen haben schöne Namen.mp3
+     URL: https://www.jeckster.net/a/4ad8fcc8008f4a448f6b2697cf9a2586.mp4
+
+
+
+=== 2002 ===
+[2002] Bläck Fööss - Du - bes die Stadt
+     UID: 54a94421fce710b715553ef59b161299
+     File: Du - bes die Stadt.mp3
+     URL: https://www.jeckster.net/a/54a94421fce710b715553ef59b161299.mp4
+
+[2002] Boore - Rut sin de Ruse
+     UID: ea0263b272c86ac63c8b67d6a936f8b0
+     File: Rut sin de Ruse.mp3
+     URL: https://www.jeckster.net/a/ea0263b272c86ac63c8b67d6a936f8b0.mp4
+
+
+
+=== 2003 ===
+[2003] Räuber - Die Rose
+     UID: 9b236a09174682440b8c615096b71c10
+     File: Die Rose.mp3
+     URL: https://www.jeckster.net/a/9b236a09174682440b8c615096b71c10.mp4
+
+
+
+=== 2004 ===
+[2004] BB Jürgen - Heute fährt die 18 bis nach Istanbul
+     UID: 10d2e7d8322173ea9c35804c2428aaf6
+     File: Heute fährt die 18 bis nach Istanbul.mp3
+     URL: https://www.jeckster.net/a/10d2e7d8322173ea9c35804c2428aaf6.mp4
+
+[2004] Bernd Stelter - Mahatma
+     UID: f1036b63b391985cf80884994aebde97
+     File: Mahatma.mp3
+     URL: https://www.jeckster.net/a/f1036b63b391985cf80884994aebde97.mp4
+
+[2004] Brings - Su lang mer noch am Lääve sin - Radio Version
+     UID: f8a8895bb7b1a26d6adc02704c5d4c02
+     File: Su lang mer noch am Lääve sin - Radio Version.mp3
+     URL: https://www.jeckster.net/a/f8a8895bb7b1a26d6adc02704c5d4c02.mp4
+
+
+
+=== 2005 ===
+[2005] Höhner - Ohne dich geht es nicht!
+     UID: f7b08a84e406caa3807872f5b23cdf2e
+     File: Ohne dich geht es nicht!.mp3
+     URL: https://www.jeckster.net/a/f7b08a84e406caa3807872f5b23cdf2e.mp4
+
+
+
+=== 2006 ===
+[2006] Bläck Fööss - Am Bickendorfer Büdche
+     UID: ac561f166a6c4dc217badeecb89185b2
+     File: Am Bickendorfer Büdche.mp3
+     URL: https://www.jeckster.net/a/ac561f166a6c4dc217badeecb89185b2.mp4
+
+[2006] Bläck Fööss - Mir sin die Weltmeister vum Rhing
+     UID: 6a753fe68c81d1aa5d412dafd37bddf9
+     File: Mir sin die Weltmeister vum Rhing.mp3
+     URL: https://www.jeckster.net/a/6a753fe68c81d1aa5d412dafd37bddf9.mp4
+
+[2006] Stefan Knittler - Kumm loss mer singe
+     UID: 199fc2757fae0f8d0e4a210fb6ba211f
+     File: Kumm loss mer singe.mp3
+     URL: https://www.jeckster.net/a/199fc2757fae0f8d0e4a210fb6ba211f.mp4
+
+
+
+=== 2007 ===
+[2007] Brings - Riesenkamell
+     UID: b1c34a523a05ce22e063910b4918b280
+     File: Riesenkamell.mp3
+     URL: https://www.jeckster.net/a/b1c34a523a05ce22e063910b4918b280.mp4
+
+[2007] Höhner - Mir kumme mit allemann vorbei (Festpiraten)
+     UID: 89dd1fde8b36ed986e06ac04bf4182d4
+     File: Mir kumme mit allemann vorbei (Festpiraten).mp3
+     URL: https://www.jeckster.net/a/89dd1fde8b36ed986e06ac04bf4182d4.mp4
+
+[2007] Paveier - Schön ist das Leben
+     UID: e3f84933c0c6c8548980a6ab0eefed0e
+     File: Schön ist das Leben.mp3
+     URL: https://www.jeckster.net/a/e3f84933c0c6c8548980a6ab0eefed0e.mp4
+
+[2007] Tommy Engel - Du bes Kölle
+     UID: 869dfd6fe932282548f38c52b73c6d37
+     File: Du bes Kölle.mp3
+     URL: https://www.jeckster.net/a/869dfd6fe932282548f38c52b73c6d37.mp4
+
+
+
+=== 2008 ===
+[2008] Bläck Fööss - Jommer noh Hus
+     UID: a56c3e238af1e7dd990da969074bafee
+     File: Jommer noh Hus.mp3
+     URL: https://www.jeckster.net/a/a56c3e238af1e7dd990da969074bafee.mp4
+
+[2008] Brings - Nur nicht aus Liebe weinen
+     UID: 9f87d66e88a4e1de590b7caac03a4afe
+     File: Nur nicht aus Liebe weinen.mp3
+     URL: https://www.jeckster.net/a/9f87d66e88a4e1de590b7caac03a4afe.mp4
+
+
+
+=== 2009 ===
+[2009] Cölln Girls - Mir sin jung, mir sin frei
+     UID: 5683c4f0deb9beb88f760d5bba191a5b
+     File: Mir sin jung, mir sin frei.mp3
+     URL: https://www.jeckster.net/a/5683c4f0deb9beb88f760d5bba191a5b.mp4
+
+[2009] Hanak - Haifischzahn
+     UID: 8060b34e2af8ba504adf0cb7696f5276
+     File: Haifischzahn.mp3
+     URL: https://www.jeckster.net/a/8060b34e2af8ba504adf0cb7696f5276.mp4
+
+[2009] Höhner - Himmelhoch High
+     UID: 76c4ec00411586021ddd720354f101cf
+     File: Himmelhoch High.mp3
+     URL: https://www.jeckster.net/a/76c4ec00411586021ddd720354f101cf.mp4
+
+[2009] Höhner - Schenk mir dein Herz
+     UID: 24516ac3c5a96c9555df20c8e48375ef
+     File: Schenk mir dein Herz.mp3
+     URL: https://www.jeckster.net/a/24516ac3c5a96c9555df20c8e48375ef.mp4
+
+
+
+=== 2010 ===
+[2010] Brings - Halleluja - Single Version
+     UID: 4c2663bcc6835f69bd841545fbc079fb
+     File: Halleluja - Single Version.mp3
+     URL: https://www.jeckster.net/a/4c2663bcc6835f69bd841545fbc079fb.mp4
+
+[2010] Querbeat - Colonia Tropical - Radio Edit
+     UID: 83d9504cbea6b383976adf420a24f8a7
+     File: Colonia Tropical - Radio Edit.mp3
+     URL: https://www.jeckster.net/a/83d9504cbea6b383976adf420a24f8a7.mp4
+
+
+
+=== 2011 ===
+[2011] Brings - Dat is geil
+     UID: e2ce46a87915983e01d695ecbe2b422a
+     File: Dat is geil.mp3
+     URL: https://www.jeckster.net/a/e2ce46a87915983e01d695ecbe2b422a.mp4
+
+[2011] Domstürmer - Mach dein Ding (Dingeling)
+     UID: 7c7821a6bdbccbc123e4a812c8a758c1
+     File: Mach dein Ding (Dingeling).mp3
+     URL: https://www.jeckster.net/a/7c7821a6bdbccbc123e4a812c8a758c1.mp4
+
+
+
+=== 2012 ===
+[2012] Bläck Fööss - Unsere Stammbaum
+     UID: ed76cb841b1b7838a1a505027855d872
+     File: Unsere Stammbaum.mp3
+     URL: https://www.jeckster.net/a/ed76cb841b1b7838a1a505027855d872.mp4
+
+[2012] Cat Ballou - Et jitt kein Wood
+     UID: ab117d27ff293f42e48898ad76a2b733
+     File: Et jitt kein Wood.mp3
+     URL: https://www.jeckster.net/a/ab117d27ff293f42e48898ad76a2b733.mp4
+
+[2012] Domstürmer - Meine Liebe, Meine Stadt, Mein Verein
+     UID: daf11ccfaaf0bde45d7ece92f68e4d66
+     File: Meine Liebe, Meine Stadt, Mein Verein.mp3
+     URL: https://www.jeckster.net/a/daf11ccfaaf0bde45d7ece92f68e4d66.mp4
+
+[2012] Kasalla - Pirate
+     UID: 14a21f6bba1ad5a3909fddbd52fff557
+     File: Pirate.mp3
+     URL: https://www.jeckster.net/a/14a21f6bba1ad5a3909fddbd52fff557.mp4
+
+[2012] Querbeat - Stonn op un danz - 2016
+     UID: 2d788b42eac85e60fea64e3368eb6597
+     File: Stonn op un danz - 2016.mp3
+     URL: https://www.jeckster.net/a/2d788b42eac85e60fea64e3368eb6597.mp4
+
+[2012] Santiano - Es gibt nur Wasser
+     UID: 443eea69c5a8732e86da22ebfba84ad0
+     File: Es gibt nur Wasser.mp3
+     URL: https://www.jeckster.net/a/443eea69c5a8732e86da22ebfba84ad0.mp4
+
+[2012] Stefan Raab - Ävver et Hätz bliev he in Kölle
+     UID: e5aea5f7e22e870cab758a6e9b737ff6
+     File: Ävver et Hätz bliev he in Kölle.mp3
+     URL: https://www.jeckster.net/a/e5aea5f7e22e870cab758a6e9b737ff6.mp4
+
+
+
+=== 2013 ===
+[2013] Brings - Kölsche Jung
+     UID: 15dc44429cea3ee40521198e85a093b6
+     File: Kölsche Jung.mp3
+     URL: https://www.jeckster.net/a/15dc44429cea3ee40521198e85a093b6.mp4
+
+[2013] Kasalla - Lecker Lecker
+     UID: 662ee0858e28f4084d7960d4487e364b
+     File: Lecker Lecker.mp3
+     URL: https://www.jeckster.net/a/662ee0858e28f4084d7960d4487e364b.mp4
+
+[2013] Klüngelköpp - Jedäuf met 4711
+     UID: af7f91be5c2c8fe855b4f4c047ad44a9
+     File: Jedäuf met 4711.mp3
+     URL: https://www.jeckster.net/a/af7f91be5c2c8fe855b4f4c047ad44a9.mp4
+
+[2013] Klüngelköpp - Stääne
+     UID: 45792884ae8b48b242f818df0c6475af
+     File: Stääne.mp3
+     URL: https://www.jeckster.net/a/45792884ae8b48b242f818df0c6475af.mp4
+
+[2013] Miljö - De Welt noch nit jesinn
+     UID: 7607f2a38f134b5ba7c3f7a130d42097
+     File: De Welt noch nit jesinn.mp3
+     URL: https://www.jeckster.net/a/7607f2a38f134b5ba7c3f7a130d42097.mp4
+
+
+
+=== 2014 ===
+[2014] Brings - Polka, Polka, Polka - Single Version
+     UID: 29659f2863146bb1649864603d4008a2
+     File: Polka, Polka, Polka - Single Version.mp3
+     URL: https://www.jeckster.net/a/29659f2863146bb1649864603d4008a2.mp4
+
+[2014] Die Filue - Wenn et Trömmelche widder spillt
+     UID: 35c41e15f200ee420b7f1137bbef8fae
+     File: Wenn et Trömmelche widder spillt.mp3
+     URL: https://www.jeckster.net/a/35c41e15f200ee420b7f1137bbef8fae.mp4
+
+[2014] Domstürmer - Hollywood
+     UID: 5b8b4a7bb1ef765e43f3ea825e9471be
+     File: Hollywood.mp3
+     URL: https://www.jeckster.net/a/5b8b4a7bb1ef765e43f3ea825e9471be.mp4
+
+[2014] Kasalla - Kumm mer lääve
+     UID: 3ea849b869f0d95eb88f1a70d7cec388
+     File: Kumm mer lääve.mp3
+     URL: https://www.jeckster.net/a/3ea849b869f0d95eb88f1a70d7cec388.mp4
+
+[2014] Kuhl un de Gäng - Ich han dä Millowitsch jesinn
+     UID: a75ae4ae81d90867dca5e7c224a08f84
+     File: Ich han dä Millowitsch jesinn.mp3
+     URL: https://www.jeckster.net/a/a75ae4ae81d90867dca5e7c224a08f84.mp4
+
+[2014] Querbeat - Nie mehr Fastelovend
+     UID: 53f6f93ddd88c12dc73afd72ecc06e86
+     File: Nie mehr Fastelovend.mp3
+     URL: https://www.jeckster.net/a/53f6f93ddd88c12dc73afd72ecc06e86.mp4
+
+
+
+=== 2015 ===
+[2015] Cat Ballou - Immer immer widder
+     UID: 267b2fe715d89a84ad7640bdcb6ee33c
+     File: Immer immer widder.mp3
+     URL: https://www.jeckster.net/a/267b2fe715d89a84ad7640bdcb6ee33c.mp4
+
+[2015] Domstürmer - Ohne Dom ohne Rhing ohne Sunnesching
+     UID: a201c9e847b3ee2fd33229b938cfe658
+     File: Ohne Dom ohne Rhing ohne Sunnesching.mp3
+     URL: https://www.jeckster.net/a/a201c9e847b3ee2fd33229b938cfe658.mp4
+
+[2015] Fiasko - Su sin mir
+     UID: 214513b66e264d0e0c610b44f30fe44d
+     File: Su sin mir.mp3
+     URL: https://www.jeckster.net/a/214513b66e264d0e0c610b44f30fe44d.mp4
+
+[2015] Kasalla - Alle Jläser huh
+     UID: 01b6e0dad4863ef8b0a9e1ef286ab777
+     File: Alle Jläser huh.mp3
+     URL: https://www.jeckster.net/a/01b6e0dad4863ef8b0a9e1ef286ab777.mp4
+
+[2015] Miljö - Su lang die Leechter noch brenne
+     UID: cfe53329867227aec1df29f8301fbe6b
+     File: Su lang die Leechter noch brenne.mp3
+     URL: https://www.jeckster.net/a/cfe53329867227aec1df29f8301fbe6b.mp4
+
+[2015] Paveier - Uns jeiht et joot
+     UID: 90634731e5ce2d4a570cf3496bb30ebc
+     File: Uns jeiht et joot.mp3
+     URL: https://www.jeckster.net/a/90634731e5ce2d4a570cf3496bb30ebc.mp4
+
+
+
+=== 2016 ===
+[2016] Cat Ballou, Mo-Torres ,Lukas Podolski - Liebe deine Stadt - Radio Edit
+     UID: 964b776b11d3805381fde2e4908dacc8
+     File: Liebe deine Stadt - Radio Edit.mp3
+     URL: https://www.jeckster.net/a/964b776b11d3805381fde2e4908dacc8.mp4
+
+[2016] Jux Fidelio - Leev Marie
+     UID: 38f24e601197c4cf71579cb997f9d7ad
+     File: Leev Marie.mp3
+     URL: https://www.jeckster.net/a/38f24e601197c4cf71579cb997f9d7ad.mp4
+
+[2016] Klüngelköpp - Wo die Stääne sin
+     UID: bf36b54a61a7af295414c2bc4aac6723
+     File: Wo die Stääne sin.mp3
+     URL: https://www.jeckster.net/a/bf36b54a61a7af295414c2bc4aac6723.mp4
+
+[2016] Miljö - Wolkeplatz
+     UID: 56975421392601fbea9a78ce9ed61ff4
+     File: Wolkeplatz.mp3
+     URL: https://www.jeckster.net/a/56975421392601fbea9a78ce9ed61ff4.mp4
+
+[2016] Querbeat - Dä Plan
+     UID: 19a4e6f5912a656c0858c44deaa99c92
+     File: Dä Plan.mp3
+     URL: https://www.jeckster.net/a/19a4e6f5912a656c0858c44deaa99c92.mp4
+
+[2016] Querbeat - Tschingderassabum
+     UID: 9e167c0bdece22a9c4937ac582981fd0
+     File: Tschingderassabum.mp3
+     URL: https://www.jeckster.net/a/9e167c0bdece22a9c4937ac582981fd0.mp4
+
+[2016] Rockemarieche, Peggy Sugarhill - Ich han dat Marieche jebütz
+     UID: a44d130f4591b266848abf3b147b62ca
+     File: Ich han dat Marieche jebütz.mp3
+     URL: https://www.jeckster.net/a/a44d130f4591b266848abf3b147b62ca.mp4
+
+[2016] Räuber - Dat es Heimat
+     UID: 868bd57c03577a3e38b45d822ad748a5
+     File: Dat es Heimat.mp3
+     URL: https://www.jeckster.net/a/868bd57c03577a3e38b45d822ad748a5.mp4
+
+
+
+=== 2017 ===
+[2017] Kasalla - Mer sin Eins
+     UID: 7f7012b431277d75b35d55cb8a0e13fa
+     File: Mer sin Eins.mp3
+     URL: https://www.jeckster.net/a/7f7012b431277d75b35d55cb8a0e13fa.mp4
+
+[2017] Lupo - För die Liebe nit
+     UID: d5e71ea29d966712ade3869824505494
+     File: För die Liebe nit.mp3
+     URL: https://www.jeckster.net/a/d5e71ea29d966712ade3869824505494.mp4
+
+[2017] Miljö - Kölsch statt Käsch
+     UID: 198279a784f58cf8f91023985e7391e9
+     File: Kölsch statt Käsch.mp3
+     URL: https://www.jeckster.net/a/198279a784f58cf8f91023985e7391e9.mp4
+
+[2017] Querbeat - Guten Morgen Barbarossaplatz
+     UID: 75ab33f500e592d15c4ca06dc1134487
+     File: Guten Morgen Barbarossaplatz.mp3
+     URL: https://www.jeckster.net/a/75ab33f500e592d15c4ca06dc1134487.mp4
+
+[2017] Räuber - Für die Iwigkeit
+     UID: 0e4ce4e87939b56b7dfb43251af8f789
+     File: Für die Iwigkeit.mp3
+     URL: https://www.jeckster.net/a/0e4ce4e87939b56b7dfb43251af8f789.mp4
+
+
+
+=== 2018 ===
+[2018] BeerBitches - Schwing ming Fott
+     UID: 3e3e38363cce9bf4538d744a19724b7b
+     File: Schwing ming Fott.mp3
+     URL: https://www.jeckster.net/a/3e3e38363cce9bf4538d744a19724b7b.mp4
+
+[2018] Boore - Su oder su
+     UID: 8ef630bfcaf9882c777350eb32773236
+     File: Su oder su.mp3
+     URL: https://www.jeckster.net/a/8ef630bfcaf9882c777350eb32773236.mp4
+
+[2018] Funky Marys - En Woch lang wach - Kölsche Vita Remix
+     UID: c1ba5a76841d60282080e9c4e139c85a
+     File: En Woch lang wach - Kölsche Vita Remix.mp3
+     URL: https://www.jeckster.net/a/c1ba5a76841d60282080e9c4e139c85a.mp4
+
+[2018] Kuhl un de Gäng - Loss mer springe
+     UID: 644c67ec1392fbf26f847ee93894bed7
+     File: Loss mer springe.mp3
+     URL: https://www.jeckster.net/a/644c67ec1392fbf26f847ee93894bed7.mp4
+
+[2018] Miljö - Schöckelpääd
+     UID: 348d7c7f4251b00bd9021d4b928e49e2
+     File: Schöckelpääd.mp3
+     URL: https://www.jeckster.net/a/348d7c7f4251b00bd9021d4b928e49e2.mp4
+
+[2018] Querbeat - Randale & Hurra
+     UID: 6625a35606fa8dfb0b34094927129a8f
+     File: Randale & Hurra.mp3
+     URL: https://www.jeckster.net/a/6625a35606fa8dfb0b34094927129a8f.mp4
+
+
+
+=== 2019 ===
+[2019] AnnenMayKantereit - Tommi
+     UID: ab607754b704ab297f2b24b2754ef437
+     File: Tommi.mp3
+     URL: https://www.jeckster.net/a/ab607754b704ab297f2b24b2754ef437.mp4
+
+[2019] Eldorado - Verlieb' Dich nie (Thekenmädche)
+     UID: 76e8ae7e9a725cf79a357bee5eac3b79
+     File: Verlieb' Dich nie (Thekenmädche).mp3
+     URL: https://www.jeckster.net/a/76e8ae7e9a725cf79a357bee5eac3b79.mp4
+
+[2019] Fiasko - Immer wenn et Naach weed
+     UID: 6c8ec63a4d74a92823d11dccfcc72e60
+     File: Immer wenn et Naach weed.mp3
+     URL: https://www.jeckster.net/a/6c8ec63a4d74a92823d11dccfcc72e60.mp4
+
+[2019] Kasalla - Pommes un Champagner
+     UID: 5a6d44212f66b02d3e1d382d3f9c08a5
+     File: Pommes un Champagner.mp3
+     URL: https://www.jeckster.net/a/5a6d44212f66b02d3e1d382d3f9c08a5.mp4
+
+[2019] Klüngelköpp - Immer widder dun
+     UID: ec699bb5af552352fd968680f05d1a05
+     File: Immer widder dun.mp3
+     URL: https://www.jeckster.net/a/ec699bb5af552352fd968680f05d1a05.mp4
+
+[2019] Max Biermann - Et Mettina us Mettmann
+     UID: 3e8824b60eb4a6b850f945344c32ede5
+     File: Et Mettina us Mettmann.mp3
+     URL: https://www.jeckster.net/a/3e8824b60eb4a6b850f945344c32ede5.mp4
+
+[2019] Miljö - Null oder Hundert
+     UID: 7a4575189fca0fb4cfc6b7e79b5531ca
+     File: Null oder Hundert.mp3
+     URL: https://www.jeckster.net/a/7a4575189fca0fb4cfc6b7e79b5531ca.mp4
+
+
+
+=== 2020 ===
+[2020] Bläck Fööss - Die nächste Rund
+     UID: 534cc86ccf7209113a82b823c0cc149e
+     File: Die nächste Rund.mp3
+     URL: https://www.jeckster.net/a/534cc86ccf7209113a82b823c0cc149e.mp4
+
+[2020] Torben Klein - Südstadtmädche
+     UID: dbd56364a352d39e5d60dae8e1a641c5
+     File: Südstadtmädche.mp3
+     URL: https://www.jeckster.net/a/dbd56364a352d39e5d60dae8e1a641c5.mp4
+
+
+
+=== 2021 ===
+[2021] Funky Marys - Marie Marie
+     UID: 375401720099ff75cc7d8f1b2b56e389
+     File: Marie Marie.mp3
+     URL: https://www.jeckster.net/a/375401720099ff75cc7d8f1b2b56e389.mp4
+
+[2021] Höhner - Die schönste Stroß
+     UID: 6fa3f1962e654390aad4895970bd4996
+     File: Die schönste Stroß.mp3
+     URL: https://www.jeckster.net/a/6fa3f1962e654390aad4895970bd4996.mp4
+
+
+
+=== 2022 ===
+[2022] Boore - Alaaf & Yippie Yeah
+     UID: 0ce50dc19db5473cfd25dc6dbf5eae9e
+     File: Alaaf & Yippie Yeah.mp3
+     URL: https://www.jeckster.net/a/0ce50dc19db5473cfd25dc6dbf5eae9e.mp4
+
+[2022] Die Vier Botze - Kölsche Mädcher, di sin löstig
+     UID: a08278c725cee528da2bdf98d4fbb00e
+     File: Kölsche Mädcher, di sin löstig.mp3
+     URL: https://www.jeckster.net/a/a08278c725cee528da2bdf98d4fbb00e.mp4
+
+[2022] Höhner - Prinzessin
+     UID: eed0d24c7ae905b891320a99a02f558a
+     File: Prinzessin.mp3
+     URL: https://www.jeckster.net/a/eed0d24c7ae905b891320a99a02f558a.mp4
+
+[2022] Kasalle, Eko Fresh - Jröne Papajeie
+     UID: d60f7a554ecd80785565fd7923b425ac
+     File: Jröne Papajeie.mp3
+     URL: https://www.jeckster.net/a/d60f7a554ecd80785565fd7923b425ac.mp4
+
+[2022] Klüngelköpp - Niemols ohne Alaaf - Original
+     UID: 35b13875150b9d6003f9c60b5cc9c67e
+     File: Niemols ohne Alaaf - Original.mp3
+     URL: https://www.jeckster.net/a/35b13875150b9d6003f9c60b5cc9c67e.mp4
+
+[2022] Miljö - För 1 Naach
+     UID: 4b23bfcfa3f02081de4c3958beaa3a7d
+     File: För 1 Naach.mp3
+     URL: https://www.jeckster.net/a/4b23bfcfa3f02081de4c3958beaa3a7d.mp4
+
+[2022] Planschemalöör - Eat Sleep Alaaf Repeat
+     UID: 61b0a84572a0e423245b03bd4be39247
+     File: Eat Sleep Alaaf Repeat.mp3
+     URL: https://www.jeckster.net/a/61b0a84572a0e423245b03bd4be39247.mp4
+
+
+
+=== 2023 ===
+[2023] Druckluft - Disko-Akrobat
+     UID: 82bc6bb160201eff8cc27cf5ae3adcfd
+     File: Disko-Akrobat.mp3
+     URL: https://www.jeckster.net/a/82bc6bb160201eff8cc27cf5ae3adcfd.mp4
+
+[2023] Eldorado - All In (Lieblingsleeder)
+     UID: c0fb3b722a0e81c5a8aacfd5f81fb23c
+     File: All In (Lieblingsleeder).mp3
+     URL: https://www.jeckster.net/a/c0fb3b722a0e81c5a8aacfd5f81fb23c.mp4
+
+[2023] Jeck Jeneration - Mir all sin Fasteleer
+     UID: 8d34453220bf7b2e7529686ac7009bc3
+     File: Mir all sin Fasteleer.mp3
+     URL: https://www.jeckster.net/a/8d34453220bf7b2e7529686ac7009bc3.mp4
+
+[2023] Kasalla,Ludwig Sebus - Wenn ich ne Engel bin
+     UID: b33f359a093be362a52f97d38e54a6b0
+     File: Wenn ich ne Engel bin.mp3
+     URL: https://www.jeckster.net/a/b33f359a093be362a52f97d38e54a6b0.mp4
+
+[2023] Ludwig Sebus - Et gilt et Brauchtum zo bewahre
+     UID: db411d9b638f0640109b224330e78cb5
+     File: Et gilt et Brauchtum zo bewahre.mp3
+     URL: https://www.jeckster.net/a/db411d9b638f0640109b224330e78cb5.mp4
+
+[2023] Mr. Hurley & Die Pulveraffen,Kupfergold - Leuchtturm op Kölsch
+     UID: 5c1eb269a1782d1f79d243fa7149945c
+     File: Leuchtturm op Kölsch.mp3
+     URL: https://www.jeckster.net/a/5c1eb269a1782d1f79d243fa7149945c.mp4
+
+[2023] Querbeat, Lugatti & 9ine, Brings - Kein Kölsch für Nazis
+     UID: 0a02b45aa3e5940206cdffc02546b169
+     File: Kein Kölsch für Nazis.mp3
+     URL: https://www.jeckster.net/a/0a02b45aa3e5940206cdffc02546b169.mp4
+
+[2023] Rhythmussportgruppe - Rheinfeiern
+     UID: 7fb711addccfe1b0b1639d15458f31a7
+     File: Rheinfeiern.mp3
+     URL: https://www.jeckster.net/a/7fb711addccfe1b0b1639d15458f31a7.mp4
+
+[2023] Räuber - Oben Unten
+     UID: 54b8abaa6a12683cb1682308c552b8a4
+     File: Oben Unten.mp3
+     URL: https://www.jeckster.net/a/54b8abaa6a12683cb1682308c552b8a4.mp4
+
+[2023] Scharmöör - Mer Jecke
+     UID: 8deaeffb02d14996cf450b0328cea4a9
+     File: Mer Jecke.mp3
+     URL: https://www.jeckster.net/a/8deaeffb02d14996cf450b0328cea4a9.mp4
+
+
+
+=== 2024 ===
+[2024] Bläck Fööss - Du kriss Kölle nit us mir
+     UID: 83248939423b36ee27189b410c5bfe1a
+     File: Du kriss Kölle nit us mir.mp3
+     URL: https://www.jeckster.net/a/83248939423b36ee27189b410c5bfe1a.mp4
+
+[2024] Fiasko - Leider widder eskaliert
+     UID: 887370e20ff3aa26e34cdbbf5f6589b7
+     File: Leider widder eskaliert.mp3
+     URL: https://www.jeckster.net/a/887370e20ff3aa26e34cdbbf5f6589b7.mp4
+
+[2024] Julie Voyage - Eijelstein
+     UID: 23c6d445c0bff7dc80313a8c7fd2cce9
+     File: Eijelstein.mp3
+     URL: https://www.jeckster.net/a/23c6d445c0bff7dc80313a8c7fd2cce9.mp4
+
+[2024] Kempes Feinest - Wenn et Leech usjeiht
+     UID: e3f2553d1e048d3dd886439be5458c52
+     File: Wenn et Leech usjeiht.mp3
+     URL: https://www.jeckster.net/a/e3f2553d1e048d3dd886439be5458c52.mp4
+
+[2024] King Loui - Konfetti in der Hand
+     UID: ed066065d414e16935788928cedf3c64
+     File: Konfetti in der Hand.mp3
+     URL: https://www.jeckster.net/a/ed066065d414e16935788928cedf3c64.mp4
+
+[2024] Miljö - Domstadtjonge
+     UID: 28acd98bac5bcb835ea40845f7cdeafa
+     File: Domstadtjonge.mp3
+     URL: https://www.jeckster.net/a/28acd98bac5bcb835ea40845f7cdeafa.mp4
+
+[2024] Oimara - Wackelkontakt
+     UID: d321ce6e8cab6249c29f1f542c43e75a
+     File: Wackelkontakt.mp3
+     URL: https://www.jeckster.net/a/d321ce6e8cab6249c29f1f542c43e75a.mp4
+
+[2024] Planschemalöör - Dat Jeföhl
+     UID: 76c865d06e8a7566688fb55638c3c57a
+     File: Dat Jeföhl.mp3
+     URL: https://www.jeckster.net/a/76c865d06e8a7566688fb55638c3c57a.mp4
+
+
+
+=== 2025 ===
+[2025] Björn Heuser,Björn Heuser & Fründe - All die Leeder
+     UID: 0bc5907285a7c5fd8bd1345fd813a784
+     File: All die Leeder.mp3
+     URL: https://www.jeckster.net/a/0bc5907285a7c5fd8bd1345fd813a784.mp4
+
+[2025] Miljö - Superheld
+     UID: 1dac77327d5ee32b67b40871b2de9180
+     File: mp3Miljö Superheld.mp3
+     URL: https://www.jeckster.net/a/1dac77327d5ee32b67b40871b2de9180.mp4
+
+
+==================================================
+TECHNICAL DETAILS
+================
+Output directory: out/
+Build directory: build/
+Card format: 203 cards total
+Cards per page: 12 (3x4 grid)
+Total pages: 17
+
+Note: Each song has a unique UID (MD5 hash) that corresponds
+to its audio file in the out/ directory for the game system.

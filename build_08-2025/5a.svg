@@ -1,0 +1,64 @@
+<svg version="1.1" width="210mm" height="297mm" viewBox="0 0 210 297" xmlns="http://www.w3.org/2000/svg">
+
+            <style>
+            text { font-family: 'Cantarell'; }
+            .year { font-size: 18px; font-weight: 900; }
+            .title, .artist, .footer { font-size: 5.2px; font-weight: 400; }
+            .title { font-style: italic; }
+            rect, line { stroke: black; stroke-width: 0.2; }
+            </style>
+            
+<line x1="12.0" y1="7.0" x2="12.0" y2="11.0" /><line x1="12.0" y1="261.0" x2="12.0" y2="265.0" />
+<line x1="74.0" y1="7.0" x2="74.0" y2="11.0" /><line x1="74.0" y1="261.0" x2="74.0" y2="265.0" />
+<line x1="136.0" y1="7.0" x2="136.0" y2="11.0" /><line x1="136.0" y1="261.0" x2="136.0" y2="265.0" />
+<line x1="198.0" y1="7.0" x2="198.0" y2="11.0" /><line x1="198.0" y1="261.0" x2="198.0" y2="265.0" />
+<line x1="7.0" y1="12.0" x2="11.0" y2="12.0" /><line x1="199.0" y1="12.0" x2="203.0" y2="12.0" />
+<line x1="7.0" y1="74.0" x2="11.0" y2="74.0" /><line x1="199.0" y1="74.0" x2="203.0" y2="74.0" />
+<line x1="7.0" y1="136.0" x2="11.0" y2="136.0" /><line x1="199.0" y1="136.0" x2="203.0" y2="136.0" />
+<line x1="7.0" y1="198.0" x2="11.0" y2="198.0" /><line x1="199.0" y1="198.0" x2="203.0" y2="198.0" />
+<line x1="7.0" y1="260.0" x2="11.0" y2="260.0" /><line x1="199.0" y1="260.0" x2="203.0" y2="260.0" />
+<text x="43.0" y="49.5" text-anchor="middle" class="year">1970</text>
+<text x="43.0" y="27.0" text-anchor="middle" class="artist">Lotti Krekel</text>
+<text x="43.0" y="61.0" text-anchor="middle" class="title">Mir schenke der</text>
+<text x="43.0" y="67.0" text-anchor="middle" class="title">Ahl e paar Blömcher</text>
+<text x="105.0" y="49.5" text-anchor="middle" class="year">1971</text>
+<text x="105.0" y="27.0" text-anchor="middle" class="artist">Karl Berbuer</text>
+<text x="105.0" y="61.0" text-anchor="middle" class="title">Agrippina</text>
+<text x="105.0" y="67.0" text-anchor="middle" class="title">- Agrippinensis</text>
+<text x="167.0" y="49.5" text-anchor="middle" class="year">1971</text>
+<text x="167.0" y="27.0" text-anchor="middle" class="artist">Bläck Fööss</text>
+<text x="167.0" y="64.0" text-anchor="middle" class="title">Drink doch eine met</text>
+<text x="43.0" y="111.5" text-anchor="middle" class="year">1971</text>
+<text x="43.0" y="89.0" text-anchor="middle" class="artist">Hans Knipp</text>
+<text x="43.0" y="126.0" text-anchor="middle" class="title">Ene Besuch im Zoo</text>
+<text x="105.0" y="111.5" text-anchor="middle" class="year">1972</text>
+<text x="105.0" y="89.0" text-anchor="middle" class="artist">Marie-Luise Nikuta</text>
+<text x="105.0" y="123.0" text-anchor="middle" class="title">Dat ahle Sofa</text>
+<text x="105.0" y="129.0" text-anchor="middle" class="title">us dr Kösch</text>
+<text x="167.0" y="111.5" text-anchor="middle" class="year">1973</text>
+<text x="167.0" y="89.0" text-anchor="middle" class="artist">Trude Herr</text>
+<text x="167.0" y="126.0" text-anchor="middle" class="title">Mama, Ich Bin E so Bang</text>
+<text x="43.0" y="173.5" text-anchor="middle" class="year">1973</text>
+<text x="43.0" y="151.0" text-anchor="middle" class="artist">Bläck Fööss</text>
+<text x="43.0" y="185.0" text-anchor="middle" class="title">Mer losse d&#x27;r</text>
+<text x="43.0" y="191.0" text-anchor="middle" class="title">Dom en Kölle</text>
+<text x="105.0" y="173.5" text-anchor="middle" class="year">1974</text>
+<text x="105.0" y="151.0" text-anchor="middle" class="artist">Bläck Fööss</text>
+<text x="105.0" y="185.0" text-anchor="middle" class="title">Do beste fies op</text>
+<text x="105.0" y="191.0" text-anchor="middle" class="title">et Föttche jefalle</text>
+<text x="167.0" y="173.5" text-anchor="middle" class="year">1974</text>
+<text x="167.0" y="151.0" text-anchor="middle" class="artist">Marie-Luise Nikuta</text>
+<text x="167.0" y="185.0" text-anchor="middle" class="title">Wenn de Engelcher</text>
+<text x="167.0" y="191.0" text-anchor="middle" class="title">Ens Fastelovend Fiere</text>
+<text x="43.0" y="235.5" text-anchor="middle" class="year">1975</text>
+<text x="43.0" y="213.0" text-anchor="middle" class="artist">Bläck Fööss</text>
+<text x="43.0" y="247.0" text-anchor="middle" class="title">Wenn de Sonn</text>
+<text x="43.0" y="253.0" text-anchor="middle" class="title">schön schingk</text>
+<text x="105.0" y="235.5" text-anchor="middle" class="year">1976</text>
+<text x="105.0" y="213.0" text-anchor="middle" class="artist">Bläck Fööss</text>
+<text x="105.0" y="250.0" text-anchor="middle" class="title">Ming eetste Fründin</text>
+<text x="167.0" y="235.5" text-anchor="middle" class="year">1977</text>
+<text x="167.0" y="213.0" text-anchor="middle" class="artist">Bläck Fööss</text>
+<text x="167.0" y="250.0" text-anchor="middle" class="title">In unserem Veedel</text>
+<text x="198.0" y="285.0" text-anchor="end" class="footer">5a</text>
+</svg>

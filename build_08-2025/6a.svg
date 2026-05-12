@@ -1,0 +1,61 @@
+<svg version="1.1" width="210mm" height="297mm" viewBox="0 0 210 297" xmlns="http://www.w3.org/2000/svg">
+
+            <style>
+            text { font-family: 'Cantarell'; }
+            .year { font-size: 18px; font-weight: 900; }
+            .title, .artist, .footer { font-size: 5.2px; font-weight: 400; }
+            .title { font-style: italic; }
+            rect, line { stroke: black; stroke-width: 0.2; }
+            </style>
+            
+<line x1="12.0" y1="7.0" x2="12.0" y2="11.0" /><line x1="12.0" y1="261.0" x2="12.0" y2="265.0" />
+<line x1="74.0" y1="7.0" x2="74.0" y2="11.0" /><line x1="74.0" y1="261.0" x2="74.0" y2="265.0" />
+<line x1="136.0" y1="7.0" x2="136.0" y2="11.0" /><line x1="136.0" y1="261.0" x2="136.0" y2="265.0" />
+<line x1="198.0" y1="7.0" x2="198.0" y2="11.0" /><line x1="198.0" y1="261.0" x2="198.0" y2="265.0" />
+<line x1="7.0" y1="12.0" x2="11.0" y2="12.0" /><line x1="199.0" y1="12.0" x2="203.0" y2="12.0" />
+<line x1="7.0" y1="74.0" x2="11.0" y2="74.0" /><line x1="199.0" y1="74.0" x2="203.0" y2="74.0" />
+<line x1="7.0" y1="136.0" x2="11.0" y2="136.0" /><line x1="199.0" y1="136.0" x2="203.0" y2="136.0" />
+<line x1="7.0" y1="198.0" x2="11.0" y2="198.0" /><line x1="199.0" y1="198.0" x2="203.0" y2="198.0" />
+<line x1="7.0" y1="260.0" x2="11.0" y2="260.0" /><line x1="199.0" y1="260.0" x2="203.0" y2="260.0" />
+<text x="43.0" y="49.5" text-anchor="middle" class="year">1978</text>
+<text x="43.0" y="27.0" text-anchor="middle" class="artist">Höhner</text>
+<text x="43.0" y="61.0" text-anchor="middle" class="title">Blootwoosch, Kölsch</text>
+<text x="43.0" y="67.0" text-anchor="middle" class="title">un e lecker Mädchen</text>
+<text x="105.0" y="49.5" text-anchor="middle" class="year">1978</text>
+<text x="105.0" y="27.0" text-anchor="middle" class="artist">Bläck Fööss</text>
+<text x="105.0" y="64.0" text-anchor="middle" class="title">Kaffeebud</text>
+<text x="167.0" y="49.5" text-anchor="middle" class="year">1979</text>
+<text x="167.0" y="27.0" text-anchor="middle" class="artist">Blom un Blömcher</text>
+<text x="167.0" y="61.0" text-anchor="middle" class="title">Ob de Hohn</text>
+<text x="167.0" y="67.0" text-anchor="middle" class="title">bes oder Hahn</text>
+<text x="43.0" y="111.5" text-anchor="middle" class="year">1981</text>
+<text x="43.0" y="89.0" text-anchor="middle" class="artist">BAP</text>
+<text x="43.0" y="126.0" text-anchor="middle" class="title">Jraaduss</text>
+<text x="105.0" y="111.5" text-anchor="middle" class="year">1982</text>
+<text x="105.0" y="89.0" text-anchor="middle" class="artist">Klaus &amp; Klaus</text>
+<text x="105.0" y="123.0" text-anchor="middle" class="title">Da steht ein</text>
+<text x="105.0" y="129.0" text-anchor="middle" class="title">Pferd auf&#x27;m Flur</text>
+<text x="167.0" y="111.5" text-anchor="middle" class="year">1982</text>
+<text x="167.0" y="89.0" text-anchor="middle" class="artist">Höhner</text>
+<text x="167.0" y="126.0" text-anchor="middle" class="title">Dat Hätz vun dr Welt</text>
+<text x="43.0" y="173.5" text-anchor="middle" class="year">1983</text>
+<text x="43.0" y="151.0" text-anchor="middle" class="artist">Die 3 Colonias</text>
+<text x="43.0" y="188.0" text-anchor="middle" class="title">Bier un &#x27;nen Appelkorn</text>
+<text x="105.0" y="173.5" text-anchor="middle" class="year">1983</text>
+<text x="105.0" y="151.0" text-anchor="middle" class="artist">Bläck Fööss</text>
+<text x="105.0" y="188.0" text-anchor="middle" class="title">Dat Wasser vun Kölle</text>
+<text x="167.0" y="173.5" text-anchor="middle" class="year">1983</text>
+<text x="167.0" y="151.0" text-anchor="middle" class="artist">Bläck Fööss</text>
+<text x="167.0" y="188.0" text-anchor="middle" class="title">Polterovend..</text>
+<text x="43.0" y="235.5" text-anchor="middle" class="year">1988</text>
+<text x="43.0" y="213.0" text-anchor="middle" class="artist">Paveier</text>
+<text x="43.0" y="250.0" text-anchor="middle" class="title">Buenos Dias Mathias</text>
+<text x="105.0" y="235.5" text-anchor="middle" class="year">1988</text>
+<text x="105.0" y="213.0" text-anchor="middle" class="artist">Willy Millowitsch</text>
+<text x="105.0" y="250.0" text-anchor="middle" class="title">Der treue Husar</text>
+<text x="167.0" y="235.5" text-anchor="middle" class="year">1988</text>
+<text x="167.0" y="213.0" text-anchor="middle" class="artist">Die 3 Colonias</text>
+<text x="167.0" y="247.0" text-anchor="middle" class="title">Es war in Königswinter</text>
+<text x="167.0" y="253.0" text-anchor="middle" class="title">- Remake 2000</text>
+<text x="198.0" y="285.0" text-anchor="end" class="footer">6a</text>
+</svg>

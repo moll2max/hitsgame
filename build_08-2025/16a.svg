@@ -1,0 +1,63 @@
+<svg version="1.1" width="210mm" height="297mm" viewBox="0 0 210 297" xmlns="http://www.w3.org/2000/svg">
+
+            <style>
+            text { font-family: 'Cantarell'; }
+            .year { font-size: 18px; font-weight: 900; }
+            .title, .artist, .footer { font-size: 5.2px; font-weight: 400; }
+            .title { font-style: italic; }
+            rect, line { stroke: black; stroke-width: 0.2; }
+            </style>
+            
+<line x1="12.0" y1="7.0" x2="12.0" y2="11.0" /><line x1="12.0" y1="261.0" x2="12.0" y2="265.0" />
+<line x1="74.0" y1="7.0" x2="74.0" y2="11.0" /><line x1="74.0" y1="261.0" x2="74.0" y2="265.0" />
+<line x1="136.0" y1="7.0" x2="136.0" y2="11.0" /><line x1="136.0" y1="261.0" x2="136.0" y2="265.0" />
+<line x1="198.0" y1="7.0" x2="198.0" y2="11.0" /><line x1="198.0" y1="261.0" x2="198.0" y2="265.0" />
+<line x1="7.0" y1="12.0" x2="11.0" y2="12.0" /><line x1="199.0" y1="12.0" x2="203.0" y2="12.0" />
+<line x1="7.0" y1="74.0" x2="11.0" y2="74.0" /><line x1="199.0" y1="74.0" x2="203.0" y2="74.0" />
+<line x1="7.0" y1="136.0" x2="11.0" y2="136.0" /><line x1="199.0" y1="136.0" x2="203.0" y2="136.0" />
+<line x1="7.0" y1="198.0" x2="11.0" y2="198.0" /><line x1="199.0" y1="198.0" x2="203.0" y2="198.0" />
+<line x1="7.0" y1="260.0" x2="11.0" y2="260.0" /><line x1="199.0" y1="260.0" x2="203.0" y2="260.0" />
+<text x="43.0" y="49.5" text-anchor="middle" class="year">2022</text>
+<text x="43.0" y="27.0" text-anchor="middle" class="artist">Die Vier Botze</text>
+<text x="43.0" y="61.0" text-anchor="middle" class="title">Kölsche Mädcher,</text>
+<text x="43.0" y="67.0" text-anchor="middle" class="title">di sin löstig</text>
+<text x="105.0" y="49.5" text-anchor="middle" class="year">2022</text>
+<text x="105.0" y="27.0" text-anchor="middle" class="artist">Klüngelköpp</text>
+<text x="105.0" y="61.0" text-anchor="middle" class="title">Niemols ohne</text>
+<text x="105.0" y="67.0" text-anchor="middle" class="title">Alaaf - Original</text>
+<text x="167.0" y="49.5" text-anchor="middle" class="year">2022</text>
+<text x="167.0" y="27.0" text-anchor="middle" class="artist">Höhner</text>
+<text x="167.0" y="64.0" text-anchor="middle" class="title">Prinzessin</text>
+<text x="43.0" y="111.5" text-anchor="middle" class="year">2023</text>
+<text x="43.0" y="89.0" text-anchor="middle" class="artist">Eldorado</text>
+<text x="43.0" y="123.0" text-anchor="middle" class="title">All</text>
+<text x="43.0" y="129.0" text-anchor="middle" class="title">In (Lieblingsleeder)</text>
+<text x="105.0" y="111.5" text-anchor="middle" class="year">2023</text>
+<text x="105.0" y="89.0" text-anchor="middle" class="artist">Druckluft</text>
+<text x="105.0" y="126.0" text-anchor="middle" class="title">Disko-Akrobat</text>
+<text x="167.0" y="111.5" text-anchor="middle" class="year">2023</text>
+<text x="167.0" y="89.0" text-anchor="middle" class="artist">Ludwig Sebus</text>
+<text x="167.0" y="123.0" text-anchor="middle" class="title">Et gilt et</text>
+<text x="167.0" y="129.0" text-anchor="middle" class="title">Brauchtum zo bewahre</text>
+<text x="43.0" y="173.5" text-anchor="middle" class="year">2023</text>
+<text x="43.0" y="148.0" text-anchor="middle" class="artist">Querbeat, Lugatti</text>
+<text x="43.0" y="154.0" text-anchor="middle" class="artist">&amp; 9ine, Brings</text>
+<text x="43.0" y="188.0" text-anchor="middle" class="title">Kein Kölsch für Nazis</text>
+<text x="105.0" y="173.5" text-anchor="middle" class="year">2023</text>
+<text x="105.0" y="148.0" text-anchor="middle" class="artist">Mr. Hurley &amp;</text>
+<text x="105.0" y="154.0" text-anchor="middle" class="artist">Die Pulveraffen,Kupfergold</text>
+<text x="105.0" y="188.0" text-anchor="middle" class="title">Leuchtturm op Kölsch</text>
+<text x="167.0" y="173.5" text-anchor="middle" class="year">2023</text>
+<text x="167.0" y="151.0" text-anchor="middle" class="artist">Scharmöör</text>
+<text x="167.0" y="188.0" text-anchor="middle" class="title">Mer Jecke</text>
+<text x="43.0" y="235.5" text-anchor="middle" class="year">2023</text>
+<text x="43.0" y="213.0" text-anchor="middle" class="artist">Jeck Jeneration</text>
+<text x="43.0" y="250.0" text-anchor="middle" class="title">Mir all sin Fasteleer</text>
+<text x="105.0" y="235.5" text-anchor="middle" class="year">2023</text>
+<text x="105.0" y="213.0" text-anchor="middle" class="artist">Räuber</text>
+<text x="105.0" y="250.0" text-anchor="middle" class="title">Oben Unten</text>
+<text x="167.0" y="235.5" text-anchor="middle" class="year">2023</text>
+<text x="167.0" y="213.0" text-anchor="middle" class="artist">Rhythmussportgruppe</text>
+<text x="167.0" y="250.0" text-anchor="middle" class="title">Rheinfeiern</text>
+<text x="198.0" y="285.0" text-anchor="end" class="footer">16a</text>
+</svg>
