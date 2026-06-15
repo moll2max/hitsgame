@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Jeckster — Kölle Rot-Wiess</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Hanken+Grotesque:wght@400;500;600;700;800&family=Archivo:ital,wght@0,600;0,800;1,800&display=swap" rel="stylesheet" />
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+<style>
+  :root{
+    --mm: 3.7795px;            /* 1mm at 96dpi — authored in real mm/pt */
+    --canvas:#74787e;
+    --frame:#cf1f2e;           /* card frame colour (front = per-song accent, back = red) */
+    --brand:#cf1f2e;           /* Cologne red — wordmark + year, always readable on white */
+    --paper:#ffffff;           /* clean neutral white field */
+    --ink:#1b1b1f;
+    --sub:#54545b;
+  }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html,body{ background:var(--canvas); }
+  body{ font-family:'Hanken Grotesque',system-ui,sans-serif; color:#1c1c1f; padding:40px clamp(20px,4vw,64px) 120px; -webkit-font-smoothing:antialiased; }
+  .wrap{ max-width:1320px; margin:0 auto; }
+
+  /* ---------- header ---------- */
+  .topbar{ display:flex; align-items:flex-end; justify-content:space-between; gap:24px; flex-wrap:wrap; margin-bottom:30px; }
+  .brief{ background:#fbfaf7; border-radius:18px; padding:30px 34px; box-shadow:0 18px 40px -22px rgba(0,0,0,.55); border:1px solid rgba(0,0,0,.06); }
+  .brief h1{ font-family:'Archivo'; font-weight:800; font-style:italic; letter-spacing:-.01em; font-size:30px; line-height:1; margin-bottom:10px; }
+  .brief h1 .r{ color:#cf1f2e; }
+  .brief .lede{ color:#3c3c40; max-width:64ch; font-size:14.5px; line-height:1.55; }
+  .brief .meta{ display:flex; flex-wrap:wrap; gap:8px; margin-top:18px; }
+  .pill{ font-size:11.5px; font-weight:600; letter-spacing:.02em; color:#33333a; background:#efece5; border:1px solid rgba(0,0,0,.07); border-radius:999px; padding:5px 11px; }
+  .pill b{ color:#cf1f2e; }
+  .hint{ color:#e9e6df; font-size:12.5px; max-width:30ch; text-align:right; line-height:1.5; }
+  .hint b{ color:#fff; }
+
+  .sechead{ display:flex; align-items:baseline; gap:14px; margin:46px 4px 8px; flex-wrap:wrap; }
+  .secttl{ font-family:'Archivo'; font-weight:800; color:#16161a; font-size:21px; letter-spacing:-.01em; }
+  .secsub{ color:#e9e6df; font-size:13px; }
+  .secdesc{ color:#2c2c30; background:rgba(255,255,255,.5); border-left:3px solid #cf1f2e; padding:8px 12px; border-radius:0 8px 8px 0; font-size:13px; max-width:80ch; margin:0 4px 22px; line-height:1.5; }
+
+  .grid{ display:grid; grid-template-columns:repeat(4,max-content); gap:18px; justify-content:start; }
+  @media(max-width:1180px){ .grid{ grid-template-columns:repeat(2,max-content);} }
+  @media(max-width:640px){ .grid{ grid-template-columns:repeat(1,max-content);} }
+  .swatchrow{ display:grid; grid-template-columns:repeat(5,max-content); gap:16px; justify-content:start; }
+  @media(max-width:1180px){ .swatchrow{ grid-template-columns:repeat(3,max-content);} }
+  @media(max-width:640px){ .swatchrow{ grid-template-columns:repeat(2,max-content);} }
+
+  .specimen{ background:#fbfaf7; border-radius:16px; padding:14px 14px 12px; box-shadow:0 16px 34px -22px rgba(0,0,0,.6); border:1px solid rgba(0,0,0,.06); }
+  .spec-head{ display:flex; align-items:center; justify-content:space-between; gap:8px; margin:2px 2px 12px; }
+  .spec-song{ font-weight:700; font-size:12px; color:#1c1c20; line-height:1.15; }
+  .spec-song small{ display:block; font-weight:500; color:#7a7a80; font-size:10.5px; }
+  .spec-yr{ font-family:'Archivo'; font-weight:800; font-style:italic; font-size:13px; color:#cf1f2e; }
+  .pair{ display:flex; gap:12px; }
+  .facelbl{ text-align:center; font-size:9.5px; letter-spacing:.14em; text-transform:uppercase; color:#9a9aa0; margin-top:7px; font-weight:600; }
+  .swlbl{ text-align:center; font-weight:700; font-size:11.5px; color:#2a2a30; margin-top:9px; }
+
+  /* ---------- CARD (print-accurate mm) ---------- */
+  .card{ position:relative; width:calc(71*var(--mm)); height:calc(71*var(--mm)); cursor:zoom-in; background:var(--frame); }
+  .art{ position:absolute; inset:0; overflow:hidden; background:var(--frame); }
+  /* frame specks (light dots on the colour band) */
+  .frameconf{ position:absolute; inset:0; pointer-events:none; }
+  .frameconf i{ position:absolute; border-radius:50%; }
+
+  /* rainbow keyline + white field */
+  .keyline{ position:absolute; inset:calc(7.2*var(--mm)); border-radius:calc(2.6*var(--mm)); background:transparent; }
+  .field{ position:absolute; inset:0; border-radius:calc(2.6*var(--mm)); background:var(--paper); overflow:hidden; }
+  .fieldconf{ position:absolute; inset:0; pointer-events:none; z-index:1; }
+  .fieldconf i{ position:absolute; border-radius:1px; }
+
+  .content{ position:absolute; inset:calc(3.4*var(--mm)); display:flex; flex-direction:column; z-index:3; }
+
+  /* trim + crop marks */
+  .trim{ position:absolute; inset:calc(3*var(--mm)); pointer-events:none; }
+  .cmark{ position:absolute; background:#2a2a2a; }
+  .cmark.h{ width:calc(2.4*var(--mm)); height:.18mm; }
+  .cmark.v{ width:.18mm; height:calc(2.4*var(--mm)); }
+
+  /* wordmark */
+  .wm{ font-family:'Oswald'; font-weight:700; font-style:italic; letter-spacing:-.01em; line-height:.9; font-size:11.5pt; color:var(--brand); }
+
+  /* front */
+  .front .content{ align-items:center; text-align:center; justify-content:center; }
+  .f-top{ width:100%; display:flex; align-items:center; justify-content:center; }
+  .f-core{ display:flex; flex-direction:column; align-items:center; gap:calc(1.5*var(--mm)); }
+  .artist{ font-weight:800; text-transform:uppercase; letter-spacing:.05em; font-size:10.5pt; line-height:1; color:var(--ink); text-wrap:balance; }
+  .year{ font-family:'Oswald'; font-weight:700; line-height:.8; font-size:60pt; color:var(--brand); position:relative; }
+  .yearbar{ width:calc(15*var(--mm)); height:calc(1.3*var(--mm)); border-radius:999px; margin:calc(.4*var(--mm)) auto calc(1.2*var(--mm)); }
+  .title{ font-weight:600; font-size:11.5pt; line-height:1.08; color:var(--ink); text-wrap:balance; max-width:50mm; }
+  .f-bot{ position:absolute; left:0; right:0; bottom:0; display:flex; align-items:center; justify-content:center; gap:calc(1.2*var(--mm)); }
+  .front .f-bot{ bottom:calc(4.6*var(--mm)); }
+  .dot{ width:calc(1.6*var(--mm)); height:calc(1.6*var(--mm)); border-radius:50%; }
+  .ruleword{ font-size:6.5pt; font-weight:800; letter-spacing:.22em; text-transform:uppercase; color:var(--sub); }
+
+  /* back */
+  .back .content{ align-items:center; text-align:center; justify-content:center; }
+  .b-cap{ font-family:'Oswald'; font-weight:700; font-size:7pt; line-height:1; letter-spacing:.06em; text-transform:uppercase; color:#ffffff; position:absolute; left:0; right:0; top:calc(.9*var(--mm)); }
+  .qrgroup{ display:flex; flex-direction:column; align-items:center; gap:calc(2*var(--mm)); }
+  .qrframe{ position:relative; padding:calc(2*var(--mm)); border-radius:calc(2.4*var(--mm)); display:grid; place-items:center; background:var(--brand); }
+  .qrtile{ width:calc(32*var(--mm)); height:calc(32*var(--mm)); background:#fff; border-radius:calc(1.3*var(--mm)); padding:calc(2*var(--mm)); display:grid; place-items:center; box-shadow:inset 0 0 0 .3mm rgba(0,0,0,.06); }
+  .qrtile svg{ width:100%; height:100%; display:block; }
+  .qrcorner{ position:absolute; width:calc(3*var(--mm)); height:calc(3*var(--mm)); border-radius:1px; }
+  .b-song{ font-weight:700; font-size:8.5pt; line-height:1.08; color:var(--ink); }
+  .b-song small{ display:block; font-weight:500; font-size:7pt; color:var(--sub); margin-top:.4mm; }
+
+  /* zoom overlay */
+  .zoom{ position:fixed; inset:0; background:rgba(18,18,20,.82); backdrop-filter:blur(3px); display:none; align-items:center; justify-content:center; z-index:99; cursor:zoom-out; padding:24px; }
+  .zoom.on{ display:flex; }
+  .zoom .stage{ transform-origin:center; }
+  .zoom .stage .card{ cursor:zoom-out; box-shadow:0 40px 90px -30px rgba(0,0,0,.8); }
+  .ztip{ position:fixed; bottom:22px; left:50%; transform:translateX(-50%); color:#e7e7ea; font-size:12px; background:rgba(0,0,0,.4); padding:6px 14px; border-radius:999px; }
+
+  .foot{ color:#e9e6df; font-size:12px; text-align:center; margin-top:56px; line-height:1.6; }
+  .foot b{ color:#fff; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="brief">
+      <h1>Jeckster — <span class="r">Kölle Rot-Wiess</span></h1>
+      <p class="lede">The direction you picked, pushed further. Every song now wears <b>its own carnival colour</b> as the frame on the content side, while every <b>QR back is Cologne red</b> and kept deliberately clean — just the code, no title, artist or year. The red wordmark and red year tie the whole deck together; rainbow keyline, confetti and an accent bar add the <i>jeck</i>.</p>
+      <div class="meta">
+        <span class="pill">65 × 65 mm · <b>+3 mm bleed</b></span>
+        <span class="pill"><b>Colour-coded</b> fronts</span>
+        <span class="pill">Red QR backs · code only</span>
+        <span class="pill">Front = <b>year is hero</b></span>
+        <span class="pill">Rainbow keyline + confetti</span>
+      </div>
+    </div>
+    <div class="hint">Click any card to <b>zoom</b>.<br />Fronts are colour-coded per song; QR backs are red &amp; info-free.</div>
+  </div>
+
+  <div class="sechead"><span class="secttl">The deck</span><span class="secsub">4 songs · colour-coded front + red QR back</span></div>
+  <p class="secdesc">Each song wears its own carnival colour on the content-side frame (and in the accent bar, confetti and bottom dots), so the deck reads colourful and is easy to sort. The QR side is Cologne red and intentionally bare — scan only, no answer leaked.</p>
+  <div class="grid" id="deck"></div>
+
+  <div class="foot">
+    <b>Print-ready:</b> true 71×71 mm (65 mm trim + 3 mm bleed), corner crop marks, content inside a ~4.5 mm safe zone. The frame colour fills the entire bleed so the cut edge is uniform on all four sides. QR keeps a white quiet-zone for reliable phone scanning.<br />
+    Tell me the frame colour you want and send the real per-song links — I'll batch them into the full print sheet.
+  </div>
+</div>
+
+<div class="zoom" id="zoom"><div class="stage" id="zstage"></div></div>
+<div class="ztip" id="ztip" style="display:none">Click to close</div>
+
+<script>
+/* ----------------------------- data ----------------------------- */
+const ACCENTS = { gold:'#f0a92e', teal:'#2c8f86', magenta:'#d23f93', purple:'#6b3fa0', coral:'#ec6a3a' };
+const SONGS = [
+  { artist:'Willi Ostermann', title:'Heimweh nach Köln',   year:1936, era:'Klassiker',  id:'OST36', accent:ACCENTS.gold },
+  { artist:'Bläck Fööss',     title:'Drink doch eine met', year:1973, era:'Schlager',   id:'BF73',  accent:ACCENTS.teal },
+  { artist:'Höhner',          title:'Viva Colonia',        year:2003, era:'Partyhit',   id:'HO03',  accent:ACCENTS.magenta },
+  { artist:'Kasalla',         title:'Pirate',              year:2013, era:'Neue Welle',  id:'KA13',  accent:ACCENTS.purple },
+];
+const urlFor = s => `https://jeckster.koeln/t/${s.id}`;
+const CONF = ['#cf1f2e','#ec6a3a','#f0a92e','#2c8f86','#6b3fa0','#d23f93'];
+
+/* ----------------------------- QR ------------------------------- */
+function qrSVG(text){
+  let qr;
+  try{ qr=qrcode(0,'H'); qr.addData(text); qr.make(); }
+  catch(e){ try{ qr=qrcode(0,'M'); qr.addData(text); qr.make(); }catch(_){ return '<svg viewBox="0 0 10 10"><rect width="10" height="10" fill="#fff"/></svg>'; } }
+  const n=qr.getModuleCount(), quiet=4, size=n+quiet*2;
+  let rects='';
+  for(let r=0;r<n;r++) for(let c=0;c<n;c++) if(qr.isDark(r,c)) rects+=`<rect x="${c+quiet}" y="${r+quiet}" width="1.02" height="1.02"/>`;
+  return `<svg viewBox="0 0 ${size} ${size}" shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg"><rect width="${size}" height="${size}" fill="#fff"/><g fill="#16130f">${rects}</g></svg>`;
+}
+
+/* ----------------------- ornament helpers ----------------------- */
+function cropMarks(){
+  const off='calc(-2.6 * var(--mm))';
+  return [
+    `<span class="cmark v" style="left:-.09mm;top:${off}"></span>`,
+    `<span class="cmark h" style="top:-.09mm;left:${off}"></span>`,
+    `<span class="cmark v" style="right:-.09mm;top:${off}"></span>`,
+    `<span class="cmark h" style="top:-.09mm;right:${off}"></span>`,
+    `<span class="cmark v" style="left:-.09mm;bottom:${off}"></span>`,
+    `<span class="cmark h" style="bottom:-.09mm;left:${off}"></span>`,
+    `<span class="cmark v" style="right:-.09mm;bottom:${off}"></span>`,
+    `<span class="cmark h" style="bottom:-.09mm;right:${off}"></span>`,
+  ].join('');
+}
+function frameConfetti(seed){
+  let s=seed; const rnd=()=> (s=(s*9301+49297)%233280)/233280;
+  let out='';
+  const cols=['#ffffff','#ffd23f','rgba(255,255,255,.72)'];
+  for(let i=0;i<26;i++){
+    const x=rnd()*100, y=rnd()*100;
+    if(x>13 && x<87 && y>13 && y<87){ i--; continue; }   // keep dots on the frame band only
+    const sz=(0.7+rnd()*1.1).toFixed(2);
+    out+=`<i style="left:${x.toFixed(1)}%;top:${y.toFixed(1)}%;width:${sz}mm;height:${sz}mm;background:${cols[Math.floor(rnd()*cols.length)]}"></i>`;
+  }
+  return `<div class="frameconf">${out}</div>`;
+}
+function fieldConfetti(seed, n){
+  let s=seed; const rnd=()=> (s=(s*9301+49297)%233280)/233280;
+  let out='';
+  for(let i=0;i<n;i++){
+    const x=rnd()*100, y=rnd()*100;
+    if(x>20 && x<80 && y>18 && y<82){ i--; continue; } // clear of centre text
+    const sz=(0.9+rnd()*1.5).toFixed(2);
+    const rot=Math.floor(rnd()*180);
+    const round=rnd()>.5?'50%':'1px';
+    out+=`<i style="left:${x.toFixed(1)}%;top:${y.toFixed(1)}%;width:${sz}mm;height:${sz}mm;background:${CONF[Math.floor(rnd()*CONF.length)]};border-radius:${round};transform:rotate(${rot}deg)"></i>`;
+  }
+  return `<div class="fieldconf">${out}</div>`;
+}
+const seedOf = s => [...s.id].reduce((a,c)=>a+c.charCodeAt(0),7);
+
+/* ----------------------- card builders -------------------------- */
+function frontCard(s){
+  return `<div class="card front" style="--frame:${s.accent};" data-card>
+    <div class="art">${frameConfetti(seedOf(s))}</div>
+    <div class="keyline"><div class="field">${fieldConfetti(seedOf(s),22)}</div></div>
+    <div class="content">
+      <div class="f-core">
+        <div class="artist">${s.artist}</div>
+        <div class="year">${s.year}</div>
+        <div class="title">${s.title}</div>
+      </div>
+      <div class="f-bot">
+        <span class="dot" style="background:${CONF[0]}"></span>
+        <span class="dot" style="background:${s.accent}"></span>
+        <span class="ruleword">Loss mer singe</span>
+        <span class="dot" style="background:${s.accent}"></span>
+        <span class="dot" style="background:${CONF[0]}"></span>
+      </div>
+    </div>
+    <div class="trim">${cropMarks()}</div>
+  </div>`;
+}
+function backCard(s){
+  return `<div class="card back" data-card>
+    <div class="art">${frameConfetti(seedOf(s)+3)}</div>
+    <div class="keyline"><div class="field">${fieldConfetti(seedOf(s)+1,16)}</div></div>
+    <div class="content">
+      <div class="b-cap">Scan &amp; loss jonn!</div>
+      <div class="qrtile">${qrSVG(urlFor(s))}</div>
+      <div class="f-bot">
+        <span class="dot" style="background:#cf1f2e"></span>
+        <span class="dot" style="background:#f0a92e"></span>
+        <span class="dot" style="background:#2c8f86"></span>
+        <span class="dot" style="background:#6b3fa0"></span>
+        <span class="dot" style="background:#d23f93"></span>
+      </div>
+    </div>
+    <div class="trim">${cropMarks()}</div>
+  </div>`;
+}
+
+/* ----------------------- render --------------------------------- */
+const deck = document.getElementById('deck');
+SONGS.forEach(s=>{
+  const sp=document.createElement('div'); sp.className='specimen';
+  sp.innerHTML=`
+    <div class="spec-head">
+      <div class="spec-song">${s.artist}<small>${s.title}</small></div>
+      <div class="spec-yr">${s.year}</div>
+    </div>
+    <div class="pair">
+      <div><div>${frontCard(s)}</div><div class="facelbl">Front</div></div>
+      <div><div>${backCard(s)}</div><div class="facelbl">Back · QR</div></div>
+    </div>`;
+  deck.appendChild(sp);
+});
+
+/* ----------------------- zoom ----------------------------------- */
+const zoom=document.getElementById('zoom'), zstage=document.getElementById('zstage'), ztip=document.getElementById('ztip');
+function fit(){ const card=zstage.querySelector('.card'); if(!card) return;
+  const k=Math.min((innerWidth-80)/card.offsetWidth,(innerHeight-80)/card.offsetHeight,3.2);
+  zstage.style.transform=`scale(${k})`; }
+document.addEventListener('click', e=>{
+  const card=e.target.closest('[data-card]');
+  if(card && !zoom.classList.contains('on')){ zstage.innerHTML=''; zstage.appendChild(card.cloneNode(true)); zoom.classList.add('on'); ztip.style.display='block'; fit(); return; }
+  if(zoom.classList.contains('on')){ zoom.classList.remove('on'); ztip.style.display='none'; zstage.innerHTML=''; }
+});
+addEventListener('resize',()=>{ if(zoom.classList.contains('on')) fit(); });
+addEventListener('keydown',e=>{ if(e.key==='Escape'){ zoom.classList.remove('on'); ztip.style.display='none'; } });
+</script>
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Jeckster — A4 Sheet Preview (mkhitsgame output)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Archivo:ital,wght@0,600;0,800;1,800&display=swap" rel="stylesheet" />
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+<style>
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html,body{ background:#74787e; }
+  body{ font-family:'Oswald',system-ui,sans-serif; padding:36px clamp(16px,4vw,56px) 100px; -webkit-font-smoothing:antialiased; }
+  .wrap{ max-width:1320px; margin:0 auto; }
+  .brief{ background:#fbfaf7; border-radius:16px; padding:24px 28px; box-shadow:0 16px 36px -22px rgba(0,0,0,.55); border:1px solid rgba(0,0,0,.06); margin-bottom:30px; }
+  .brief h1{ font-family:'Archivo'; font-weight:800; font-style:italic; font-size:25px; margin-bottom:8px; }
+  .brief h1 .r{ color:#cf1f2e; }
+  .brief p{ color:#3c3c40; font-size:14px; line-height:1.55; max-width:80ch; }
+  .brief code{ background:#efece5; border-radius:5px; padding:1px 6px; font-family:ui-monospace,Menlo,monospace; font-size:12.5px; }
+  .sheets{ display:flex; gap:26px; flex-wrap:wrap; align-items:flex-start; }
+  .sheet{ background:#fbfaf7; border-radius:14px; padding:14px; box-shadow:0 18px 38px -22px rgba(0,0,0,.6); border:1px solid rgba(0,0,0,.06); }
+  .sheet h2{ font-family:'Archivo'; font-weight:800; font-size:14px; color:#16161a; margin:2px 2px 10px; }
+  .sheet h2 small{ display:block; font-family:'Oswald'; font-weight:500; font-size:11.5px; color:#7a7a80; letter-spacing:.01em; }
+  .page{ width:360px; height:auto; display:block; background:#fff; box-shadow:0 0 0 1px rgba(0,0,0,.08); }
+  .foot{ color:#e9e6df; font-size:12.5px; text-align:center; margin-top:44px; line-height:1.6; }
+  .foot b{ color:#fff; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brief">
+    <h1>Jeckster — <span class="r">A4 sheet preview</span></h1>
+    <p>This mocks the output of the modified <code>mkhitsgame.py</code> using the exact same layout math: 62&nbsp;mm cards, 3&nbsp;×&nbsp;4 on A4, the QR sheet mirrored for double-sided printing. Front frames cycle the carnival palette card-to-card; backs are Cologne red with a centered, live QR and the white <em>"Scan &amp; loss jonn!"</em> caption. Cut guides (here: crop marks) sit on top of the frames. Print double-sided, <b>flip on the long edge</b>.</p>
+  </div>
+
+  <div class="sheets">
+    <div class="sheet">
+      <h2>Front sheet<small>title side · year hero · cut guides on top</small></h2>
+      <svg class="page" id="pageFront" viewBox="0 0 210 297" xmlns="http://www.w3.org/2000/svg"></svg>
+    </div>
+    <div class="sheet">
+      <h2>QR sheet<small>back side · red frame · mirrored for duplex</small></h2>
+      <svg class="page" id="pageBack" viewBox="0 0 210 297" xmlns="http://www.w3.org/2000/svg"></svg>
+    </div>
+  </div>
+
+  <div class="foot">
+    Live preview — the real cards render via <b>rsvg-convert</b> with your system Oswald font.<br />
+    Files delivered: <b>jeckster-generator/mkhitsgame.py</b>, <b>JECKSTER_NOTES.md</b>, <b>mkhitsgame.toml.example</b>.
+  </div>
+</div>
+
+<script>
+/* ---- constants mirror mkhitsgame.py ---- */
+const PAGE_W=210, PAGE_H=297, SIDE=62, W=3, H=4, FOOTER_MARGIN=12;
+const FRAME_INSET=5.0, FIELD_RADIUS=3.0;
+const BRAND="#cf1f2e", PAPER="#ffffff", INK="#1b1b1f";
+const PALETTE=["#f0a92e","#2c8f86","#d23f93","#6b3fa0","#ec6a3a"];
+const CAPTION="Scan & loss jonn!";
+const URL_PREFIX="https://your-server.example/jeckster/";
+
+/* ---- sample tracks (sorted by year, like the script) ---- */
+const TRACKS=[
+  {artist:"Willi Ostermann", title:"Heimweh nach Köln", year:1936, md5:"a1f09c3e7b2d4f6981ac0e5b7d3f1029"},
+  {artist:"Karl Berbuer", title:"Heidewitzka, Herr Kapitän", year:1949, md5:"b2e18d4f6c3a5092f1bd2e6c8a4f3120"},
+  {artist:"Trude Herr", title:"Ich will keine Schokolade", year:1965, md5:"c3d27e5a7d4b61a3029ce7d9b5a04231"},
+  {artist:"Bläck Fööss", title:"Drink doch eine met", year:1973, md5:"d4c36f6b8e5c72b4130df8eac6b15342"},
+  {artist:"Bläck Fööss", title:"Mer losse d'r Dom en Kölle", year:1985, md5:"e5b45a7c9f6d83c5241ea90fd7c26453"},
+  {artist:"Höhner", title:"Echte Fründe", year:1990, md5:"f6a569 8da07e94d6352fba10e8d37564".replace(/\s/g,"")},
+  {artist:"De Räuber", title:"Wenn et Trömmelche jeht", year:1998, md5:"07b678 9ebf18a5e7463 0cb21f9e48675".replace(/\s/g,"")},
+  {artist:"Höhner", title:"Viva Colonia", year:2003, md5:"18c789afc029b6f857410dc320a59786"},
+  {artist:"Brings", title:"Superjeilezick", year:2008, md5:"29d89ab0d13ac70968521ed431b60897"},
+  {artist:"Kasalla", title:"Pirate", year:2013, md5:"3ae9abc1e24bd81a796 32fe542c719a8".replace(/\s/g,"")},
+  {artist:"Cat Ballou", title:"Et jitt kei Wood", year:2014, md5:"4bf0bcd2f35ce92b8a0743ff653d82b9"},
+  {artist:"Querbeat", title:"Nie mehr Fastelovend", year:2018, md5:"5c01cde304 6dfa3c9b1854007 64e93ca".replace(/\s/g,"")},
+];
+const urlFor=t=>URL_PREFIX+t.md5+".mp4";
+
+/* ---- layout math (mirror the script) ---- */
+const tw=SIDE*W, th=SIDE*H;
+const hmargin=(PAGE_W-tw)/2;
+const vmargin=((PAGE_H-FOOTER_MARGIN)-th)/2;
+
+function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+
+function lineBreak(s){
+  if(s.length<22) return [s];
+  const words=s.split(" ");
+  const charCount=words.reduce((a,w)=>a+w.length,0);
+  let top=words.join(" "), bot="", diff=charCount;
+  for(let i=1;i<words.length-1;i++){
+    const t=words.slice(0,i).join(" "), b=words.slice(i).join(" ");
+    const d=Math.abs(t.length-b.length);
+    if(d<diff){ top=t; bot=b; diff=d; }
+  }
+  return [top,bot];
+}
+function textBlock(x,y,s,cls,lh=5.4){
+  const lines=lineBreak(s); const h=lh*lines.length; let out="";
+  lines.forEach((line,i)=>{ const dy=lh*(1+i)-h/2-lh*0.28;
+    out+=`<text x="${x}" y="${(y+dy).toFixed(2)}" text-anchor="middle" class="${cls}">${esc(line)}</text>`; });
+  return out;
+}
+
+/* deterministic confetti */
+function rng(seed){ let s=(seed*2654435761+1)>>>0||1; return ()=>{ s=(1103515245*s+12345)&0x7fffffff; return s/0x7fffffff; }; }
+function confetti(x,y,seed,cols){
+  const r=rng(seed); let out=""; let placed=0,att=0;
+  const fx0=x+FRAME_INSET, fy0=y+FRAME_INSET, fx1=x+SIDE-FRAME_INSET, fy1=y+SIDE-FRAME_INSET;
+  while(placed<11&&att<80){ att++;
+    const px=x+1.2+r()*(SIDE-2.4), py=y+1.2+r()*(SIDE-2.4);
+    if(px>fx0+0.4&&px<fx1-0.4&&py>fy0+0.4&&py<fy1-0.4) continue;
+    const rad=(0.32+r()*0.5).toFixed(2);
+    const col=cols[Math.floor(r()*cols.length)%cols.length];
+    out+=`<circle cx="${px.toFixed(2)}" cy="${py.toFixed(2)}" r="${rad}" fill="${col}" opacity="0.85"/>`;
+    placed++;
+  }
+  return out;
+}
+
+function frame(x,y,col){
+  const fi=FRAME_INSET;
+  return `<rect x="${x}" y="${y}" width="${SIDE}" height="${SIDE}" fill="${col}"/>`+
+    `<rect x="${x+fi}" y="${y+fi}" width="${SIDE-2*fi}" height="${SIDE-2*fi}" rx="${FIELD_RADIUS}" ry="${FIELD_RADIUS}" fill="${PAPER}"/>`;
+}
+
+/* QR: mimic python qrcode box_size=8 (=>0.8mm/module) + 4-module quiet zone */
+function qrGroup(text, cellX, cellY, nudge){
+  let qr; try{ qr=qrcode(0,'M'); qr.addData(text); qr.make(); }catch(e){ return ""; }
+  const n=qr.getModuleCount(), quiet=4, mod=0.8;
+  const qrMM=(n+quiet*2)*mod;
+  const x=cellX+(SIDE-qrMM)/2, y=cellY+(SIDE-qrMM)/2+(nudge||0);
+  let rects="";
+  for(let r=0;r<n;r++) for(let c=0;c<n;c++) if(qr.isDark(r,c))
+    rects+=`<rect x="${((c+quiet)*mod).toFixed(3)}" y="${((r+quiet)*mod).toFixed(3)}" width="${(mod*1.02).toFixed(3)}" height="${(mod*1.02).toFixed(3)}"/>`;
+  return `<g transform="translate(${x.toFixed(2)}, ${y.toFixed(2)})"><g fill="#16130f">${rects}</g></g>`;
+}
+
+const STYLE=`<style>
+  text{ fill:${INK}; }
+  .cut-line{ stroke:#2f3e46; stroke-width:0.25; }
+  .grid-line{ stroke:#2f3e46; stroke-width:0.25; }
+  .year{ font-family:'Oswald'; font-size:18px; font-weight:700; fill:${BRAND}; }
+  .artist{ font-family:'Oswald'; font-size:4.9px; font-weight:600; letter-spacing:0.4px; fill:${INK}; }
+  .title{ font-family:'Oswald'; font-size:5.0px; font-weight:400; fill:${INK}; }
+  .caption{ font-family:'Oswald'; font-size:3.0px; font-weight:600; letter-spacing:0.35px; fill:#ffffff; }
+  .footer{ font-family:'Oswald'; font-size:4.0px; font-weight:600; letter-spacing:0.8px; fill:${BRAND}; }
+</style>`;
+
+function cutMarks(){
+  let out="";
+  for(let ix=0;ix<=W;ix++){ const x=hmargin+ix*SIDE;
+    out+=`<line x1="${x}" y1="${vmargin-5}" x2="${x}" y2="${vmargin-1}" class="cut-line"/>`+
+         `<line x1="${x}" y1="${vmargin+th+1}" x2="${x}" y2="${vmargin+th+5}" class="cut-line"/>`; }
+  for(let iy=0;iy<=H;iy++){ const y=vmargin+iy*SIDE;
+    out+=`<line x1="${hmargin-5}" y1="${y}" x2="${hmargin-1}" y2="${y}" class="cut-line"/>`+
+         `<line x1="${hmargin+tw+1}" y1="${y}" x2="${hmargin+tw+5}" y2="${y}" class="cut-line"/>`; }
+  return out;
+}
+function footer(label){
+  return `<text x="${PAGE_W-hmargin}" y="${PAGE_H-6.5}" text-anchor="end" class="footer">JECKSTER · ALAAF · ${label}</text>`;
+}
+
+function buildFront(){
+  let s=STYLE+`<rect width="${PAGE_W}" height="${PAGE_H}" fill="#fff"/>`;
+  TRACKS.forEach((t,i)=>{
+    const ix=i%W, iy=Math.floor(i/W);
+    const x=hmargin+ix*SIDE, y=vmargin+iy*SIDE;
+    const col=PALETTE[i%PALETTE.length];
+    s+=frame(x,y,col);
+    s+=confetti(x,y,i+13,["#ffffff","#ffffff","#ffd23f"]);
+    const cx=x+SIDE/2, cy=y+SIDE/2;
+    s+=textBlock(cx,cy-13,t.artist.toUpperCase(),"artist");
+    s+=`<text x="${cx}" y="${cy+6.4}" text-anchor="middle" class="year">${t.year}</text>`;
+    s+=textBlock(cx,cy+17,t.title,"title");
+  });
+  s+=cutMarks()+footer("1a");
+  return s;
+}
+function buildBack(){
+  let s=STYLE+`<rect width="${PAGE_W}" height="${PAGE_H}" fill="#fff"/>`;
+  TRACKS.forEach((t,i)=>{
+    const ix=W-1-(i%W), iy=Math.floor(i/W);
+    const x=hmargin+ix*SIDE, y=vmargin+iy*SIDE;
+    s+=frame(x,y,BRAND);
+    s+=confetti(x,y,i+97,["#ffffff","#ffd23f"]);
+    s+=`<text x="${x+SIDE/2}" y="${y+4.0}" text-anchor="middle" class="caption">${CAPTION.toUpperCase()}</text>`;
+    s+=qrGroup(urlFor(t), x, y, 1.0);
+  });
+  s+=cutMarks()+footer("1b");
+  return s;
+}
+
+document.getElementById('pageFront').innerHTML=buildFront();
+document.getElementById('pageBack').innerHTML=buildBack();
+</script>
+</body>
+</html>

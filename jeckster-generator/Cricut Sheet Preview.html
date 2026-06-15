@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Jeckster — Cricut Print-then-Cut Sheet Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Archivo:ital,wght@0,600;0,800;1,800&display=swap" rel="stylesheet" />
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
+<style>
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html,body{ background:#74787e; }
+  body{ font-family:'Oswald',system-ui,sans-serif; padding:36px clamp(16px,4vw,56px) 100px; -webkit-font-smoothing:antialiased; }
+  .wrap{ max-width:1320px; margin:0 auto; }
+  .brief{ background:#fbfaf7; border-radius:16px; padding:24px 28px; box-shadow:0 16px 36px -22px rgba(0,0,0,.55); border:1px solid rgba(0,0,0,.06); margin-bottom:30px; }
+  .brief h1{ font-family:'Archivo'; font-weight:800; font-style:italic; font-size:25px; margin-bottom:8px; }
+  .brief h1 .r{ color:#cf1f2e; }
+  .brief p{ color:#3c3c40; font-size:14px; line-height:1.55; max-width:84ch; }
+  .brief code{ background:#efece5; border-radius:5px; padding:1px 6px; font-family:ui-monospace,Menlo,monospace; font-size:12.5px; }
+  .legend{ display:flex; gap:18px; flex-wrap:wrap; margin-top:14px; font-size:12.5px; color:#3c3c40; }
+  .legend span{ display:inline-flex; align-items:center; gap:7px; }
+  .sw{ width:22px; height:0; border-top:2px solid #1f6fff; }
+  .sw.reg{ width:14px; height:14px; border:2px solid #111; border-top:none; }
+  .sheets{ display:flex; gap:26px; flex-wrap:wrap; align-items:flex-start; }
+  .sheet{ background:#fbfaf7; border-radius:14px; padding:14px; box-shadow:0 18px 38px -22px rgba(0,0,0,.6); border:1px solid rgba(0,0,0,.06); }
+  .sheet h2{ font-family:'Archivo'; font-weight:800; font-size:14px; color:#16161a; margin:2px 2px 10px; }
+  .sheet h2 small{ display:block; font-family:'Oswald'; font-weight:500; font-size:11.5px; color:#7a7a80; }
+  .page{ width:360px; height:auto; display:block; background:#fff; box-shadow:0 0 0 1px rgba(0,0,0,.08); }
+  .foot{ color:#e9e6df; font-size:12.5px; text-align:center; margin-top:44px; line-height:1.6; }
+  .foot b{ color:#fff; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brief">
+    <h1>Jeckster — <span class="r">Cricut Print-then-Cut sheet</span></h1>
+    <p>Output of the generator with <code>cricut = true</code>: a centred <b>3 × 4 block of rounded 57 mm cards</b> (12 per A4 sheet), <b>1 mm bleed</b> under each card, a separate <b>cut-line layer</b> on the front (blue hairlines), and the back <b>mirrored</b> for duplex. Cards are 57 mm so 3 columns fit your Explore 3's A4 Print-then-Cut width (~183 mm). No crop marks — the white margins are reserved for the registration marks Cricut prints. The faint dashed boxes here just show where Cricut will place those marks; <b>your file stays empty there.</b></p>
+    <div class="legend">
+      <span><i class="sw"></i> Cut line (rounded card outline)</span>
+      <span><i class="sw reg"></i> Cricut registration zone (kept white)</span>
+      <span>Card art bleeds 1&nbsp;mm past the cut</span>
+    </div>
+  </div>
+
+  <div class="sheets">
+    <div class="sheet">
+      <h2>Front sheet — build/1a.svg<small>upload to Design Space · flatten art · 12 cut lines</small></h2>
+      <svg class="page" id="pageFront" viewBox="0 0 210 297" xmlns="http://www.w3.org/2000/svg"></svg>
+    </div>
+    <div class="sheet">
+      <h2>Back sheet — build/1b.svg<small>duplex-print on the reverse · mirrored</small></h2>
+      <svg class="page" id="pageBack" viewBox="0 0 210 297" xmlns="http://www.w3.org/2000/svg"></svg>
+    </div>
+  </div>
+
+  <div class="foot">
+    Geometry matches <b>render_cricut_svg()</b> exactly. Print at 100% / actual size, flip on the long edge.<br />
+    Files: <b>jeckster-generator/mkhitsgame.py</b> (set <code style="color:#fff">cricut = true</code>), <b>JECKSTER_NOTES.md</b>, <b>mkhitsgame.toml.example</b>.
+  </div>
+</div>
+
+<script>
+/* ---- constants mirror mkhitsgame.py (cricut mode) ---- */
+const PAGE_W=210, PAGE_H=297, SIDE=57;
+const COLS=3, ROWS=4, GAP=3.0, BLEED=1.0, CORNER=4.0, FI=5.0, FIELD_R=3.0;
+const BRAND="#cf1f2e", PAPER="#ffffff", INK="#1b1b1f", CUT="#1f6fff";
+const PALETTE=["#f0a92e","#2c8f86","#d23f93","#6b3fa0","#ec6a3a"];
+const CAPTION="Scan & loss jonn!";
+const URL_PREFIX="https://your-server.example/jeckster/";
+
+const TRACKS=[
+  {artist:"Willi Ostermann", title:"Heimweh nach Köln", year:1936, md5:"a1f09c3e7b2d4f6981ac0e5b7d3f1029"},
+  {artist:"Karl Berbuer", title:"Heidewitzka, Herr Kapitän", year:1949, md5:"b2e18d4f6c3a5092f1bd2e6c8a4f3120"},
+  {artist:"Trude Herr", title:"Ich will keine Schokolade", year:1965, md5:"c3d27e5a7d4b61a3029ce7d9b5a04231"},
+  {artist:"Bläck Fööss", title:"Drink doch eine met", year:1973, md5:"d4c36f6b8e5c72b4130df8eac6b15342"},
+  {artist:"Bläck Fööss", title:"Mer losse d'r Dom en Kölle", year:1985, md5:"e5b45a7c9f6d83c5241ea90fd7c26453"},
+  {artist:"Höhner", title:"Echte Fründe", year:1990, md5:"f6a5698da07e94d63520fba10e8d3756"},
+  {artist:"De Räuber", title:"Wenn et Trömmelche jeht", year:1998, md5:"07b6789ebf18a5e74630cb21f9e48675"},
+  {artist:"Höhner", title:"Viva Colonia", year:2003, md5:"18c789afc029b6f857410dc320a59786"},
+  {artist:"Brings", title:"Superjeilezick", year:2008, md5:"29d89ab0d13ac70968521ed431b60897"},
+  {artist:"Kasalla", title:"Pirate", year:2013, md5:"3ae9abc1e24bd81a79632fe542c719a8"},
+  {artist:"Cat Ballou", title:"Et jitt kei Wood", year:2014, md5:"4bf0bcd2f35ce92b8a0743ff653d82b9"},
+  {artist:"Querbeat", title:"Nie mehr Fastelovend", year:2018, md5:"5c01cde3046dfa3c9b18540076e493ca"},
+];
+const urlFor=t=>URL_PREFIX+t.md5+".mp4";
+
+const blockW=COLS*SIDE+(COLS-1)*GAP, blockH=ROWS*SIDE+(ROWS-1)*GAP;
+const hmargin=(PAGE_W-blockW)/2, vmargin=(PAGE_H-blockH)/2;
+
+function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+function lineBreak(s){
+  if(s.length<22) return [s];
+  const w=s.split(" "), cc=w.reduce((a,x)=>a+x.length,0);
+  let top=w.join(" "), bot="", diff=cc;
+  for(let i=1;i<w.length-1;i++){ const t=w.slice(0,i).join(" "), b=w.slice(i).join(" "); const d=Math.abs(t.length-b.length); if(d<diff){top=t;bot=b;diff=d;} }
+  return [top,bot];
+}
+function textBlock(x,y,s,cls,lh=5.4){
+  const lines=lineBreak(s), h=lh*lines.length; let out="";
+  lines.forEach((line,i)=>{ const dy=lh*(1+i)-h/2-lh*0.28; out+=`<text x="${x}" y="${(y+dy).toFixed(2)}" text-anchor="middle" class="${cls}">${esc(line)}</text>`; });
+  return out;
+}
+function rng(seed){ let s=(seed*2654435761+1)>>>0||1; return ()=>{ s=(1103515245*s+12345)&0x7fffffff; return s/0x7fffffff; }; }
+function confetti(x,y,seed,cols){
+  const r=rng(seed); let out="",placed=0,att=0;
+  const fx0=x+FI,fy0=y+FI,fx1=x+SIDE-FI,fy1=y+SIDE-FI;
+  while(placed<11&&att<80){ att++;
+    const px=x+1.2+r()*(SIDE-2.4), py=y+1.2+r()*(SIDE-2.4);
+    if(px>fx0+0.4&&px<fx1-0.4&&py>fy0+0.4&&py<fy1-0.4) continue;
+    out+=`<circle cx="${px.toFixed(2)}" cy="${py.toFixed(2)}" r="${(0.32+r()*0.5).toFixed(2)}" fill="${cols[Math.floor(r()*cols.length)%cols.length]}" opacity="0.85"/>`;
+    placed++;
+  }
+  return out;
+}
+function qrGroup(text,x,y){
+  let qr; try{ qr=qrcode(0,'M'); qr.addData(text); qr.make(); }catch(e){ return ""; }
+  const n=qr.getModuleCount(), quiet=4, mod=0.8, qrMM=(n+quiet*2)*mod;
+  const qx=x+(SIDE-qrMM)/2, qy=y+(SIDE-qrMM)/2+1.0;
+  let rects="";
+  for(let r=0;r<n;r++) for(let c=0;c<n;c++) if(qr.isDark(r,c))
+    rects+=`<rect x="${((c+quiet)*mod).toFixed(3)}" y="${((r+quiet)*mod).toFixed(3)}" width="${(mod*1.02).toFixed(3)}" height="${(mod*1.02).toFixed(3)}"/>`;
+  return `<g transform="translate(${qx.toFixed(2)}, ${qy.toFixed(2)})"><g fill="#16130f">${rects}</g></g>`;
+}
+
+const STYLE=`<style>
+  text{ fill:${INK}; }
+  .year{ font-family:'Oswald'; font-size:18px; font-weight:700; fill:${BRAND}; }
+  .artist{ font-family:'Oswald'; font-size:4.9px; font-weight:600; letter-spacing:0.4px; fill:${INK}; }
+  .title{ font-family:'Oswald'; font-size:5.0px; font-weight:400; fill:${INK}; }
+  .caption{ font-family:'Oswald'; font-size:3.0px; font-weight:600; letter-spacing:0.35px; fill:#fff; }
+</style>`;
+
+/* faint guides (NOT part of the real file) showing Cricut's registration zone */
+function regGuides(){
+  const m=8; // approx margin where Cricut puts marks
+  const L=10;
+  let g=`<g stroke="#111" stroke-width="0.3" fill="none" opacity="0.5" stroke-dasharray="1.5 1.2">`;
+  // four corner L-marks just inside the page
+  const pts=[[m,m,1,1],[PAGE_W-m,m,-1,1],[m,PAGE_H-m,1,-1],[PAGE_W-m,PAGE_H-m,-1,-1]];
+  pts.forEach(([px,py,sx,sy])=>{ g+=`<path d="M ${px} ${py+sy*L} L ${px} ${py} L ${px+sx*L} ${py}"/>`; });
+  g+=`</g>`;
+  return g;
+}
+
+function buildSheet(mode){
+  let s=STYLE+`<rect width="${PAGE_W}" height="${PAGE_H}" fill="#fff"/>`;
+  let art="", cut="";
+  TRACKS.forEach((t,i)=>{
+    let col=i%COLS; const row=Math.floor(i/COLS);
+    if(mode==="qr") col=(COLS-1)-col;
+    const x=hmargin+col*(SIDE+GAP), y=vmargin+row*(SIDE+GAP);
+    const cx=x+SIDE/2, cy=y+SIDE/2;
+    const frame = mode==="title" ? PALETTE[i%PALETTE.length] : BRAND;
+    art+=`<rect x="${(x-BLEED).toFixed(2)}" y="${(y-BLEED).toFixed(2)}" width="${(SIDE+2*BLEED).toFixed(2)}" height="${(SIDE+2*BLEED).toFixed(2)}" rx="${(CORNER+BLEED).toFixed(2)}" ry="${(CORNER+BLEED).toFixed(2)}" fill="${frame}"/>`;
+    art+=`<rect x="${(x+FI).toFixed(2)}" y="${(y+FI).toFixed(2)}" width="${(SIDE-2*FI).toFixed(2)}" height="${(SIDE-2*FI).toFixed(2)}" rx="${FIELD_R}" ry="${FIELD_R}" fill="${PAPER}"/>`;
+    art+= mode==="title" ? confetti(x,y,i+13,["#ffffff","#ffffff","#ffd23f"]) : confetti(x,y,i+97,["#ffffff","#ffd23f"]);
+    if(mode==="title"){
+      art+=textBlock(cx,cy-0.21*SIDE,t.artist.toUpperCase(),"artist");
+      art+=`<text x="${cx}" y="${(cy+0.105*SIDE).toFixed(2)}" text-anchor="middle" class="year">${t.year}</text>`;
+      art+=textBlock(cx,cy+0.275*SIDE,t.title,"title");
+      cut+=`<rect x="${x.toFixed(2)}" y="${y.toFixed(2)}" width="${SIDE}" height="${SIDE}" rx="${CORNER}" ry="${CORNER}" fill="none" stroke="${CUT}" stroke-width="0.4"/>`;
+    } else {
+      art+=`<text x="${cx}" y="${(y+4.0).toFixed(2)}" text-anchor="middle" class="caption">${CAPTION.toUpperCase()}</text>`;
+      art+=qrGroup(urlFor(t),x,y);
+    }
+  });
+  s+=`<g id="print">${art}</g>`;
+  if(cut) s+=`<g id="cut">${cut}</g>`;
+  s+=regGuides();
+  return s;
+}
+
+document.getElementById('pageFront').innerHTML=buildSheet("title");
+document.getElementById('pageBack').innerHTML=buildSheet("qr");
+</script>
+</body>
+</html>

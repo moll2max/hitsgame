@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/ProgramData/chocolatey/lib/rsvg-convert/**)",
+      "Bash(xargs cat)",
+      "Read(//c/Windows/Fonts/**)",
+      "Read(//c/Users/Maximilian Moll/AppData/Local/Microsoft/Windows/Fonts/**)"
+    ]
+  }
+}

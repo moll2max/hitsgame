@@ -12,6 +12,7 @@ from __future__ import annotations
 import html
 import os
 import os.path
+import re
 import subprocess
 import sys
 import tomllib
@@ -38,6 +39,19 @@ CARD_INSET_MM = 2.4
 CARD_WIDTH = 3
 CARD_HEIGHT = 4
 FOOTER_MARGIN_MM = 12.0
+
+# --- Jeckster design tokens --------------------------------------------------
+FRAME_INSET_MM = 5.0
+FIELD_RADIUS_MM = 3.0
+
+# --- Cricut Print-then-Cut mode ----------------------------------------------
+CRICUT_CARD_SIDE_MM = 57.0
+CRICUT_COLS = 3
+CRICUT_ROWS = 4
+CRICUT_GAP_MM = 3.0
+CRICUT_BLEED_MM = 1.0
+CARD_CORNER_MM = 4.0
+
 TRACK_CACHE_PATH = os.path.join("build", "track_cache.json")
 
 
@@ -801,69 +815,164 @@ class Config(NamedTuple):
     # Whether to include crop marks in the output that indicate where to cut.
     crop_marks: bool
 
-    page_gradient_start: str = "#fff2dd"
-    page_gradient_mid: str = "#ffe9ef"
-    page_gradient_end: str = "#dff4ff"
-    qr_page_background: str = "#f7fbff"
+    # --- Jeckster appearance (all optional, sensible defaults) ---------------
+    display_font: str = "Oswald"
+    brand_color: str = "#cf1f2e"
+    paper_color: str = "#ffffff"
+    ink_color: str = "#1b1b1f"
+    accent_palette: Tuple[str, ...] = (
+        "#f0a92e",  # gold
+        "#2c8f86",  # teal
+        "#d23f93",  # magenta
+        "#6b3fa0",  # purple
+        "#ec6a3a",  # coral
+    )
+    qr_caption: str = "Scan & loss jonn!"
+    page_background: str = "#ffffff"
+    confetti: bool = True
+    cricut: bool = False
+    cut_color: str = "#1f6fff"
 
     @staticmethod
     def load(fname: str) -> Config:
         with open(fname, "rb") as f:
             toml = tomllib.load(f)
-            return Config(
-                url_prefix=toml["url_prefix"],
-                font=toml["font"],
-                page_gradient_start=toml.get("page_gradient_start", "#fff2dd"),
-                page_gradient_mid=toml.get("page_gradient_mid", "#ffe9ef"),
-                page_gradient_end=toml.get("page_gradient_end", "#dff4ff"),
-                qr_page_background=toml.get("qr_page_background", "#f7fbff"),
-                grid=toml["grid"],
-                crop_marks=toml["crop_marks"],
-            )
+        palette = toml.get("accent_palette")
+        return Config(
+            url_prefix=toml["url_prefix"],
+            font=toml.get("font", "Oswald"),
+            grid=toml["grid"],
+            crop_marks=toml["crop_marks"],
+            display_font=toml.get("display_font", "Oswald"),
+            brand_color=toml.get("brand_color", "#cf1f2e"),
+            paper_color=toml.get("paper_color", "#ffffff"),
+            ink_color=toml.get("ink_color", "#1b1b1f"),
+            accent_palette=tuple(palette) if palette else (
+                "#f0a92e", "#2c8f86", "#d23f93", "#6b3fa0", "#ec6a3a",
+            ),
+            qr_caption=toml.get("qr_caption", "Scan & loss jonn!"),
+            page_background=toml.get("page_background", "#ffffff"),
+            confetti=toml.get("confetti", True),
+            cricut=toml.get("cricut", False),
+            cut_color=toml.get("cut_color", "#1f6fff"),
+        )
 
 
-def line_break_text(s: str) -> List[str]:
+def _join_tokens(tokens: List[str]) -> str:
+    """Join tokens with a space, except directly after a / (no space needed)."""
+    if not tokens:
+        return ""
+    result = tokens[0]
+    for t in tokens[1:]:
+        result += t if result.endswith("/") else (" " + t)
+    return result
+
+
+def line_break_text(s: str, max_chars_per_line: int = 20) -> List[str]:
     """
-    Line break the artist and title so they (hopefully) fit on a card. This
-    is a hack based on string lengths, but it's good enough for most cases.
+    Greedily wrap text into at most 3 lines of at most max_chars_per_line
+    characters. Breaks at spaces, after / (slash stays on the preceding line),
+    after , (comma stays on the preceding line), and around & (treated as a
+    standalone word). Surplus words beyond 3 lines are folded onto the 3rd.
     """
-    if len(s) < 24:
+    # Normalise: space after bare comma, spaces around bare ampersand.
+    normalized = re.sub(r",(?!\s)", ", ", s)
+    normalized = re.sub(r"\s*&\s*", " & ", normalized).strip()
+
+    # Tokenize: split on whitespace, then sub-split after each / within chunks.
+    raw_tokens: List[str] = []
+    for chunk in re.split(r"\s+", normalized):
+        if not chunk:
+            continue
+        parts = re.split(r"(?<=/)", chunk)
+        raw_tokens.extend(p for p in parts if p)
+
+    if not raw_tokens:
         return [s]
 
-    words = s.split(" ")
-    char_count = sum(len(word) for word in words)
+    # Fast path: rejoined form fits on one line.
+    joined = _join_tokens(raw_tokens)
+    if len(joined) <= max_chars_per_line:
+        return [joined]
 
-    # The starting situation is everything on the first line. We'll try
-    # out every possible line break and pick the one with the most even
-    # distribution (by characters in the string, not true text width).
-    top, bot = " ".join(words), ""
-    diff = char_count
+    lines: List[str] = []
+    current: List[str] = []
+    current_len = 0
 
-    # Try line-breaking between every word.
-    for i in range(1, len(words) - 1):
-        w1, w2 = words[:i], words[i:]
-        t, b = " ".join(w1), " ".join(w2)
-        d = abs(len(t) - len(b))
-        if d < diff:
-            top, bot, diff = t, b, d
+    for token in raw_tokens:
+        sep = 0 if (current and current[-1].endswith("/")) else (1 if current else 0)
 
-    return [top, bot]
+        if not current:
+            current.append(token)
+            current_len = len(token)
+        elif current_len + sep + len(token) <= max_chars_per_line:
+            current.append(token)
+            current_len += sep + len(token)
+        elif len(lines) < 2:
+            lines.append(_join_tokens(current))
+            current = [token]
+            current_len = len(token)
+        else:
+            # Cap at 3 lines: fold remaining tokens onto the third line.
+            current.append(token)
+            current_len += sep + len(token)
+
+    if current:
+        lines.append(_join_tokens(current))
+
+    return lines
 
 
-def render_text_svg(x_mm: float, y_mm: float, s: str, class_: str) -> Iterable[str]:
+def render_text_svg(
+    x_mm: float,
+    y_mm: float,
+    s: str,
+    class_: str,
+    line_height_mm: float = 5.4,
+    max_width_mm: float | None = None,
+    max_chars_per_line: int = 20,
+) -> Iterable[str]:
     """
-    Render the artist or title, broken across lines if needed.
+    Render text broken across lines, vertically centred around y_mm.
+    max_chars_per_line controls both where lines are broken and when scaling
+    kicks in. Two scaling modes:
+      - Per-line textLength: for a single unbreakable word longer than the limit.
+      - Whole-block SVG scale: when overflow was folded onto line 3 (meaning the
+        content would need 4+ lines); the entire block is scaled down uniformly
+        around (x_mm, y_mm) so it fits in 3 lines without horizontal overflow.
     """
-    lines = line_break_text(s)
-    line_height_mm = 6
+    lines = line_break_text(s, max_chars_per_line)
+
+    # Detect overflow folded onto line 3 and compute a uniform block scale.
+    block_scale = 1.0
+    if len(lines) == 3 and len(lines[2]) > max_chars_per_line:
+        virtual_lines = 2 + (len(lines[2]) + max_chars_per_line - 1) // max_chars_per_line
+        block_scale = 3.0 / virtual_lines
+
     h_mm = line_height_mm * len(lines)
 
-    for i, line in enumerate(lines):
-        dy_mm = line_height_mm * (1 + i) - h_mm / 2
+    if block_scale < 1.0:
         yield (
-            f'<text x="{x_mm}" y="{y_mm + dy_mm}" text-anchor="middle" '
-            f'class="{class_}">{html.escape(line)}</text>'
+            f'<g transform="translate({x_mm:.3f} {y_mm:.3f})'
+            f' scale({block_scale:.4f})'
+            f' translate({-x_mm:.3f} {-y_mm:.3f})">'
         )
+
+    for i, line in enumerate(lines):
+        dy_mm = line_height_mm * (1 + i) - h_mm / 2 - line_height_mm * 0.28
+        # Per-line textLength only when not already covered by block_scale.
+        line_scale = (
+            f' textLength="{max_width_mm:.1f}" lengthAdjust="spacingAndGlyphs"'
+            if block_scale == 1.0 and max_width_mm is not None and len(line) > max_chars_per_line
+            else ""
+        )
+        yield (
+            f'<text x="{x_mm}" y="{y_mm + dy_mm}" text-anchor="middle"'
+            f' class="{class_}"{line_scale}>{html.escape(line)}</text>'
+        )
+
+    if block_scale < 1.0:
+        yield "</g>"
 
 
 def page_svg_prefix() -> str:
@@ -876,38 +985,78 @@ def page_svg_prefix() -> str:
 
 def render_page_style(config: Config) -> str:
     return f"""
-            <defs>
-              <linearGradient id="pageGlow" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="{config.page_gradient_start}" />
-                <stop offset="48%" stop-color="{config.page_gradient_mid}" />
-                <stop offset="100%" stop-color="{config.page_gradient_end}" />
-              </linearGradient>
-            </defs>
-            <style>
-            text {{ font-family: {config.font!r}; fill: #1f2933; }}
-            .cut-line {{ stroke: #2f3e46; stroke-width: 0.2; }}
-            .grid-line {{ stroke: #9aa5ad; stroke-width: 0.16; }}
-            .qr-safe-circle {{ fill: #ffffff; }}
-            .year {{ font-size: 16px; font-weight: 900; fill: #1f2933; }}
-            .artist {{ font-size: 5.2px; font-weight: 700; }}
-            .title {{ font-size: 5.2px; font-weight: 500; font-style: italic; fill: #41525f; }}
-            .footer {{ font-size: 4.2px; font-weight: 700; letter-spacing: 0.7px; fill: #52606d; }}
-            </style>
-            """
+    <style>
+      text {{ fill: {config.ink_color}; }}
+      .cut-line {{ stroke: #2f3e46; stroke-width: 0.25; }}
+      .grid-line {{ stroke: #2f3e46; stroke-width: 0.25; }}
+      .year {{ font-family: {config.display_font!r}; font-size: 18px; font-weight: 700; fill: {config.brand_color}; }}
+      .artist {{ font-family: {config.display_font!r}; font-size: 4.9px; font-weight: 600; letter-spacing: 0.4px; fill: {config.ink_color}; }}
+      .title {{ font-family: {config.display_font!r}; font-size: 5.0px; font-weight: 400; fill: {config.ink_color}; }}
+      .caption {{ font-family: {config.display_font!r}; font-size: 3.0px; font-weight: 600; letter-spacing: 0.35px; fill: #ffffff; }}
+      .footer {{ font-family: {config.display_font!r}; font-size: 4.0px; font-weight: 600; letter-spacing: 0.8px; fill: #ffffff; }}
+    </style>
+    """
 
 
-def render_page_background(parts: List[str], config: Config, mode: Literal["qr"] | Literal["title"]) -> None:
-    fill = config.qr_page_background if mode == "qr" else "url(#pageGlow)"
+def render_page_background(parts: List[str], config: Config) -> None:
     parts.append(
-        f'<rect x="0" y="0" width="{PAGE_WIDTH_MM}" height="{PAGE_HEIGHT_MM}" fill="{fill}" />'
+        f'<rect x="0" y="0" width="{PAGE_WIDTH_MM}" height="{PAGE_HEIGHT_MM}" fill="{config.page_background}" />'
     )
 
 
-def render_qr_safe_circle(parts: List[str], x_mm: float, y_mm: float, side_mm: float, qr_mm: float) -> None:
-    radius_mm = qr_mm / 2 + 4.2
-    cx_mm = x_mm + side_mm / 2
-    cy_mm = y_mm + side_mm / 2
-    parts.append(f'<circle cx="{cx_mm}" cy="{cy_mm}" r="{radius_mm}" class="qr-safe-circle" />')
+def _rng(seed: int):
+    """Tiny deterministic LCG so confetti is reproducible per card."""
+    state = (seed * 2654435761 + 1) & 0xFFFFFFFF or 1
+
+    def nxt() -> float:
+        nonlocal state
+        state = (1103515245 * state + 12345) & 0x7FFFFFFF
+        return state / 0x7FFFFFFF
+
+    return nxt
+
+
+def render_confetti(
+    parts: List[str], x_mm: float, y_mm: float, side_mm: float, seed: int, colors: Tuple[str, ...]
+) -> None:
+    """
+    Scatter a handful of small dots on the coloured frame band only (i.e. the
+    cell minus the inner white field), so they never collide with text or QR.
+    """
+    rnd = _rng(seed)
+    inset = FRAME_INSET_MM
+    fx0, fy0 = x_mm + inset, y_mm + inset
+    fx1, fy1 = x_mm + side_mm - inset, y_mm + side_mm - inset
+    placed, attempts = 0, 0
+    while placed < 11 and attempts < 80:
+        attempts += 1
+        px = x_mm + 1.2 + rnd() * (side_mm - 2.4)
+        py = y_mm + 1.2 + rnd() * (side_mm - 2.4)
+        # Reject anything inside the white field.
+        if fx0 + 0.4 < px < fx1 - 0.4 and fy0 + 0.4 < py < fy1 - 0.4:
+            continue
+        r = 0.32 + rnd() * 0.5
+        col = colors[int(rnd() * len(colors)) % len(colors)]
+        parts.append(
+            f'<circle cx="{px:.2f}" cy="{py:.2f}" r="{r:.2f}" fill="{col}" opacity="0.85" />'
+        )
+        placed += 1
+
+
+def render_card_frame(parts: List[str], x_mm: float, y_mm: float, side_mm: float, frame_color: str, config: Config) -> None:
+    """
+    Draw one card: a full-bleed coloured frame (square, meets the cut line) and
+    a rounded white inner field.
+    """
+    parts.append(
+        f'<rect x="{x_mm}" y="{y_mm}" width="{side_mm}" height="{side_mm}" fill="{frame_color}" />'
+    )
+    fi = FRAME_INSET_MM
+    parts.append(
+        f'<rect x="{x_mm + fi}" y="{y_mm + fi}" '
+        f'width="{side_mm - 2 * fi}" height="{side_mm - 2 * fi}" '
+        f'rx="{FIELD_RADIUS_MM}" ry="{FIELD_RADIUS_MM}" fill="{config.paper_color}" />'
+    )
 
 
 def build_pdf_command(pdf_inputs: List[str]) -> List[str]:
@@ -944,13 +1093,18 @@ class Table(NamedTuple):
         return len(self.cells) >= self.width * self.height
 
     def render_svg(
-        self, config: Config, mode: Literal["qr"] | Literal["title"], page_footer: str
+        self,
+        config: Config,
+        mode: Literal["qr"] | Literal["title"],
+        page_footer: str,
+        card_offset: int = 0,
     ) -> str:
         """
-        Render the front of the page as svg. The units are in millimeters.
+        Render one side of the page as svg. The units are in millimeters.
+        `card_offset` is the global index of the first card on this page, used
+        to keep the front frame colours cycling continuously across pages.
         """
         side_mm = CARD_SIDE_MM
-
         tw_mm = side_mm * self.width
         th_mm = side_mm * self.height
         hmargin_mm = (PAGE_WIDTH_MM - tw_mm) / 2
@@ -960,7 +1114,63 @@ class Table(NamedTuple):
         parts: List[str] = []
         parts.append(page_svg_prefix())
         parts.append(render_page_style(config))
-        render_page_background(parts, config, mode)
+        render_page_background(parts, config)
+
+        # --- 1. Draw the cards first (opaque frames) -------------------------
+        for i, track in enumerate(self.cells):
+            if mode == "qr":
+                # Mirror over the x-axis so the QR codes line up behind the
+                # titles when printed double-sided (flip on the long edge).
+                ix = self.width - 1 - (i % self.width)
+                iy = i // self.width
+                cell_x_mm = hmargin_mm + ix * side_mm
+                cell_y_mm = vmargin_mm + iy * side_mm
+
+                render_card_frame(parts, cell_x_mm, cell_y_mm, side_mm, config.brand_color, config)
+                if config.confetti:
+                    render_confetti(parts, cell_x_mm, cell_y_mm, side_mm, i + 97, ("#ffffff", "#ffd23f"))
+
+                # Caption on the red band, just above the white field.
+                parts.append(
+                    f'<text x="{cell_x_mm + side_mm / 2}" y="{cell_y_mm + 4.0}" '
+                    f'text-anchor="middle" class="caption">{html.escape(config.qr_caption.upper())}</text>'
+                )
+
+                # Center the QR on the white field (not resized; if URLs get
+                # longer the code simply grows, still well within the field).
+                qr_path, qr_mm = track.qr_svg()
+                x_mm = cell_x_mm + (side_mm - qr_mm) / 2
+                y_mm = cell_y_mm + (side_mm - qr_mm) / 2 + 1.0  # nudge down for the caption
+                parts.append(f'<g transform="translate({x_mm}, {y_mm})">')
+                parts.append(qr_path)
+                parts.append("</g>")
+
+            if mode == "title":
+                ix = i % self.width
+                iy = i // self.width
+                cell_x_mm = hmargin_mm + ix * side_mm
+                cell_y_mm = vmargin_mm + iy * side_mm
+
+                frame_color = config.accent_palette[(card_offset + i) % len(config.accent_palette)]
+                render_card_frame(parts, cell_x_mm, cell_y_mm, side_mm, frame_color, config)
+                if config.confetti:
+                    render_confetti(parts, cell_x_mm, cell_y_mm, side_mm, card_offset + i + 13, ("#ffffff", "#ffffff", "#ffd23f"))
+
+                cx_mm = cell_x_mm + 0.5 * side_mm
+                cy_mm = cell_y_mm + 0.5 * side_mm
+                text_w = side_mm - 2 * FRAME_INSET_MM - 4.0  # usable text width
+
+                # Artist (uppercase) above, year hero centered, title below.
+                for part in render_text_svg(cx_mm, cy_mm - 13.0, track.artist.upper(), "artist", max_width_mm=text_w, max_chars_per_line=16):
+                    parts.append(part)
+                parts.append(
+                    f'<text x="{cx_mm}" y="{cy_mm + 6.4}" text-anchor="middle" '
+                    f'class="year">{track.year}</text>'
+                )
+                for part in render_text_svg(cx_mm, cy_mm + 17.0, track.title, "title", max_width_mm=text_w):
+                    parts.append(part)
+
+        # --- 2. Draw grid + crop marks ON TOP so they stay visible -----------
         if config.grid:
             parts.append(
                 f'<rect x="{hmargin_mm}" y="{vmargin_mm}" '
@@ -969,7 +1179,7 @@ class Table(NamedTuple):
             )
         for ix in range(0, self.width + 1):
             x_mm = hmargin_mm + ix * side_mm
-            if config.grid and ix > 0 and ix <= self.width:
+            if config.grid and ix > 0 and ix < self.width:
                 parts.append(
                     f'<line x1="{x_mm}" y1="{vmargin_mm}" '
                     f'x2="{x_mm}" y2="{vmargin_mm + th_mm}" class="grid-line" />'
@@ -982,7 +1192,7 @@ class Table(NamedTuple):
 
         for iy in range(0, self.height + 1):
             y_mm = vmargin_mm + iy * side_mm
-            if config.grid and iy > 0 and iy <= self.height:
+            if config.grid and iy > 0 and iy < self.height:
                 parts.append(
                     f'<line x1="{hmargin_mm}" y1="{y_mm}" '
                     f'x2="{hmargin_mm + tw_mm}" y2="{y_mm}" class="grid-line" />'
@@ -993,48 +1203,119 @@ class Table(NamedTuple):
                     f'<line x1="{hmargin_mm + tw_mm + 1}" y1="{y_mm}" x2="{hmargin_mm + tw_mm + 5}" y2="{y_mm}" class="cut-line" />'
                 )
 
-        for i, track in enumerate(self.cells):
-            if mode == "qr":
-                # Note, we mirror over the x-axis, to match the titles codes
-                # when printed double-sided.
-                ix = self.width - 1 - (i % self.width)
-                iy = i // self.width
-                cell_x_mm = hmargin_mm + ix * side_mm
-                cell_y_mm = vmargin_mm + iy * side_mm
-                qr_path, qr_mm = track.qr_svg()
-                render_qr_safe_circle(parts, cell_x_mm, cell_y_mm, side_mm, qr_mm)
-                # I'm lazy so we center the QR codes, we don't resize them. If
-                # the urls get longer, then the QR codes will cover a larger
-                # area of the cards.
-                x_mm = cell_x_mm + (side_mm - qr_mm) / 2
-                y_mm = cell_y_mm + (side_mm - qr_mm) / 2
-                parts.append(f'<g transform="translate({x_mm}, {y_mm})">')
-                parts.append(qr_path)
-                parts.append(f"</g>")
-
-            if mode == "title":
-                ix = i % self.width
-                iy = i // self.width
-                cell_x_mm = hmargin_mm + ix * side_mm
-                cell_y_mm = vmargin_mm + iy * side_mm
-                x_mm = cell_x_mm + 0.5 * side_mm
-                y_mm = cell_y_mm + 0.5 * side_mm
-                parts.append(
-                    f'<text x="{x_mm}" y="{y_mm + 6.8}" text-anchor="middle" '
-                    f'class="year">{track.year}</text>'
-                )
-                for part in render_text_svg(x_mm, y_mm - 17, track.artist, "artist"):
-                    parts.append(part)
-                for part in render_text_svg(x_mm, y_mm + 23, track.title, "title"):
-                    parts.append(part)
-
+        # --- 3. Footer (dark so it reads on the white margin) ----------------
         parts.append(
             f'<text x="{PAGE_WIDTH_MM - hmargin_mm}" y="{PAGE_HEIGHT_MM - 6.5}" text-anchor="end" '
-            f'class="footer">A4 PRINT READY · {html.escape(page_footer)}</text>'
+            f'class="footer" style="fill:{config.brand_color}">JECKSTER · ALAAF · {html.escape(page_footer)}</text>'
         )
 
         parts.append("</svg>")
+        return "\n".join(parts)
 
+    def render_cricut_svg(
+        self,
+        config: Config,
+        mode: Literal["qr"] | Literal["title"],
+        card_offset: int = 0,
+    ) -> str:
+        """
+        Render one Cricut Print-then-Cut sheet (A4): a centred 3x4 block of
+        ROUNDED 57mm cards with ~1mm bleed and, on the FRONT, a separate
+        cut-line layer (<g id="cut">). The QR side is horizontally mirrored so
+        it lines up when you duplex-print and flip on the long edge. No crop
+        marks / grid / footer -- the wide white margins are reserved for the
+        registration marks Cricut prints inside Design Space.
+        """
+        cols, rows = CRICUT_COLS, CRICUT_ROWS
+        side = CRICUT_CARD_SIDE_MM
+        bleed = CRICUT_BLEED_MM
+        gap = CRICUT_GAP_MM
+        corner = CARD_CORNER_MM
+        fi = FRAME_INSET_MM
+
+        block_w = cols * side + (cols - 1) * gap
+        block_h = rows * side + (rows - 1) * gap
+        hmargin = (PAGE_WIDTH_MM - block_w) / 2
+        vmargin = (PAGE_HEIGHT_MM - block_h) / 2
+
+        art: List[str] = []
+        cut: List[str] = []
+
+        for i, track in enumerate(self.cells):
+            col = i % cols
+            row = i // cols
+            if mode == "qr":
+                col = (cols - 1) - col  # mirror for duplex (flip long edge)
+            x = hmargin + col * (side + gap)
+            y = vmargin + row * (side + gap)
+            cx = x + side / 2
+            cy = y + side / 2
+
+            if mode == "title":
+                frame_color = config.accent_palette[(card_offset + i) % len(config.accent_palette)]
+            else:
+                frame_color = config.brand_color
+
+            # Bleed frame: rounded, extends `bleed` beyond the cut on every side.
+            art.append(
+                f'<rect x="{x - bleed:.2f}" y="{y - bleed:.2f}" '
+                f'width="{side + 2 * bleed:.2f}" height="{side + 2 * bleed:.2f}" '
+                f'rx="{corner + bleed:.2f}" ry="{corner + bleed:.2f}" fill="{frame_color}" />'
+            )
+            # White inner field.
+            art.append(
+                f'<rect x="{x + fi:.2f}" y="{y + fi:.2f}" '
+                f'width="{side - 2 * fi:.2f}" height="{side - 2 * fi:.2f}" '
+                f'rx="{FIELD_RADIUS_MM}" ry="{FIELD_RADIUS_MM}" fill="{config.paper_color}" />'
+            )
+            if config.confetti:
+                if mode == "title":
+                    render_confetti(art, x, y, side, card_offset + i + 13, ("#ffffff", "#ffffff", "#ffd23f"))
+                else:
+                    render_confetti(art, x, y, side, i + 97, ("#ffffff", "#ffd23f"))
+
+            text_w = side - 2 * FRAME_INSET_MM - 4.0  # usable text width
+            if mode == "title":
+                # Offsets scale with the (smaller) Cricut card so nothing crowds
+                # the edges of the white field.
+                for part in render_text_svg(cx, cy - 0.21 * side, track.artist.upper(), "artist", max_width_mm=text_w, max_chars_per_line=16):
+                    art.append(part)
+                art.append(
+                    f'<text x="{cx}" y="{cy + 0.105 * side:.2f}" text-anchor="middle" '
+                    f'class="year">{track.year}</text>'
+                )
+                for part in render_text_svg(cx, cy + 0.275 * side, track.title, "title", max_width_mm=text_w):
+                    art.append(part)
+                # Cut line for this card (front sheet only).
+                cut.append(
+                    f'<rect x="{x:.2f}" y="{y:.2f}" width="{side}" height="{side}" '
+                    f'rx="{corner}" ry="{corner}" fill="none" '
+                    f'stroke="{config.cut_color}" stroke-width="0.1" />'
+                )
+            else:
+                art.append(
+                    f'<text x="{cx}" y="{y + 4.0:.2f}" text-anchor="middle" '
+                    f'class="caption">{html.escape(config.qr_caption.upper())}</text>'
+                )
+                qr_path, qr_mm = track.qr_svg()
+                qx = x + (side - qr_mm) / 2
+                qy = y + (side - qr_mm) / 2 + 1.0
+                art.append(f'<g transform="translate({qx:.2f}, {qy:.2f})">')
+                art.append(qr_path)
+                art.append("</g>")
+
+        parts: List[str] = []
+        parts.append(page_svg_prefix())
+        parts.append(render_page_style(config))
+        render_page_background(parts, config)
+        parts.append('<g id="print">')
+        parts.extend(art)
+        parts.append("</g>")
+        if cut:
+            parts.append('<g id="cut">')
+            parts.extend(cut)
+            parts.append("</g>")
+        parts.append("</svg>")
         return "\n".join(parts)
 
 
@@ -1084,12 +1365,13 @@ def main() -> None:
         return
 
     tracks.sort()
+
+    capacity = (CRICUT_COLS * CRICUT_ROWS) if config.cricut else (CARD_WIDTH * CARD_HEIGHT)
     for track in tracks:
         table.append(track)
         year_counts[track.year] += 1
         decade_counts[10 * (track.year // 10)] += 1
-
-        if table.is_full():
+        if len(table.cells) >= capacity:
             tables.append(table)
             table = Table.new()
 
@@ -1114,16 +1396,32 @@ def main() -> None:
 
     # For every table, write the two pages as svg.
     pdf_inputs: List[str] = []
+    card_offset = 0
     for i, table in enumerate(tables):
         p = i + 1
         pdf_inputs.append(f"build/{p}a.svg")
         pdf_inputs.append(f"build/{p}b.svg")
+        if config.cricut:
+            front_svg = table.render_cricut_svg(config, "title", card_offset)
+            back_svg = table.render_cricut_svg(config, "qr", card_offset)
+        else:
+            front_svg = table.render_svg(config, "title", f"{p}a", card_offset)
+            back_svg = table.render_svg(config, "qr", f"{p}b", card_offset)
         with open(pdf_inputs[-2], "w", encoding="utf-8") as f:
-            f.write(table.render_svg(config, "title", f"{p}a"))
+            f.write(front_svg)
         with open(pdf_inputs[-1], "w", encoding="utf-8") as f:
-            f.write(table.render_svg(config, "qr", f"{p}b"))
+            f.write(back_svg)
+        card_offset += len(table.cells)
 
     print(f"\n✓ Generated {len(pdf_inputs)} SVG files in build/ directory")
+
+    if config.cricut:
+        print(
+            "\nCRICUT MODE: wrote rounded 3x4 sheets (57mm cards) to build/<n>a.svg "
+            "(fronts, with cut lines) and build/<n>b.svg (backs, mirrored).\n"
+            "Upload the *a.svg fronts to Cricut Design Space for Print-then-Cut; "
+            "duplex-print the *b.svg backs on the reverse."
+        )
     
     # Generate song list report
     generate_song_list_report(tracks)

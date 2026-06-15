@@ -1,0 +1,24 @@
+# Example mkhitsgame.toml for the Jeckster edition.
+# Copy this next to your `tracks/` directory as `mkhitsgame.toml` and edit.
+
+url_prefix = "https://your-server.example/jeckster/"
+font       = "Oswald"
+grid       = false
+crop_marks = true
+
+# --- Jeckster appearance (all optional) ---
+display_font    = "Oswald"
+brand_color     = "#cf1f2e"
+paper_color     = "#ffffff"
+ink_color       = "#1b1b1f"
+qr_caption      = "Scan & loss jonn!"
+page_background = "#ffffff"
+confetti        = true
+accent_palette  = ["#f0a92e", "#2c8f86", "#d23f93", "#6b3fa0", "#ec6a3a"]
+
+# --- Cricut Print-then-Cut ---
+# Set cricut = true to output rounded 2x3 A4 sheets with a cut-line layer and
+# bleed, instead of the full A4 paper-cutter sheet. Upload build/<n>a.svg to
+# Cricut Design Space; duplex-print build/<n>b.svg on the reverse.
+cricut    = false
+cut_color = "#1f6fff"   # hairline colour of the cut lines (non-print)

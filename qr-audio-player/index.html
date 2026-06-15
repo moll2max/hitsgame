@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>QR Audio Player</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #0d0d0d;
+            color: #fff;
+            height: 100vh;
+            height: 100dvh;
+            overflow: hidden;
+            position: relative;
+            -webkit-tap-highlight-color: transparent;
+            user-select: none;
+        }
+
+        /* ── Screens ── */
+        .screen {
+            display: none;
+            position: absolute;
+            inset: 0;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .screen.active { display: flex; }
+
+        /* ── Start ── */
+        #scr-start { gap: 20px; padding: 40px 32px; text-align: center; }
+        .big-icon { font-size: 72px; line-height: 1; }
+        .app-name { font-size: 26px; font-weight: 700; letter-spacing: -0.5px; }
+        .app-hint { font-size: 15px; color: #777; line-height: 1.6; }
+        .btn-primary {
+            margin-top: 12px;
+            padding: 16px 52px;
+            background: #fff;
+            color: #000;
+            border: none;
+            border-radius: 50px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform .1s, opacity .1s;
+        }
+        .btn-primary:active { transform: scale(.96); opacity: .85; }
+
+        /* ── Scanner ── */
+        #scr-scan { background: #000; }
+        #video { width: 100%; height: 100%; object-fit: cover; display: block; }
+        #canvas-hidden { display: none; }
+
+        .scan-overlay {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            pointer-events: none;
+        }
+        .scan-frame {
+            width: 220px;
+            height: 220px;
+            position: relative;
+        }
+        /* Corner brackets */
+        .scan-frame::before, .scan-frame::after,
+        .scan-frame-corners::before, .scan-frame-corners::after {
+            content: '';
+            position: absolute;
+            width: 36px;
+            height: 36px;
+            border: 3px solid #fff;
+        }
+        .scan-frame::before  { top: 0;    left: 0;  border-right: none; border-bottom: none; border-radius: 4px 0 0 0; }
+        .scan-frame::after   { top: 0;    right: 0; border-left: none;  border-bottom: none; border-radius: 0 4px 0 0; }
+        .scan-frame-corners::before { bottom: 0; left: 0;  border-right: none; border-top: none;    border-radius: 0 0 0 4px; }
+        .scan-frame-corners::after  { bottom: 0; right: 0; border-left: none;  border-top: none;    border-radius: 0 0 4px 0; }
+
+        .scan-line {
+            position: absolute;
+            inset-inline: 6px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent 0%, #fff 40%, #fff 60%, transparent 100%);
+            border-radius: 1px;
+            top: 6px;
+            animation: scanline 2.2s ease-in-out infinite;
+        }
+        @keyframes scanline {
+            0%   { top: 6px;                    opacity: 1; }
+            48%  { top: calc(100% - 8px);       opacity: .9; }
+            50%  { top: calc(100% - 8px);       opacity: .9; }
+            98%  { top: 6px;                    opacity: 1; }
+            100% { top: 6px;                    opacity: 1; }
+        }
+        .scan-hint {
+            margin-top: 24px;
+            font-size: 14px;
+            color: rgba(255,255,255,.75);
+            text-shadow: 0 1px 4px rgba(0,0,0,.9);
+            letter-spacing: .3px;
+        }
+
+        /* Green flash on detect */
+        #scan-flash {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 220, 120, .25);
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity .1s;
+        }
+        #scan-flash.show { opacity: 1; }
+
+        /* ── Player ── */
+        #scr-player { gap: 28px; padding: 48px 32px 40px; text-align: center; }
+        .track-icon { font-size: 52px; }
+        .track-info { display: flex; flex-direction: column; gap: 6px; }
+        .track-name {
+            font-size: 20px;
+            font-weight: 600;
+            color: #eee;
+            overflow-wrap: break-word;
+            word-break: break-word;
+            max-width: 320px;
+        }
+        .track-url {
+            font-size: 12px;
+            color: #444;
+            overflow-wrap: break-word;
+            word-break: break-all;
+            max-width: 320px;
+        }
+
+        .progress-wrap { width: 100%; max-width: 340px; display: flex; flex-direction: column; gap: 8px; }
+        .progress-track {
+            width: 100%;
+            height: 4px;
+            background: #222;
+            border-radius: 2px;
+            cursor: pointer;
+            position: relative;
+        }
+        .progress-fill {
+            height: 100%;
+            background: #fff;
+            border-radius: 2px;
+            width: 0%;
+            pointer-events: none;
+        }
+        .times { display: flex; justify-content: space-between; font-size: 12px; color: #555; }
+
+        .controls { display: flex; align-items: center; gap: 20px; }
+        .btn-icon {
+            background: none;
+            border: none;
+            color: #fff;
+            cursor: pointer;
+            padding: 10px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: opacity .15s, transform .1s;
+        }
+        .btn-icon:active { opacity: .55; transform: scale(.9); }
+        .btn-play-pause {
+            width: 68px; height: 68px;
+            background: #fff;
+            color: #000;
+            border-radius: 50%;
+        }
+        .btn-play-pause svg { width: 28px; height: 28px; }
+
+        .btn-scan-new {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 13px 28px;
+            background: transparent;
+            color: #ccc;
+            border: 1.5px solid #2a2a2a;
+            border-radius: 50px;
+            font-size: 15px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: border-color .15s, transform .1s;
+        }
+        .btn-scan-new:active { transform: scale(.97); border-color: #555; }
+
+        /* ── Error ── */
+        #scr-error { gap: 18px; padding: 40px 32px; text-align: center; }
+        .err-icon { font-size: 52px; }
+        .err-title { font-size: 22px; font-weight: 600; }
+        .err-msg { font-size: 15px; color: #888; line-height: 1.6; max-width: 300px; overflow-wrap: break-word; word-break: break-word; }
+
+        /* ── Loading overlay ── */
+        #loading {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,.72);
+            z-index: 50;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+        }
+        #loading.show { display: flex; }
+        .spinner {
+            width: 38px; height: 38px;
+            border: 3px solid #333;
+            border-top-color: #fff;
+            border-radius: 50%;
+            animation: spin .75s linear infinite;
+        }
+        @keyframes spin { to { transform: rotate(360deg); } }
+        .loading-label { font-size: 14px; color: #aaa; }
+    </style>
+</head>
+<body>
+
+    <!-- Start -->
+    <div id="scr-start" class="screen active">
+        <div class="big-icon">🎵</div>
+        <div class="app-name">QR Audio Player</div>
+        <div class="app-hint">Scan a QR code to instantly play<br>the linked audio file.</div>
+        <button class="btn-primary" id="btn-start">Open Camera</button>
+    </div>
+
+    <!-- Scanner -->
+    <div id="scr-scan" class="screen">
+        <video id="video" autoplay playsinline muted></video>
+        <canvas id="canvas-hidden"></canvas>
+        <div id="scan-flash"></div>
+        <div class="scan-overlay">
+            <div class="scan-frame">
+                <div class="scan-frame-corners"></div>
+                <div class="scan-line"></div>
+            </div>
+            <div class="scan-hint">Point at a QR code</div>
+        </div>
+    </div>
+
+    <!-- Player -->
+    <div id="scr-player" class="screen">
+        <div class="track-icon">🎵</div>
+        <div class="track-info">
+            <div class="track-name" id="track-name">Track</div>
+            <div class="track-url" id="track-url"></div>
+        </div>
+        <div class="progress-wrap">
+            <div class="progress-track" id="progress-track">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            <div class="times">
+                <span id="time-cur">0:00</span>
+                <span id="time-tot">0:00</span>
+            </div>
+        </div>
+        <div class="controls">
+            <button class="btn-icon btn-play-pause" id="btn-pp" aria-label="Play / Pause">
+                <!-- Pause icon (default — starts playing) -->
+                <svg id="icon-pause" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="5" y="3" width="4" height="18" rx="1"/>
+                    <rect x="15" y="3" width="4" height="18" rx="1"/>
+                </svg>
+                <!-- Play icon -->
+                <svg id="icon-play" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" style="display:none">
+                    <path d="M6 3.765C6 2.534 7.34 1.77 8.4 2.4l12.267 8.235a1.5 1.5 0 0 1 0 2.73L8.4 21.6C7.34 22.23 6 21.466 6 20.235V3.765Z"/>
+                </svg>
+            </button>
+        </div>
+        <button class="btn-scan-new" id="btn-scan-new">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+            </svg>
+            Scan Next Code
+        </button>
+    </div>
+
+    <!-- Error -->
+    <div id="scr-error" class="screen">
+        <div class="err-icon">⚠️</div>
+        <div class="err-title" id="err-title">Error</div>
+        <div class="err-msg" id="err-msg"></div>
+        <button class="btn-primary" id="btn-retry" style="margin-top:8px">Try Again</button>
+    </div>
+
+    <!-- Loading overlay -->
+    <div id="loading">
+        <div class="spinner"></div>
+        <div class="loading-label">Loading audio…</div>
+    </div>
+
+    <audio id="audio"></audio>
+
+    <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js"></script>
+    <script>
+    (function () {
+        'use strict';
+
+        const $ = id => document.getElementById(id);
+
+        // Elements
+        const video        = $('video');
+        const canvasHidden = $('canvas-hidden');
+        const ctx2d        = canvasHidden.getContext('2d');
+        const audio        = $('audio');
+        const loading      = $('loading');
+        const scanFlash    = $('scan-flash');
+        const iconPlay     = $('icon-play');
+        const iconPause    = $('icon-pause');
+
+        // State
+        let camStream      = null;
+        let rafId          = null;
+        let isScanning     = false;
+        let cooldown       = false;
+
+        // ── Helpers ──────────────────────────────────────────────────────────
+
+        function showScreen(id) {
+            document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+            $(id).classList.add('active');
+        }
+
+        function showLoading(on) {
+            loading.classList.toggle('show', on);
+        }
+
+        function formatTime(s) {
+            if (!isFinite(s) || s < 0) return '0:00';
+            const m = Math.floor(s / 60);
+            const sec = Math.floor(s % 60).toString().padStart(2, '0');
+            return `${m}:${sec}`;
+        }
+
+        function setPlayIcon(playing) {
+            iconPlay.style.display  = playing ? 'none'  : 'block';
+            iconPause.style.display = playing ? 'block' : 'none';
+        }
+
+        function showError(title, msg, onRetry) {
+            $('err-title').textContent = title;
+            $('err-msg').textContent   = msg;
+            $('btn-retry').onclick     = onRetry;
+            showScreen('scr-error');
+        }
+
+        function filenameFromUrl(url) {
+            try {
+                const path = new URL(url).pathname;
+                const parts = path.split('/').filter(Boolean);
+                if (parts.length) return decodeURIComponent(parts[parts.length - 1]).replace(/\.[^/.]+$/, '');
+            } catch (_) { /* not a full URL */ }
+            return url.split('/').pop().replace(/\.[^/.]+$/, '') || 'Audio Track';
+        }
+
+        // ── Camera ───────────────────────────────────────────────────────────
+
+        async function startCamera() {
+            stopCamera();
+            try {
+                camStream = await navigator.mediaDevices.getUserMedia({
+                    video: { facingMode: { ideal: 'environment' }, width: { ideal: 1280 } }
+                });
+                video.srcObject = camStream;
+                await video.play();
+                showScreen('scr-scan');
+                beginScanLoop();
+            } catch (err) {
+                let msg = 'Cannot access the camera.';
+                if (err.name === 'NotAllowedError')  msg = 'Camera permission denied. Please allow access in your browser settings and try again.';
+                if (err.name === 'NotFoundError')    msg = 'No camera found on this device.';
+                showError('Camera Error', msg, startCamera);
+            }
+        }
+
+        function stopCamera() {
+            isScanning = false;
+            if (rafId) { cancelAnimationFrame(rafId); rafId = null; }
+            if (camStream) { camStream.getTracks().forEach(t => t.stop()); camStream = null; }
+        }
+
+        // ── QR Scan loop ─────────────────────────────────────────────────────
+
+        function beginScanLoop() {
+            isScanning = true;
+            cooldown   = false;
+
+            function tick() {
+                if (!isScanning) return;
+
+                if (video.readyState >= video.HAVE_ENOUGH_DATA) {
+                    canvasHidden.width  = video.videoWidth;
+                    canvasHidden.height = video.videoHeight;
+                    ctx2d.drawImage(video, 0, 0);
+
+                    if (!cooldown) {
+                        const img  = ctx2d.getImageData(0, 0, canvasHidden.width, canvasHidden.height);
+                        const code = jsQR(img.data, img.width, img.height, { inversionAttempts: 'dontInvert' });
+                        if (code && code.data) {
+                            onQRFound(code.data);
+                            return; // stop loop; will restart on "Scan Next"
+                        }
+                    }
+                }
+
+                rafId = requestAnimationFrame(tick);
+            }
+
+            rafId = requestAnimationFrame(tick);
+        }
+
+        function onQRFound(url) {
+            cooldown = true;
+            // Visual feedback
+            scanFlash.classList.add('show');
+            setTimeout(() => scanFlash.classList.remove('show'), 350);
+            setTimeout(() => {
+                stopCamera();
+                loadAudio(url);
+            }, 350);
+        }
+
+        // ── Audio ─────────────────────────────────────────────────────────────
+
+        function loadAudio(url) {
+            // Stop any previous playback cleanly
+            audio.pause();
+            audio.src = '';
+            setPlayIcon(false);
+            $('progress-fill').style.width = '0%';
+            $('time-cur').textContent = '0:00';
+            $('time-tot').textContent = '0:00';
+
+            $('track-name').textContent = filenameFromUrl(url);
+            $('track-url').textContent  = url;
+
+            showLoading(true);
+
+            let settled = false;
+            const done = () => { if (!settled) { settled = true; showLoading(false); } };
+
+            const onCanPlay = () => {
+                done();
+                showScreen('scr-player');
+                setPlayIcon(true);
+                audio.play().catch(() => setPlayIcon(false)); // autoplay blocked → show play btn
+            };
+
+            const onError = () => {
+                done();
+                showError(
+                    'Playback Error',
+                    'Could not load the audio file. Make sure the QR code points to a valid audio URL accessible from this device.',
+                    startCamera
+                );
+            };
+
+            // Timeout guard (15 s)
+            const timer = setTimeout(() => {
+                audio.removeEventListener('canplay', onCanPlay);
+                audio.removeEventListener('error',   onError);
+                done();
+                showError('Loading Timeout', 'The audio took too long to load. Check your connection and try again.', startCamera);
+            }, 15000);
+            const clearTimer = () => clearTimeout(timer);
+
+            audio.addEventListener('canplay', onCanPlay,  { once: true });
+            audio.addEventListener('error',   onError,    { once: true });
+            audio.addEventListener('canplay', clearTimer, { once: true });
+            audio.addEventListener('error',   clearTimer, { once: true });
+
+            audio.src = url;
+            audio.load();
+        }
+
+        // ── Audio events ──────────────────────────────────────────────────────
+
+        audio.addEventListener('timeupdate', () => {
+            if (!audio.duration) return;
+            const pct = (audio.currentTime / audio.duration) * 100;
+            $('progress-fill').style.width = pct + '%';
+            $('time-cur').textContent = formatTime(audio.currentTime);
+            $('time-tot').textContent = formatTime(audio.duration);
+        });
+
+        audio.addEventListener('play',   () => setPlayIcon(true));
+        audio.addEventListener('pause',  () => setPlayIcon(false));
+        audio.addEventListener('ended',  () => setPlayIcon(false));
+
+        // ── UI events ─────────────────────────────────────────────────────────
+
+        $('btn-start').addEventListener('click', startCamera);
+
+        $('btn-pp').addEventListener('click', () => {
+            if (audio.paused) audio.play().catch(() => {});
+            else              audio.pause();
+        });
+
+        $('progress-track').addEventListener('click', e => {
+            if (!audio.duration) return;
+            const { left, width } = e.currentTarget.getBoundingClientRect();
+            audio.currentTime = ((e.clientX - left) / width) * audio.duration;
+        });
+
+        $('btn-scan-new').addEventListener('click', () => {
+            audio.pause();
+            audio.src = '';
+            startCamera();
+        });
+
+    })();
+    </script>
+</body>
+</html>
