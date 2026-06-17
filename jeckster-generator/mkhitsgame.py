@@ -55,16 +55,12 @@ FRAME_INSET_MM = 5.0
 # Corner radius of the inner white field (the cards themselves are square-cut).
 FIELD_RADIUS_MM = 3.0
 
-# --- Cricut Print-then-Cut mode ----------------------------------------------
-# When config.cricut is true we lay out a centred 3x4 block of ROUNDED cards on
-# A4, with bleed and a separate cut-line layer, and reserve wide white margins
-# for the registration marks Cricut prints inside Design Space.
-# Cards are slightly smaller (57mm) so 3 columns fit the A4 Print-then-Cut
-# usable width (~183mm / 7.2in on Explore 3 + newer). 3*57 + gaps + bleed ~179mm.
+# --- Cricut cut-only mode (home duplex print + Cricut cuts) ------------------
+# 3×5 = 15 cards/sheet; 5×57 + 4×2 = 293mm vertically → 2mm margin each side.
 CRICUT_CARD_SIDE_MM = 57.0
 CRICUT_COLS = 3
-CRICUT_ROWS = 4
-CRICUT_GAP_MM = 3.0           # gap between cards (room for the blade + bleed)
+CRICUT_ROWS = 5
+CRICUT_GAP_MM = 2.0           # gap between cards (room for the blade + bleed)
 CRICUT_BLEED_MM = 1.0         # art extends this far beyond each cut line
 CARD_CORNER_MM = 4.0          # rounded-corner radius of the cut line
 
@@ -806,14 +802,14 @@ class Table(NamedTuple):
         config: Config,
         mode: Literal["qr"] | Literal["title"],
         card_offset: int = 0,
-    ) -> str:
+    ) -> Tuple[str, str]:
         """
-        Render one Cricut Print-then-Cut sheet (A4): a centred 3x4 block of
-        ROUNDED 57mm cards with ~1mm bleed and, on the FRONT, a separate
-        cut-line layer (<g id="cut">). The QR side is horizontally mirrored so
-        it lines up when you duplex-print and flip on the long edge. No crop
-        marks / grid / footer -- the wide white margins are reserved for the
-        registration marks Cricut prints inside Design Space.
+        Returns (print_svg, cut_svg).
+        print_svg: artwork + faint corner alignment marks, for home duplex printing.
+        cut_svg:   solid cut shapes + same alignment marks (no artwork), for Cricut
+                   Design Space. Both share an identical A4 viewBox so positions
+                   correspond 1-to-1 when the sheet is placed at mat origin (0,0).
+        cut_svg is empty string for qr/back mode.
         """
         cols, rows = CRICUT_COLS, CRICUT_ROWS
         side = CRICUT_CARD_SIDE_MM
@@ -875,11 +871,10 @@ class Table(NamedTuple):
                 )
                 for part in render_text_svg(cx, cy + 0.275 * side, track.title, "title", max_width_mm=text_w):
                     art.append(part)
-                # Cut line for this card (front sheet only).
+                # Solid fill so Design Space imports it as a cuttable shape.
                 cut.append(
                     f'<rect x="{x:.2f}" y="{y:.2f}" width="{side}" height="{side}" '
-                    f'rx="{corner}" ry="{corner}" fill="none" '
-                    f'stroke="{config.cut_color}" stroke-width="0.1" />'
+                    f'rx="{corner}" ry="{corner}" fill="{config.cut_color}" />'
                 )
             else:
                 art.append(
@@ -893,19 +888,58 @@ class Table(NamedTuple):
                 art.append(qr_path)
                 art.append("</g>")
 
-        parts: List[str] = []
-        parts.append(page_svg_prefix())
-        parts.append(render_page_style(config))
-        render_page_background(parts, config)
-        parts.append('<g id="print">')
-        parts.extend(art)
-        parts.append("</g>")
-        if cut:
-            parts.append('<g id="cut">')
-            parts.extend(cut)
-            parts.append("</g>")
-        parts.append("</svg>")
-        return "\n".join(parts)
+        # Crosshair alignment marks at the four corners of the card block.
+        mark_mm = 4.0
+        align: List[str] = []
+        for mx, my in [
+            (hmargin, vmargin),
+            (hmargin + block_w, vmargin),
+            (hmargin, vmargin + block_h),
+            (hmargin + block_w, vmargin + block_h),
+        ]:
+            align.append(
+                f'<line x1="{mx - mark_mm:.2f}" y1="{my:.2f}"'
+                f' x2="{mx + mark_mm:.2f}" y2="{my:.2f}"'
+                f' stroke="#888888" stroke-width="0.3" />'
+            )
+            align.append(
+                f'<line x1="{mx:.2f}" y1="{my - mark_mm:.2f}"'
+                f' x2="{mx:.2f}" y2="{my + mark_mm:.2f}"'
+                f' stroke="#888888" stroke-width="0.3" />'
+            )
+
+        # --- Print SVG ---
+        print_parts: List[str] = []
+        print_parts.append(page_svg_prefix())
+        print_parts.append(render_page_style(config))
+        render_page_background(print_parts, config)
+        print_parts.append('<g id="print">')
+        print_parts.extend(art)
+        print_parts.append("</g>")
+        print_parts.append('<g id="alignment">')
+        print_parts.extend(align)
+        print_parts.append("</g>")
+        print_parts.append("</svg>")
+
+        # --- Cut SVG (front/title only) ---
+        if mode == "title" and cut:
+            cut_parts: List[str] = []
+            cut_parts.append(page_svg_prefix())
+            cut_parts.append(
+                f'<rect width="{PAGE_WIDTH_MM}" height="{PAGE_HEIGHT_MM}" fill="white" />'
+            )
+            cut_parts.append('<g id="cut">')
+            cut_parts.extend(cut)
+            cut_parts.append("</g>")
+            cut_parts.append('<g id="alignment">')
+            cut_parts.extend(align)
+            cut_parts.append("</g>")
+            cut_parts.append("</svg>")
+            cut_svg = "\n".join(cut_parts)
+        else:
+            cut_svg = ""
+
+        return "\n".join(print_parts), cut_svg
 
 
 def main() -> None:
@@ -974,8 +1008,11 @@ def main() -> None:
         pdf_inputs.append(f"build/{p}a.svg")
         pdf_inputs.append(f"build/{p}b.svg")
         if config.cricut:
-            front_svg = table.render_cricut_svg(config, "title", card_offset)
-            back_svg = table.render_cricut_svg(config, "qr", card_offset)
+            front_svg, cut_svg = table.render_cricut_svg(config, "title", card_offset)
+            back_svg, _ = table.render_cricut_svg(config, "qr", card_offset)
+            if cut_svg:
+                with open(f"build/{p}_cut.svg", "w", encoding="utf-8") as f:
+                    f.write(cut_svg)
         else:
             front_svg = table.render_svg(config, "title", f"{p}a", card_offset)
             back_svg = table.render_svg(config, "qr", f"{p}b", card_offset)
@@ -987,10 +1024,22 @@ def main() -> None:
 
     if config.cricut:
         print(
-            "\nCRICUT MODE: wrote rounded 3x4 sheets (57mm cards) to build/<n>a.svg "
-            "(fronts, with cut lines) and build/<n>b.svg (backs, mirrored).\n"
-            "Upload the *a.svg fronts to Cricut Design Space for Print-then-Cut; "
-            "duplex-print the *b.svg backs on the reverse. See JECKSTER_NOTES.md."
+            "\nCRICUT MODE — files written (3×5 = 15 cards / sheet, 57mm):"
+            "\n  build/<n>a.svg    front artwork  → print side A on your home printer"
+            "\n  build/<n>b.svg    back QR codes  → print side B (duplex, flip long edge)"
+            "\n  build/<n>_cut.svg cut shapes     → Cricut Design Space (Cut mode only)"
+            "\n"
+            "\nCut-only workflow (no Cricut printing):"
+            "\n  1. Print <n>a.svg + <n>b.svg duplex on your home printer."
+            "\n  2. Open <n>_cut.svg in Cricut Design Space."
+            "\n     Select all → set operation to 'Cut' (NOT 'Print then Cut')."
+            "\n     Delete the grey alignment-mark lines — they are for your eyes only."
+            "\n  3. In Design Space set the design position to X=0, Y=0."
+            "\n  4. Place the printed sheet on the Cricut mat so the sheet's"
+            "\n     top-left corner sits exactly at the mat's (0, 0) corner mark."
+            "\n     The grey crosshairs printed on the sheet show the card-block"
+            "\n     corners — check they match the blue rectangles on screen."
+            "\n  5. Send to Cricut → Cut."
         )
 
     # Combine the svgs into a single pdf for easy printing.

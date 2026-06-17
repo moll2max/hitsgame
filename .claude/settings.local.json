@@ -4,7 +4,10 @@
       "Read(//c/ProgramData/chocolatey/lib/rsvg-convert/**)",
       "Bash(xargs cat)",
       "Read(//c/Windows/Fonts/**)",
-      "Read(//c/Users/Maximilian Moll/AppData/Local/Microsoft/Windows/Fonts/**)"
+      "Read(//c/Users/Maximilian Moll/AppData/Local/Microsoft/Windows/Fonts/**)",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('mkhitsgame_interactive.py'\\).read\\(\\)\\); print\\('OK'\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('mkhitsgame.py'\\).read\\(\\)\\); print\\('OK'\\)\")",
+      "Bash(python -c \"import ast; ast.parse\\(open\\('c:/code/hitsgame/mkhitsgame_interactive.py', encoding='utf-8'\\).read\\(\\)\\); print\\('OK'\\)\")"
     ]
   }
 }

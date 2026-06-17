@@ -1,0 +1,211 @@
+<svg version="1.1" width="210.0mm" height="297.0mm" viewBox="0 0 210.0 297.0" xmlns="http://www.w3.org/2000/svg">
+
+    <style>
+      text { fill: #1b1b1f; }
+      .cut-line { stroke: #2f3e46; stroke-width: 0.25; }
+      .grid-line { stroke: #2f3e46; stroke-width: 0.25; }
+      .year { font-family: 'Oswald'; font-size: 18px; font-weight: 700; fill: #cf1f2e; }
+      .artist { font-family: 'Oswald'; font-size: 4.9px; font-weight: 600; letter-spacing: 0.4px; fill: #1b1b1f; }
+      .title { font-family: 'Oswald'; font-size: 5.0px; font-weight: 400; fill: #1b1b1f; }
+      .caption { font-family: 'Oswald'; font-size: 3.0px; font-weight: 600; letter-spacing: 0.35px; fill: #ffffff; }
+      .footer { font-family: 'Oswald'; font-size: 4.0px; font-weight: 600; letter-spacing: 0.8px; fill: #ffffff; }
+    </style>
+    
+<rect x="0" y="0" width="210.0" height="297.0" fill="#ffffff" />
+<rect x="12.0" y="18.5" width="62.0" height="62.0" fill="#6b3fa0" />
+<rect x="17.0" y="23.5" width="52.0" height="52.0" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="33.20" cy="78.42" r="0.72" fill="#ffffff" opacity="0.85" />
+<circle cx="56.74" cy="23.68" r="0.62" fill="#ffd23f" opacity="0.85" />
+<circle cx="48.58" cy="76.16" r="0.42" fill="#ffffff" opacity="0.85" />
+<circle cx="51.16" cy="77.62" r="0.78" fill="#ffd23f" opacity="0.85" />
+<circle cx="70.55" cy="33.26" r="0.45" fill="#ffd23f" opacity="0.85" />
+<circle cx="70.44" cy="52.32" r="0.77" fill="#ffd23f" opacity="0.85" />
+<circle cx="44.70" cy="78.47" r="0.49" fill="#ffd23f" opacity="0.85" />
+<circle cx="28.39" cy="77.67" r="0.34" fill="#ffd23f" opacity="0.85" />
+<circle cx="13.76" cy="38.91" r="0.70" fill="#ffffff" opacity="0.85" />
+<circle cx="69.75" cy="53.33" r="0.65" fill="#ffffff" opacity="0.85" />
+<circle cx="71.41" cy="20.68" r="0.47" fill="#ffffff" opacity="0.85" />
+<text x="43.0" y="37.688" text-anchor="middle" class="artist">MILJÖ</text>
+<text x="43.0" y="55.9" text-anchor="middle" class="year">2019</text>
+<text x="43.0" y="67.688" text-anchor="middle" class="title">Null oder Hundert</text>
+<rect x="74.0" y="18.5" width="62.0" height="62.0" fill="#ec6a3a" />
+<rect x="79.0" y="23.5" width="52.0" height="52.0" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="122.86" cy="19.87" r="0.75" fill="#ffffff" opacity="0.85" />
+<circle cx="88.51" cy="77.14" r="0.42" fill="#ffd23f" opacity="0.85" />
+<circle cx="129.85" cy="23.26" r="0.55" fill="#ffffff" opacity="0.85" />
+<circle cx="77.25" cy="65.82" r="0.47" fill="#ffd23f" opacity="0.85" />
+<circle cx="92.44" cy="21.21" r="0.68" fill="#ffd23f" opacity="0.85" />
+<circle cx="84.59" cy="20.47" r="0.82" fill="#ffffff" opacity="0.85" />
+<circle cx="114.24" cy="21.07" r="0.68" fill="#ffffff" opacity="0.85" />
+<circle cx="131.43" cy="66.31" r="0.62" fill="#ffffff" opacity="0.85" />
+<circle cx="130.68" cy="28.91" r="0.46" fill="#ffd23f" opacity="0.85" />
+<circle cx="75.49" cy="47.26" r="0.74" fill="#ffffff" opacity="0.85" />
+<circle cx="131.18" cy="43.70" r="0.65" fill="#ffffff" opacity="0.85" />
+<text x="105.0" y="37.688" text-anchor="middle" class="artist">KASALLA</text>
+<text x="105.0" y="55.9" text-anchor="middle" class="year">2019</text>
+<text x="105.0" y="67.688" text-anchor="middle" class="title">Pommes un Champagner</text>
+<rect x="136.0" y="18.5" width="62.0" height="62.0" fill="#f0a92e" />
+<rect x="141.0" y="23.5" width="52.0" height="52.0" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="140.01" cy="36.40" r="0.46" fill="#ffffff" opacity="0.85" />
+<circle cx="196.03" cy="75.70" r="0.36" fill="#ffd23f" opacity="0.85" />
+<circle cx="195.43" cy="50.15" r="0.53" fill="#ffd23f" opacity="0.85" />
+<circle cx="193.51" cy="61.93" r="0.54" fill="#ffd23f" opacity="0.85" />
+<circle cx="153.80" cy="78.38" r="0.39" fill="#ffffff" opacity="0.85" />
+<circle cx="192.54" cy="75.69" r="0.61" fill="#ffd23f" opacity="0.85" />
+<circle cx="141.20" cy="60.67" r="0.51" fill="#ffd23f" opacity="0.85" />
+<circle cx="168.82" cy="77.43" r="0.38" fill="#ffffff" opacity="0.85" />
+<circle cx="165.74" cy="22.61" r="0.45" fill="#ffd23f" opacity="0.85" />
+<circle cx="196.32" cy="29.11" r="0.47" fill="#ffffff" opacity="0.85" />
+<circle cx="154.34" cy="76.66" r="0.59" fill="#ffd23f" opacity="0.85" />
+<text x="167.0" y="37.688" text-anchor="middle" class="artist" textLength="48.0" lengthAdjust="spacingAndGlyphs">ANNENMAYKANTEREIT</text>
+<text x="167.0" y="55.9" text-anchor="middle" class="year">2019</text>
+<text x="167.0" y="67.688" text-anchor="middle" class="title">Tommi</text>
+<rect x="12.0" y="80.5" width="62.0" height="62.0" fill="#2c8f86" />
+<rect x="17.0" y="85.5" width="52.0" height="52.0" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="70.19" cy="104.85" r="0.34" fill="#ffd23f" opacity="0.85" />
+<circle cx="70.70" cy="102.65" r="0.70" fill="#ffd23f" opacity="0.85" />
+<circle cx="68.84" cy="122.81" r="0.77" fill="#ffd23f" opacity="0.85" />
+<circle cx="71.12" cy="116.26" r="0.50" fill="#ffffff" opacity="0.85" />
+<circle cx="70.21" cy="130.28" r="0.76" fill="#ffffff" opacity="0.85" />
+<circle cx="33.03" cy="138.83" r="0.68" fill="#ffffff" opacity="0.85" />
+<circle cx="68.91" cy="107.14" r="0.70" fill="#ffffff" opacity="0.85" />
+<circle cx="17.72" cy="85.29" r="0.39" fill="#ffd23f" opacity="0.85" />
+<circle cx="15.62" cy="118.29" r="0.64" fill="#ffd23f" opacity="0.85" />
+<circle cx="13.48" cy="141.27" r="0.63" fill="#ffffff" opacity="0.85" />
+<circle cx="69.46" cy="132.89" r="0.34" fill="#ffffff" opacity="0.85" />
+<text x="43.0" y="99.688" text-anchor="middle" class="artist">ELDORADO</text>
+<text x="43.0" y="117.9" text-anchor="middle" class="year">2019</text>
+<text x="43.0" y="126.988" text-anchor="middle" class="title">Verlieb&#x27; Dich nie</text>
+<text x="43.0" y="132.388" text-anchor="middle" class="title">(Thekenmädche)</text>
+<rect x="74.0" y="80.5" width="62.0" height="62.0" fill="#d23f93" />
+<rect x="79.0" y="85.5" width="52.0" height="52.0" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="75.39" cy="97.03" r="0.66" fill="#ffffff" opacity="0.85" />
+<circle cx="90.60" cy="141.23" r="0.67" fill="#ffd23f" opacity="0.85" />
+<circle cx="104.98" cy="138.58" r="0.54" fill="#ffffff" opacity="0.85" />
+<circle cx="131.29" cy="136.18" r="0.80" fill="#ffffff" opacity="0.85" />
+<circle cx="134.63" cy="114.50" r="0.63" fill="#ffd23f" opacity="0.85" />
+<circle cx="77.97" cy="136.86" r="0.70" fill="#ffd23f" opacity="0.85" />
+<circle cx="132.36" cy="123.45" r="0.81" fill="#ffd23f" opacity="0.85" />
+<circle cx="91.44" cy="138.67" r="0.82" fill="#ffd23f" opacity="0.85" />
+<circle cx="129.10" cy="82.65" r="0.65" fill="#ffffff" opacity="0.85" />
+<circle cx="103.01" cy="139.78" r="0.68" fill="#ffd23f" opacity="0.85" />
+<circle cx="91.08" cy="137.92" r="0.55" fill="#ffffff" opacity="0.85" />
+<text x="105.0" y="99.688" text-anchor="middle" class="artist">BLÄCK FÖÖSS</text>
+<text x="105.0" y="117.9" text-anchor="middle" class="year">2020</text>
+<text x="105.0" y="129.688" text-anchor="middle" class="title">Die nächste Rund</text>
+<rect x="136.0" y="80.5" width="62.0" height="62.0" fill="#6b3fa0" />
+<rect x="141.0" y="85.5" width="52.0" height="52.0" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="140.19" cy="89.21" r="0.47" fill="#ffd23f" opacity="0.85" />
+<circle cx="181.88" cy="85.39" r="0.45" fill="#ffffff" opacity="0.85" />
+<circle cx="138.40" cy="83.41" r="0.71" fill="#ffffff" opacity="0.85" />
+<circle cx="173.32" cy="85.75" r="0.46" fill="#ffd23f" opacity="0.85" />
+<circle cx="138.83" cy="101.30" r="0.58" fill="#ffd23f" opacity="0.85" />
+<circle cx="193.99" cy="83.16" r="0.57" fill="#ffffff" opacity="0.85" />
+<circle cx="193.66" cy="105.63" r="0.39" fill="#ffffff" opacity="0.85" />
+<circle cx="139.00" cy="99.16" r="0.66" fill="#ffd23f" opacity="0.85" />
+<circle cx="139.62" cy="118.33" r="0.72" fill="#ffd23f" opacity="0.85" />
+<circle cx="186.07" cy="138.98" r="0.41" fill="#ffd23f" opacity="0.85" />
+<circle cx="155.51" cy="138.83" r="0.39" fill="#ffffff" opacity="0.85" />
+<text x="167.0" y="99.688" text-anchor="middle" class="artist">TORBEN KLEIN</text>
+<text x="167.0" y="117.9" text-anchor="middle" class="year">2020</text>
+<text x="167.0" y="129.688" text-anchor="middle" class="title">Südstadtmädche</text>
+<rect x="12.0" y="142.5" width="62.0" height="62.0" fill="#ec6a3a" />
+<rect x="17.0" y="147.5" width="52.0" height="52.0" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="19.42" cy="147.52" r="0.37" fill="#ffd23f" opacity="0.85" />
+<circle cx="68.88" cy="156.85" r="0.62" fill="#ffd23f" opacity="0.85" />
+<circle cx="26.58" cy="200.10" r="0.60" fill="#ffd23f" opacity="0.85" />
+<circle cx="39.32" cy="145.98" r="0.75" fill="#ffffff" opacity="0.85" />
+<circle cx="70.04" cy="196.67" r="0.49" fill="#ffffff" opacity="0.85" />
+<circle cx="20.30" cy="203.11" r="0.53" fill="#ffffff" opacity="0.85" />
+<circle cx="20.29" cy="143.72" r="0.33" fill="#ffd23f" opacity="0.85" />
+<circle cx="43.93" cy="146.79" r="0.81" fill="#ffffff" opacity="0.85" />
+<circle cx="16.80" cy="178.74" r="0.72" fill="#ffd23f" opacity="0.85" />
+<circle cx="70.67" cy="200.57" r="0.48" fill="#ffffff" opacity="0.85" />
+<circle cx="44.78" cy="144.03" r="0.72" fill="#ffffff" opacity="0.85" />
+<text x="43.0" y="161.688" text-anchor="middle" class="artist">HÖHNER</text>
+<text x="43.0" y="179.9" text-anchor="middle" class="year">2021</text>
+<text x="43.0" y="191.688" text-anchor="middle" class="title">Die schönste Stroß</text>
+<rect x="74.0" y="142.5" width="62.0" height="62.0" fill="#f0a92e" />
+<rect x="79.0" y="147.5" width="52.0" height="52.0" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="131.46" cy="200.21" r="0.76" fill="#ffd23f" opacity="0.85" />
+<circle cx="77.58" cy="164.78" r="0.34" fill="#ffffff" opacity="0.85" />
+<circle cx="85.49" cy="144.35" r="0.36" fill="#ffffff" opacity="0.85" />
+<circle cx="115.45" cy="147.02" r="0.57" fill="#ffffff" opacity="0.85" />
+<circle cx="132.41" cy="166.12" r="0.58" fill="#ffffff" opacity="0.85" />
+<circle cx="88.19" cy="143.96" r="0.40" fill="#ffffff" opacity="0.85" />
+<circle cx="75.52" cy="153.77" r="0.54" fill="#ffffff" opacity="0.85" />
+<circle cx="75.97" cy="180.82" r="0.43" fill="#ffffff" opacity="0.85" />
+<circle cx="115.16" cy="147.16" r="0.44" fill="#ffffff" opacity="0.85" />
+<circle cx="79.33" cy="171.13" r="0.81" fill="#ffffff" opacity="0.85" />
+<circle cx="116.12" cy="200.43" r="0.39" fill="#ffd23f" opacity="0.85" />
+<text x="105.0" y="161.688" text-anchor="middle" class="artist">FUNKY MARYS</text>
+<text x="105.0" y="179.9" text-anchor="middle" class="year">2021</text>
+<text x="105.0" y="191.688" text-anchor="middle" class="title">Marie Marie</text>
+<rect x="136.0" y="142.5" width="62.0" height="62.0" fill="#2c8f86" />
+<rect x="141.0" y="147.5" width="52.0" height="52.0" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="148.89" cy="147.00" r="0.49" fill="#ffffff" opacity="0.85" />
+<circle cx="196.23" cy="154.37" r="0.67" fill="#ffffff" opacity="0.85" />
+<circle cx="140.18" cy="193.16" r="0.35" fill="#ffffff" opacity="0.85" />
+<circle cx="194.78" cy="195.16" r="0.68" fill="#ffffff" opacity="0.85" />
+<circle cx="196.40" cy="197.24" r="0.81" fill="#ffffff" opacity="0.85" />
+<circle cx="193.68" cy="147.72" r="0.57" fill="#ffffff" opacity="0.85" />
+<circle cx="143.72" cy="200.53" r="0.44" fill="#ffffff" opacity="0.85" />
+<circle cx="139.23" cy="176.68" r="0.50" fill="#ffffff" opacity="0.85" />
+<circle cx="147.60" cy="201.30" r="0.65" fill="#ffffff" opacity="0.85" />
+<circle cx="192.08" cy="201.87" r="0.69" fill="#ffd23f" opacity="0.85" />
+<circle cx="156.13" cy="145.55" r="0.81" fill="#ffffff" opacity="0.85" />
+<text x="167.0" y="161.688" text-anchor="middle" class="artist">BOORE</text>
+<text x="167.0" y="179.9" text-anchor="middle" class="year">2022</text>
+<text x="167.0" y="191.688" text-anchor="middle" class="title">Alaaf &amp; Yippie Yeah</text>
+<rect x="12.0" y="204.5" width="62.0" height="62.0" fill="#d23f93" />
+<rect x="17.0" y="209.5" width="52.0" height="52.0" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="36.71" cy="264.97" r="0.46" fill="#ffffff" opacity="0.85" />
+<circle cx="33.42" cy="261.46" r="0.56" fill="#ffd23f" opacity="0.85" />
+<circle cx="17.30" cy="214.05" r="0.39" fill="#ffd23f" opacity="0.85" />
+<circle cx="15.59" cy="222.75" r="0.40" fill="#ffd23f" opacity="0.85" />
+<circle cx="71.16" cy="226.61" r="0.77" fill="#ffd23f" opacity="0.85" />
+<circle cx="53.09" cy="261.60" r="0.81" fill="#ffd23f" opacity="0.85" />
+<circle cx="25.96" cy="264.26" r="0.42" fill="#ffffff" opacity="0.85" />
+<circle cx="36.15" cy="262.32" r="0.50" fill="#ffffff" opacity="0.85" />
+<circle cx="15.22" cy="215.10" r="0.49" fill="#ffd23f" opacity="0.85" />
+<circle cx="22.44" cy="205.72" r="0.50" fill="#ffd23f" opacity="0.85" />
+<circle cx="70.91" cy="240.45" r="0.57" fill="#ffd23f" opacity="0.85" />
+<text x="43.0" y="223.688" text-anchor="middle" class="artist">PLANSCHEMALÖÖR</text>
+<text x="43.0" y="241.9" text-anchor="middle" class="year">2022</text>
+<text x="43.0" y="250.988" text-anchor="middle" class="title">Eat Sleep Alaaf</text>
+<text x="43.0" y="256.388" text-anchor="middle" class="title">Repeat</text>
+<rect x="74.0" y="204.5" width="62.0" height="62.0" fill="#6b3fa0" />
+<rect x="79.0" y="209.5" width="52.0" height="52.0" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="117.08" cy="207.36" r="0.47" fill="#ffffff" opacity="0.85" />
+<circle cx="76.64" cy="256.93" r="0.55" fill="#ffffff" opacity="0.85" />
+<circle cx="99.94" cy="206.76" r="0.67" fill="#ffffff" opacity="0.85" />
+<circle cx="76.21" cy="217.90" r="0.65" fill="#ffffff" opacity="0.85" />
+<circle cx="79.99" cy="205.84" r="0.40" fill="#ffffff" opacity="0.85" />
+<circle cx="133.53" cy="255.65" r="0.36" fill="#ffffff" opacity="0.85" />
+<circle cx="102.16" cy="205.73" r="0.53" fill="#ffffff" opacity="0.85" />
+<circle cx="91.71" cy="207.55" r="0.60" fill="#ffffff" opacity="0.85" />
+<circle cx="124.43" cy="261.26" r="0.48" fill="#ffd23f" opacity="0.85" />
+<circle cx="98.14" cy="264.03" r="0.33" fill="#ffd23f" opacity="0.85" />
+<circle cx="98.40" cy="207.16" r="0.80" fill="#ffd23f" opacity="0.85" />
+<text x="105.0" y="223.688" text-anchor="middle" class="artist">MILJÖ</text>
+<text x="105.0" y="241.9" text-anchor="middle" class="year">2022</text>
+<text x="105.0" y="253.688" text-anchor="middle" class="title">För 1 Naach</text>
+<rect x="136.0" y="204.5" width="62.0" height="62.0" fill="#ec6a3a" />
+<rect x="141.0" y="209.5" width="52.0" height="52.0" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="195.38" cy="245.11" r="0.67" fill="#ffffff" opacity="0.85" />
+<circle cx="155.25" cy="261.45" r="0.55" fill="#ffffff" opacity="0.85" />
+<circle cx="185.35" cy="206.74" r="0.49" fill="#ffd23f" opacity="0.85" />
+<circle cx="143.54" cy="209.55" r="0.59" fill="#ffd23f" opacity="0.85" />
+<circle cx="194.71" cy="221.75" r="0.42" fill="#ffffff" opacity="0.85" />
+<circle cx="196.36" cy="236.25" r="0.61" fill="#ffd23f" opacity="0.85" />
+<circle cx="139.21" cy="249.88" r="0.61" fill="#ffffff" opacity="0.85" />
+<circle cx="195.91" cy="225.10" r="0.46" fill="#ffd23f" opacity="0.85" />
+<circle cx="194.20" cy="235.72" r="0.46" fill="#ffffff" opacity="0.85" />
+<circle cx="192.91" cy="222.25" r="0.69" fill="#ffffff" opacity="0.85" />
+<circle cx="171.93" cy="263.96" r="0.47" fill="#ffffff" opacity="0.85" />
+<text x="167.0" y="220.988" text-anchor="middle" class="artist">KASALLE, EKO</text>
+<text x="167.0" y="226.388" text-anchor="middle" class="artist">FRESH</text>
+<text x="167.0" y="241.9" text-anchor="middle" class="year">2022</text>
+<text x="167.0" y="253.688" text-anchor="middle" class="title">Jröne Papajeie</text>
+<text x="198.0" y="290.5" text-anchor="end" class="footer" style="fill:#cf1f2e">JECKSTER · ALAAF · 15a</text>
+</svg>

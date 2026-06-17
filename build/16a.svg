@@ -1,0 +1,218 @@
+<svg version="1.1" width="210.0mm" height="297.0mm" viewBox="0 0 210.0 297.0" xmlns="http://www.w3.org/2000/svg">
+
+    <style>
+      text { fill: #1b1b1f; }
+      .cut-line { stroke: #2f3e46; stroke-width: 0.25; }
+      .grid-line { stroke: #2f3e46; stroke-width: 0.25; }
+      .year { font-family: 'Oswald'; font-size: 18px; font-weight: 700; fill: #cf1f2e; }
+      .artist { font-family: 'Oswald'; font-size: 4.9px; font-weight: 600; letter-spacing: 0.4px; fill: #1b1b1f; }
+      .title { font-family: 'Oswald'; font-size: 5.0px; font-weight: 400; fill: #1b1b1f; }
+      .caption { font-family: 'Oswald'; font-size: 3.0px; font-weight: 600; letter-spacing: 0.35px; fill: #ffffff; }
+      .footer { font-family: 'Oswald'; font-size: 4.0px; font-weight: 600; letter-spacing: 0.8px; fill: #ffffff; }
+    </style>
+    
+<rect x="0" y="0" width="210.0" height="297.0" fill="#ffffff" />
+<rect x="12.0" y="18.5" width="62.0" height="62.0" fill="#f0a92e" />
+<rect x="17.0" y="23.5" width="52.0" height="52.0" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="17.36" cy="75.58" r="0.51" fill="#ffffff" opacity="0.85" />
+<circle cx="72.57" cy="49.48" r="0.46" fill="#ffffff" opacity="0.85" />
+<circle cx="60.86" cy="21.00" r="0.59" fill="#ffffff" opacity="0.85" />
+<circle cx="56.21" cy="76.33" r="0.36" fill="#ffffff" opacity="0.85" />
+<circle cx="69.20" cy="58.44" r="0.82" fill="#ffd23f" opacity="0.85" />
+<circle cx="16.01" cy="24.11" r="0.54" fill="#ffffff" opacity="0.85" />
+<circle cx="17.13" cy="40.70" r="0.33" fill="#ffd23f" opacity="0.85" />
+<circle cx="58.32" cy="20.84" r="0.35" fill="#ffffff" opacity="0.85" />
+<circle cx="48.67" cy="78.77" r="0.50" fill="#ffffff" opacity="0.85" />
+<circle cx="70.09" cy="19.89" r="0.70" fill="#ffffff" opacity="0.85" />
+<circle cx="63.64" cy="23.25" r="0.62" fill="#ffd23f" opacity="0.85" />
+<text x="43.0" y="37.688" text-anchor="middle" class="artist">DIE VIER BOTZE</text>
+<text x="43.0" y="55.9" text-anchor="middle" class="year">2022</text>
+<text x="43.0" y="64.988" text-anchor="middle" class="title">Kölsche Mädcher, di</text>
+<text x="43.0" y="70.388" text-anchor="middle" class="title">sin löstig</text>
+<rect x="74.0" y="18.5" width="62.0" height="62.0" fill="#2c8f86" />
+<rect x="79.0" y="23.5" width="52.0" height="52.0" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="79.30" cy="69.54" r="0.78" fill="#ffffff" opacity="0.85" />
+<circle cx="133.06" cy="69.55" r="0.46" fill="#ffffff" opacity="0.85" />
+<circle cx="123.66" cy="75.81" r="0.60" fill="#ffffff" opacity="0.85" />
+<circle cx="92.97" cy="22.07" r="0.82" fill="#ffffff" opacity="0.85" />
+<circle cx="132.91" cy="53.58" r="0.43" fill="#ffffff" opacity="0.85" />
+<circle cx="131.60" cy="38.44" r="0.62" fill="#ffffff" opacity="0.85" />
+<circle cx="132.52" cy="36.92" r="0.67" fill="#ffffff" opacity="0.85" />
+<circle cx="77.81" cy="39.86" r="0.37" fill="#ffffff" opacity="0.85" />
+<circle cx="131.81" cy="28.24" r="0.74" fill="#ffffff" opacity="0.85" />
+<circle cx="131.42" cy="51.29" r="0.34" fill="#ffffff" opacity="0.85" />
+<circle cx="82.31" cy="20.09" r="0.38" fill="#ffffff" opacity="0.85" />
+<text x="105.0" y="37.688" text-anchor="middle" class="artist">KLÜNGELKÖPP</text>
+<text x="105.0" y="55.9" text-anchor="middle" class="year">2022</text>
+<text x="105.0" y="64.988" text-anchor="middle" class="title">Niemols ohne Alaaf -</text>
+<text x="105.0" y="70.388" text-anchor="middle" class="title">Original</text>
+<rect x="136.0" y="18.5" width="62.0" height="62.0" fill="#d23f93" />
+<rect x="141.0" y="23.5" width="52.0" height="52.0" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="165.40" cy="76.02" r="0.81" fill="#ffffff" opacity="0.85" />
+<circle cx="173.29" cy="21.33" r="0.65" fill="#ffd23f" opacity="0.85" />
+<circle cx="192.85" cy="24.33" r="0.39" fill="#ffffff" opacity="0.85" />
+<circle cx="137.84" cy="57.86" r="0.64" fill="#ffd23f" opacity="0.85" />
+<circle cx="165.57" cy="78.31" r="0.68" fill="#ffd23f" opacity="0.85" />
+<circle cx="137.43" cy="66.63" r="0.74" fill="#ffffff" opacity="0.85" />
+<circle cx="193.75" cy="77.14" r="0.51" fill="#ffffff" opacity="0.85" />
+<circle cx="178.23" cy="75.64" r="0.50" fill="#ffd23f" opacity="0.85" />
+<circle cx="172.32" cy="23.15" r="0.54" fill="#ffffff" opacity="0.85" />
+<circle cx="185.21" cy="19.90" r="0.68" fill="#ffffff" opacity="0.85" />
+<circle cx="193.54" cy="36.59" r="0.78" fill="#ffd23f" opacity="0.85" />
+<text x="167.0" y="37.688" text-anchor="middle" class="artist">HÖHNER</text>
+<text x="167.0" y="55.9" text-anchor="middle" class="year">2022</text>
+<text x="167.0" y="67.688" text-anchor="middle" class="title">Prinzessin</text>
+<rect x="12.0" y="80.5" width="62.0" height="62.0" fill="#6b3fa0" />
+<rect x="17.0" y="85.5" width="52.0" height="52.0" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="16.33" cy="104.00" r="0.58" fill="#ffd23f" opacity="0.85" />
+<circle cx="49.72" cy="139.93" r="0.56" fill="#ffd23f" opacity="0.85" />
+<circle cx="52.28" cy="140.94" r="0.48" fill="#ffffff" opacity="0.85" />
+<circle cx="17.12" cy="134.51" r="0.74" fill="#ffffff" opacity="0.85" />
+<circle cx="15.63" cy="108.99" r="0.73" fill="#ffd23f" opacity="0.85" />
+<circle cx="31.68" cy="139.48" r="0.66" fill="#ffffff" opacity="0.85" />
+<circle cx="21.48" cy="83.20" r="0.76" fill="#ffd23f" opacity="0.85" />
+<circle cx="14.11" cy="130.54" r="0.33" fill="#ffffff" opacity="0.85" />
+<circle cx="15.31" cy="130.79" r="0.61" fill="#ffffff" opacity="0.85" />
+<circle cx="15.55" cy="113.30" r="0.73" fill="#ffffff" opacity="0.85" />
+<circle cx="50.38" cy="84.21" r="0.46" fill="#ffffff" opacity="0.85" />
+<text x="43.0" y="99.688" text-anchor="middle" class="artist">ELDORADO</text>
+<text x="43.0" y="117.9" text-anchor="middle" class="year">2023</text>
+<text x="43.0" y="126.988" text-anchor="middle" class="title">All In</text>
+<text x="43.0" y="132.388" text-anchor="middle" class="title">(Lieblingsleeder)</text>
+<rect x="74.0" y="80.5" width="62.0" height="62.0" fill="#ec6a3a" />
+<rect x="79.0" y="85.5" width="52.0" height="52.0" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="95.14" cy="83.67" r="0.61" fill="#ffd23f" opacity="0.85" />
+<circle cx="122.99" cy="84.65" r="0.56" fill="#ffffff" opacity="0.85" />
+<circle cx="77.03" cy="124.56" r="0.67" fill="#ffffff" opacity="0.85" />
+<circle cx="131.41" cy="140.95" r="0.72" fill="#ffffff" opacity="0.85" />
+<circle cx="77.80" cy="108.44" r="0.38" fill="#ffffff" opacity="0.85" />
+<circle cx="133.11" cy="87.98" r="0.51" fill="#ffffff" opacity="0.85" />
+<circle cx="76.18" cy="127.12" r="0.43" fill="#ffffff" opacity="0.85" />
+<circle cx="77.98" cy="138.60" r="0.61" fill="#ffffff" opacity="0.85" />
+<circle cx="112.68" cy="82.23" r="0.76" fill="#ffffff" opacity="0.85" />
+<circle cx="133.26" cy="138.23" r="0.62" fill="#ffd23f" opacity="0.85" />
+<circle cx="76.15" cy="82.63" r="0.36" fill="#ffd23f" opacity="0.85" />
+<text x="105.0" y="99.688" text-anchor="middle" class="artist">DRUCKLUFT</text>
+<text x="105.0" y="117.9" text-anchor="middle" class="year">2023</text>
+<text x="105.0" y="129.688" text-anchor="middle" class="title">Disko-Akrobat</text>
+<rect x="136.0" y="80.5" width="62.0" height="62.0" fill="#f0a92e" />
+<rect x="141.0" y="85.5" width="52.0" height="52.0" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="159.51" cy="141.22" r="0.63" fill="#ffffff" opacity="0.85" />
+<circle cx="161.36" cy="83.31" r="0.50" fill="#ffffff" opacity="0.85" />
+<circle cx="138.55" cy="96.57" r="0.53" fill="#ffd23f" opacity="0.85" />
+<circle cx="186.61" cy="137.77" r="0.66" fill="#ffffff" opacity="0.85" />
+<circle cx="139.80" cy="129.45" r="0.58" fill="#ffffff" opacity="0.85" />
+<circle cx="195.48" cy="137.19" r="0.53" fill="#ffd23f" opacity="0.85" />
+<circle cx="181.78" cy="85.64" r="0.33" fill="#ffffff" opacity="0.85" />
+<circle cx="192.72" cy="123.64" r="0.40" fill="#ffffff" opacity="0.85" />
+<circle cx="148.24" cy="85.54" r="0.49" fill="#ffffff" opacity="0.85" />
+<circle cx="193.63" cy="127.29" r="0.70" fill="#ffffff" opacity="0.85" />
+<circle cx="173.41" cy="139.79" r="0.57" fill="#ffffff" opacity="0.85" />
+<text x="167.0" y="99.688" text-anchor="middle" class="artist">LUDWIG SEBUS</text>
+<text x="167.0" y="117.9" text-anchor="middle" class="year">2023</text>
+<text x="167.0" y="126.988" text-anchor="middle" class="title">Et gilt et Brauchtum</text>
+<text x="167.0" y="132.388" text-anchor="middle" class="title">zo bewahre</text>
+<rect x="12.0" y="142.5" width="62.0" height="62.0" fill="#2c8f86" />
+<rect x="17.0" y="147.5" width="52.0" height="52.0" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="15.30" cy="192.03" r="0.65" fill="#ffffff" opacity="0.85" />
+<circle cx="16.84" cy="190.15" r="0.73" fill="#ffd23f" opacity="0.85" />
+<circle cx="69.70" cy="191.63" r="0.50" fill="#ffd23f" opacity="0.85" />
+<circle cx="65.27" cy="199.71" r="0.53" fill="#ffffff" opacity="0.85" />
+<circle cx="34.94" cy="199.17" r="0.70" fill="#ffffff" opacity="0.85" />
+<circle cx="21.96" cy="146.74" r="0.37" fill="#ffd23f" opacity="0.85" />
+<circle cx="14.92" cy="187.61" r="0.62" fill="#ffffff" opacity="0.85" />
+<circle cx="71.16" cy="190.45" r="0.48" fill="#ffffff" opacity="0.85" />
+<circle cx="13.96" cy="185.89" r="0.63" fill="#ffffff" opacity="0.85" />
+<circle cx="50.52" cy="147.33" r="0.40" fill="#ffffff" opacity="0.85" />
+<circle cx="26.68" cy="145.36" r="0.53" fill="#ffffff" opacity="0.85" />
+<text x="43.0" y="156.288" text-anchor="middle" class="artist">QUERBEAT,</text>
+<text x="43.0" y="161.688" text-anchor="middle" class="artist">LUGATTI &amp; 9INE,</text>
+<text x="43.0" y="167.088" text-anchor="middle" class="artist">BRINGS</text>
+<text x="43.0" y="179.9" text-anchor="middle" class="year">2023</text>
+<text x="43.0" y="188.988" text-anchor="middle" class="title">Kein Kölsch für</text>
+<text x="43.0" y="194.388" text-anchor="middle" class="title">Nazis</text>
+<rect x="74.0" y="142.5" width="62.0" height="62.0" fill="#d23f93" />
+<rect x="79.0" y="147.5" width="52.0" height="52.0" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="134.06" cy="201.57" r="0.63" fill="#ffd23f" opacity="0.85" />
+<circle cx="78.36" cy="183.04" r="0.57" fill="#ffd23f" opacity="0.85" />
+<circle cx="134.67" cy="186.90" r="0.66" fill="#ffffff" opacity="0.85" />
+<circle cx="107.45" cy="144.30" r="0.67" fill="#ffffff" opacity="0.85" />
+<circle cx="77.30" cy="157.06" r="0.72" fill="#ffd23f" opacity="0.85" />
+<circle cx="88.82" cy="202.68" r="0.72" fill="#ffffff" opacity="0.85" />
+<circle cx="132.31" cy="174.33" r="0.48" fill="#ffd23f" opacity="0.85" />
+<circle cx="78.08" cy="170.92" r="0.44" fill="#ffffff" opacity="0.85" />
+<circle cx="86.62" cy="202.55" r="0.78" fill="#ffd23f" opacity="0.85" />
+<circle cx="102.46" cy="146.95" r="0.70" fill="#ffd23f" opacity="0.85" />
+<circle cx="77.20" cy="146.38" r="0.36" fill="#ffffff" opacity="0.85" />
+<text x="105.0" y="156.288" text-anchor="middle" class="artist">MR. HURLEY &amp; DIE</text>
+<text x="105.0" y="161.688" text-anchor="middle" class="artist">PULVERAFFEN,</text>
+<text x="105.0" y="167.088" text-anchor="middle" class="artist">KUPFERGOLD</text>
+<text x="105.0" y="179.9" text-anchor="middle" class="year">2023</text>
+<text x="105.0" y="191.688" text-anchor="middle" class="title">Leuchtturm op Kölsch</text>
+<rect x="136.0" y="142.5" width="62.0" height="62.0" fill="#6b3fa0" />
+<rect x="141.0" y="147.5" width="52.0" height="52.0" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="182.94" cy="147.51" r="0.75" fill="#ffd23f" opacity="0.85" />
+<circle cx="173.49" cy="200.92" r="0.50" fill="#ffd23f" opacity="0.85" />
+<circle cx="189.47" cy="201.90" r="0.61" fill="#ffffff" opacity="0.85" />
+<circle cx="193.43" cy="200.09" r="0.67" fill="#ffffff" opacity="0.85" />
+<circle cx="139.02" cy="158.94" r="0.55" fill="#ffffff" opacity="0.85" />
+<circle cx="156.40" cy="203.10" r="0.72" fill="#ffd23f" opacity="0.85" />
+<circle cx="139.67" cy="186.10" r="0.81" fill="#ffffff" opacity="0.85" />
+<circle cx="147.55" cy="202.42" r="0.56" fill="#ffffff" opacity="0.85" />
+<circle cx="145.90" cy="146.58" r="0.73" fill="#ffffff" opacity="0.85" />
+<circle cx="149.45" cy="199.41" r="0.45" fill="#ffd23f" opacity="0.85" />
+<circle cx="163.22" cy="146.10" r="0.71" fill="#ffffff" opacity="0.85" />
+<text x="167.0" y="161.688" text-anchor="middle" class="artist">SCHARMÖÖR</text>
+<text x="167.0" y="179.9" text-anchor="middle" class="year">2023</text>
+<text x="167.0" y="191.688" text-anchor="middle" class="title">Mer Jecke</text>
+<rect x="12.0" y="204.5" width="62.0" height="62.0" fill="#ec6a3a" />
+<rect x="17.0" y="209.5" width="52.0" height="52.0" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="14.27" cy="220.46" r="0.72" fill="#ffffff" opacity="0.85" />
+<circle cx="69.82" cy="228.01" r="0.49" fill="#ffffff" opacity="0.85" />
+<circle cx="51.98" cy="261.38" r="0.78" fill="#ffffff" opacity="0.85" />
+<circle cx="16.05" cy="217.55" r="0.41" fill="#ffffff" opacity="0.85" />
+<circle cx="69.20" cy="241.41" r="0.69" fill="#ffffff" opacity="0.85" />
+<circle cx="58.41" cy="208.65" r="0.81" fill="#ffd23f" opacity="0.85" />
+<circle cx="37.79" cy="263.12" r="0.58" fill="#ffd23f" opacity="0.85" />
+<circle cx="72.66" cy="215.70" r="0.59" fill="#ffffff" opacity="0.85" />
+<circle cx="70.77" cy="223.04" r="0.65" fill="#ffffff" opacity="0.85" />
+<circle cx="42.75" cy="262.82" r="0.69" fill="#ffffff" opacity="0.85" />
+<circle cx="28.97" cy="264.88" r="0.47" fill="#ffffff" opacity="0.85" />
+<text x="43.0" y="223.688" text-anchor="middle" class="artist">JECK JENERATION</text>
+<text x="43.0" y="241.9" text-anchor="middle" class="year">2023</text>
+<text x="43.0" y="250.988" text-anchor="middle" class="title">Mir all sin</text>
+<text x="43.0" y="256.388" text-anchor="middle" class="title">Fasteleer</text>
+<rect x="74.0" y="204.5" width="62.0" height="62.0" fill="#f0a92e" />
+<rect x="79.0" y="209.5" width="52.0" height="52.0" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="115.66" cy="209.27" r="0.74" fill="#ffd23f" opacity="0.85" />
+<circle cx="76.95" cy="259.26" r="0.63" fill="#ffffff" opacity="0.85" />
+<circle cx="127.95" cy="263.40" r="0.36" fill="#ffd23f" opacity="0.85" />
+<circle cx="98.68" cy="264.08" r="0.82" fill="#ffd23f" opacity="0.85" />
+<circle cx="75.62" cy="259.03" r="0.35" fill="#ffffff" opacity="0.85" />
+<circle cx="104.84" cy="261.86" r="0.58" fill="#ffffff" opacity="0.85" />
+<circle cx="78.42" cy="246.59" r="0.50" fill="#ffffff" opacity="0.85" />
+<circle cx="134.58" cy="241.76" r="0.44" fill="#ffffff" opacity="0.85" />
+<circle cx="93.72" cy="262.02" r="0.66" fill="#ffd23f" opacity="0.85" />
+<circle cx="134.44" cy="229.41" r="0.55" fill="#ffffff" opacity="0.85" />
+<circle cx="114.71" cy="209.51" r="0.77" fill="#ffd23f" opacity="0.85" />
+<text x="105.0" y="223.688" text-anchor="middle" class="artist">RÄUBER</text>
+<text x="105.0" y="241.9" text-anchor="middle" class="year">2023</text>
+<text x="105.0" y="253.688" text-anchor="middle" class="title">Oben Unten</text>
+<rect x="136.0" y="204.5" width="62.0" height="62.0" fill="#2c8f86" />
+<rect x="141.0" y="209.5" width="52.0" height="52.0" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="159.79" cy="263.48" r="0.49" fill="#ffd23f" opacity="0.85" />
+<circle cx="177.87" cy="264.33" r="0.63" fill="#ffffff" opacity="0.85" />
+<circle cx="167.74" cy="262.33" r="0.46" fill="#ffffff" opacity="0.85" />
+<circle cx="139.68" cy="239.21" r="0.61" fill="#ffffff" opacity="0.85" />
+<circle cx="157.59" cy="208.33" r="0.58" fill="#ffffff" opacity="0.85" />
+<circle cx="193.51" cy="258.34" r="0.74" fill="#ffd23f" opacity="0.85" />
+<circle cx="189.87" cy="261.62" r="0.35" fill="#ffffff" opacity="0.85" />
+<circle cx="175.06" cy="205.95" r="0.79" fill="#ffd23f" opacity="0.85" />
+<circle cx="184.14" cy="261.69" r="0.76" fill="#ffffff" opacity="0.85" />
+<circle cx="169.61" cy="209.87" r="0.78" fill="#ffffff" opacity="0.85" />
+<circle cx="137.96" cy="208.56" r="0.73" fill="#ffd23f" opacity="0.85" />
+<text x="167.0" y="223.688" text-anchor="middle" class="artist" textLength="48.0" lengthAdjust="spacingAndGlyphs">RHYTHMUSSPORTGRUPPE</text>
+<text x="167.0" y="241.9" text-anchor="middle" class="year">2023</text>
+<text x="167.0" y="253.688" text-anchor="middle" class="title">Rheinfeiern</text>
+<text x="198.0" y="290.5" text-anchor="end" class="footer" style="fill:#cf1f2e">JECKSTER · ALAAF · 16a</text>
+</svg>

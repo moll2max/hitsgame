@@ -1,0 +1,276 @@
+<svg version="1.1" width="210.0mm" height="297.0mm" viewBox="0 0 210.0 297.0" xmlns="http://www.w3.org/2000/svg">
+
+    <style>
+      text { fill: #1b1b1f; }
+      .cut-line { stroke: #2f3e46; stroke-width: 0.25; }
+      .grid-line { stroke: #2f3e46; stroke-width: 0.25; }
+      .year { font-family: 'Oswald'; font-size: 18px; font-weight: 700; fill: #cf1f2e; }
+      .artist { font-family: 'Oswald'; font-size: 4.9px; font-weight: 600; letter-spacing: 0.4px; fill: #1b1b1f; }
+      .title { font-family: 'Oswald'; font-size: 5.0px; font-weight: 400; fill: #1b1b1f; }
+      .caption { font-family: 'Oswald'; font-size: 3.0px; font-weight: 600; letter-spacing: 0.35px; fill: #ffffff; }
+      .footer { font-family: 'Oswald'; font-size: 4.0px; font-weight: 600; letter-spacing: 0.8px; fill: #ffffff; }
+    </style>
+    
+<rect x="0" y="0" width="210.0" height="297.0" fill="#ffffff" />
+<g id="print">
+<rect x="16.50" y="1.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#f0a92e" />
+<rect x="22.50" y="7.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="46.08" cy="4.28" r="0.75" fill="#ffffff" opacity="0.85" />
+<circle cx="39.86" cy="53.63" r="0.74" fill="#ffd23f" opacity="0.85" />
+<circle cx="22.06" cy="42.25" r="0.80" fill="#ffd23f" opacity="0.85" />
+<circle cx="44.36" cy="57.03" r="0.55" fill="#ffffff" opacity="0.85" />
+<circle cx="57.44" cy="55.38" r="0.46" fill="#ffffff" opacity="0.85" />
+<circle cx="25.31" cy="6.48" r="0.55" fill="#ffffff" opacity="0.85" />
+<circle cx="21.30" cy="25.66" r="0.58" fill="#ffffff" opacity="0.85" />
+<circle cx="52.02" cy="4.88" r="0.44" fill="#ffffff" opacity="0.85" />
+<circle cx="19.98" cy="8.51" r="0.48" fill="#ffffff" opacity="0.85" />
+<circle cx="72.71" cy="42.59" r="0.45" fill="#ffffff" opacity="0.85" />
+<circle cx="61.25" cy="55.95" r="0.64" fill="#ffd23f" opacity="0.85" />
+<text x="46.0" y="19.718" text-anchor="middle" class="artist">BLÄCK FÖÖSS</text>
+<text x="46.0" y="36.48" text-anchor="middle" class="year">2006</text>
+<text x="46.0" y="44.663" text-anchor="middle" class="title">Am Bickendorfer</text>
+<text x="46.0" y="50.062999999999995" text-anchor="middle" class="title">Büdche</text>
+<rect x="75.50" y="1.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#2c8f86" />
+<rect x="81.50" y="7.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="79.34" cy="49.02" r="0.82" fill="#ffffff" opacity="0.85" />
+<circle cx="95.11" cy="4.66" r="0.63" fill="#ffffff" opacity="0.85" />
+<circle cx="117.10" cy="5.58" r="0.35" fill="#ffd23f" opacity="0.85" />
+<circle cx="93.54" cy="3.88" r="0.33" fill="#ffd23f" opacity="0.85" />
+<circle cx="125.94" cy="55.23" r="0.50" fill="#ffd23f" opacity="0.85" />
+<circle cx="126.25" cy="3.23" r="0.64" fill="#ffffff" opacity="0.85" />
+<circle cx="80.27" cy="43.38" r="0.32" fill="#ffd23f" opacity="0.85" />
+<circle cx="79.27" cy="15.05" r="0.47" fill="#ffffff" opacity="0.85" />
+<circle cx="92.50" cy="5.75" r="0.64" fill="#ffd23f" opacity="0.85" />
+<circle cx="78.23" cy="35.60" r="0.71" fill="#ffffff" opacity="0.85" />
+<circle cx="128.30" cy="38.06" r="0.46" fill="#ffffff" opacity="0.85" />
+<text x="105.0" y="19.718" text-anchor="middle" class="artist">STEFAN KNITTLER</text>
+<text x="105.0" y="36.48" text-anchor="middle" class="year">2006</text>
+<text x="105.0" y="47.363" text-anchor="middle" class="title">Kumm loss mer singe</text>
+<rect x="134.50" y="1.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#d23f93" />
+<rect x="140.50" y="7.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="188.48" cy="46.17" r="0.65" fill="#ffffff" opacity="0.85" />
+<circle cx="174.70" cy="53.85" r="0.48" fill="#ffffff" opacity="0.85" />
+<circle cx="187.94" cy="6.91" r="0.48" fill="#ffffff" opacity="0.85" />
+<circle cx="140.61" cy="37.83" r="0.59" fill="#ffd23f" opacity="0.85" />
+<circle cx="139.86" cy="12.00" r="0.67" fill="#ffffff" opacity="0.85" />
+<circle cx="137.29" cy="14.47" r="0.70" fill="#ffd23f" opacity="0.85" />
+<circle cx="139.30" cy="8.40" r="0.68" fill="#ffd23f" opacity="0.85" />
+<circle cx="182.69" cy="56.36" r="0.39" fill="#ffffff" opacity="0.85" />
+<circle cx="157.40" cy="4.64" r="0.60" fill="#ffd23f" opacity="0.85" />
+<circle cx="157.08" cy="3.37" r="0.71" fill="#ffffff" opacity="0.85" />
+<circle cx="187.47" cy="29.81" r="0.69" fill="#ffffff" opacity="0.85" />
+<text x="164.0" y="19.718" text-anchor="middle" class="artist">BLÄCK FÖÖSS</text>
+<text x="164.0" y="36.48" text-anchor="middle" class="year">2006</text>
+<text x="164.0" y="41.962999999999994" text-anchor="middle" class="title">Mir sin die</text>
+<text x="164.0" y="47.363" text-anchor="middle" class="title">Weltmeister vum</text>
+<text x="164.0" y="52.763" text-anchor="middle" class="title">Rhing</text>
+<rect x="16.50" y="60.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#6b3fa0" />
+<rect x="22.50" y="66.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="73.05" cy="98.01" r="0.47" fill="#ffd23f" opacity="0.85" />
+<circle cx="71.48" cy="98.22" r="0.70" fill="#ffffff" opacity="0.85" />
+<circle cx="70.59" cy="79.14" r="0.56" fill="#ffffff" opacity="0.85" />
+<circle cx="33.90" cy="113.94" r="0.65" fill="#ffd23f" opacity="0.85" />
+<circle cx="58.22" cy="116.10" r="0.50" fill="#ffd23f" opacity="0.85" />
+<circle cx="34.14" cy="63.39" r="0.53" fill="#ffd23f" opacity="0.85" />
+<circle cx="19.27" cy="104.86" r="0.66" fill="#ffffff" opacity="0.85" />
+<circle cx="18.74" cy="101.61" r="0.81" fill="#ffd23f" opacity="0.85" />
+<circle cx="19.96" cy="92.14" r="0.67" fill="#ffffff" opacity="0.85" />
+<circle cx="72.93" cy="80.17" r="0.49" fill="#ffd23f" opacity="0.85" />
+<circle cx="61.97" cy="63.80" r="0.58" fill="#ffffff" opacity="0.85" />
+<text x="46.0" y="78.718" text-anchor="middle" class="artist">TOMMY ENGEL</text>
+<text x="46.0" y="95.48" text-anchor="middle" class="year">2007</text>
+<text x="46.0" y="106.363" text-anchor="middle" class="title">Du bes Kölle</text>
+<rect x="75.50" y="60.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#ec6a3a" />
+<rect x="81.50" y="66.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="80.01" cy="90.84" r="0.78" fill="#ffffff" opacity="0.85" />
+<circle cx="120.86" cy="115.50" r="0.74" fill="#ffffff" opacity="0.85" />
+<circle cx="82.09" cy="112.97" r="0.32" fill="#ffd23f" opacity="0.85" />
+<circle cx="104.01" cy="115.20" r="0.59" fill="#ffffff" opacity="0.85" />
+<circle cx="79.69" cy="105.26" r="0.40" fill="#ffffff" opacity="0.85" />
+<circle cx="92.24" cy="116.06" r="0.40" fill="#ffd23f" opacity="0.85" />
+<circle cx="79.23" cy="70.11" r="0.36" fill="#ffd23f" opacity="0.85" />
+<circle cx="79.18" cy="75.24" r="0.38" fill="#ffffff" opacity="0.85" />
+<circle cx="84.71" cy="65.18" r="0.50" fill="#ffffff" opacity="0.85" />
+<circle cx="129.85" cy="99.95" r="0.73" fill="#ffffff" opacity="0.85" />
+<circle cx="92.97" cy="65.33" r="0.76" fill="#ffffff" opacity="0.85" />
+<text x="105.0" y="78.718" text-anchor="middle" class="artist">HÖHNER</text>
+<text x="105.0" y="95.48" text-anchor="middle" class="year">2007</text>
+<text x="105.0" y="100.963" text-anchor="middle" class="title">Mir kumme mit</text>
+<text x="105.0" y="106.363" text-anchor="middle" class="title">allemann vorbei</text>
+<text x="105.0" y="111.763" text-anchor="middle" class="title">(Festpiraten)</text>
+<rect x="134.50" y="60.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#f0a92e" />
+<rect x="140.50" y="66.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="183.92" cy="116.22" r="0.63" fill="#ffffff" opacity="0.85" />
+<circle cx="186.59" cy="113.39" r="0.42" fill="#ffffff" opacity="0.85" />
+<circle cx="181.42" cy="116.32" r="0.39" fill="#ffd23f" opacity="0.85" />
+<circle cx="177.29" cy="115.26" r="0.40" fill="#ffffff" opacity="0.85" />
+<circle cx="138.03" cy="94.66" r="0.56" fill="#ffffff" opacity="0.85" />
+<circle cx="177.39" cy="66.14" r="0.55" fill="#ffd23f" opacity="0.85" />
+<circle cx="187.27" cy="62.39" r="0.50" fill="#ffd23f" opacity="0.85" />
+<circle cx="140.83" cy="95.75" r="0.73" fill="#ffffff" opacity="0.85" />
+<circle cx="139.06" cy="85.05" r="0.55" fill="#ffffff" opacity="0.85" />
+<circle cx="140.73" cy="78.15" r="0.46" fill="#ffffff" opacity="0.85" />
+<circle cx="189.00" cy="73.82" r="0.57" fill="#ffd23f" opacity="0.85" />
+<text x="164.0" y="78.718" text-anchor="middle" class="artist">BRINGS</text>
+<text x="164.0" y="95.48" text-anchor="middle" class="year">2007</text>
+<text x="164.0" y="106.363" text-anchor="middle" class="title">Riesenkamell</text>
+<rect x="16.50" y="119.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#2c8f86" />
+<rect x="22.50" y="125.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="28.78" cy="171.77" r="0.51" fill="#ffffff" opacity="0.85" />
+<circle cx="72.56" cy="136.16" r="0.74" fill="#ffd23f" opacity="0.85" />
+<circle cx="72.76" cy="165.20" r="0.76" fill="#ffffff" opacity="0.85" />
+<circle cx="21.26" cy="138.06" r="0.72" fill="#ffd23f" opacity="0.85" />
+<circle cx="20.50" cy="149.52" r="0.79" fill="#ffffff" opacity="0.85" />
+<circle cx="40.89" cy="121.94" r="0.48" fill="#ffffff" opacity="0.85" />
+<circle cx="22.86" cy="153.36" r="0.42" fill="#ffd23f" opacity="0.85" />
+<circle cx="21.19" cy="168.77" r="0.38" fill="#ffd23f" opacity="0.85" />
+<circle cx="37.19" cy="124.85" r="0.68" fill="#ffffff" opacity="0.85" />
+<circle cx="20.92" cy="165.12" r="0.57" fill="#ffd23f" opacity="0.85" />
+<circle cx="18.87" cy="160.44" r="0.78" fill="#ffd23f" opacity="0.85" />
+<text x="46.0" y="137.718" text-anchor="middle" class="artist">PAVEIER</text>
+<text x="46.0" y="154.49" text-anchor="middle" class="year">2007</text>
+<text x="46.0" y="165.363" text-anchor="middle" class="title">Schön ist das Leben</text>
+<rect x="75.50" y="119.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#d23f93" />
+<rect x="81.50" y="125.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="92.01" cy="171.73" r="0.35" fill="#ffffff" opacity="0.85" />
+<circle cx="101.88" cy="172.65" r="0.74" fill="#ffffff" opacity="0.85" />
+<circle cx="81.48" cy="124.22" r="0.56" fill="#ffffff" opacity="0.85" />
+<circle cx="113.95" cy="124.58" r="0.60" fill="#ffffff" opacity="0.85" />
+<circle cx="83.93" cy="174.86" r="0.81" fill="#ffffff" opacity="0.85" />
+<circle cx="79.56" cy="154.07" r="0.63" fill="#ffd23f" opacity="0.85" />
+<circle cx="77.78" cy="138.82" r="0.76" fill="#ffffff" opacity="0.85" />
+<circle cx="128.70" cy="163.82" r="0.78" fill="#ffffff" opacity="0.85" />
+<circle cx="128.48" cy="144.46" r="0.71" fill="#ffffff" opacity="0.85" />
+<circle cx="105.50" cy="121.39" r="0.50" fill="#ffd23f" opacity="0.85" />
+<circle cx="79.02" cy="141.55" r="0.43" fill="#ffd23f" opacity="0.85" />
+<text x="105.0" y="137.718" text-anchor="middle" class="artist">BLÄCK FÖÖSS</text>
+<text x="105.0" y="154.49" text-anchor="middle" class="year">2008</text>
+<text x="105.0" y="165.363" text-anchor="middle" class="title">Jommer noh Hus</text>
+<rect x="134.50" y="119.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#6b3fa0" />
+<rect x="140.50" y="125.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="149.28" cy="175.78" r="0.54" fill="#ffd23f" opacity="0.85" />
+<circle cx="143.89" cy="172.92" r="0.37" fill="#ffffff" opacity="0.85" />
+<circle cx="158.05" cy="121.58" r="0.50" fill="#ffd23f" opacity="0.85" />
+<circle cx="177.97" cy="174.38" r="0.64" fill="#ffffff" opacity="0.85" />
+<circle cx="136.76" cy="126.32" r="0.45" fill="#ffffff" opacity="0.85" />
+<circle cx="176.93" cy="172.64" r="0.47" fill="#ffd23f" opacity="0.85" />
+<circle cx="142.06" cy="174.92" r="0.48" fill="#ffffff" opacity="0.85" />
+<circle cx="138.37" cy="127.28" r="0.79" fill="#ffd23f" opacity="0.85" />
+<circle cx="159.03" cy="174.21" r="0.43" fill="#ffd23f" opacity="0.85" />
+<circle cx="140.59" cy="173.86" r="0.40" fill="#ffffff" opacity="0.85" />
+<circle cx="147.96" cy="175.14" r="0.56" fill="#ffffff" opacity="0.85" />
+<text x="164.0" y="137.718" text-anchor="middle" class="artist">BRINGS</text>
+<text x="164.0" y="154.49" text-anchor="middle" class="year">2008</text>
+<text x="164.0" y="162.663" text-anchor="middle" class="title">Nur nicht aus Liebe</text>
+<text x="164.0" y="168.06300000000002" text-anchor="middle" class="title">weinen</text>
+<rect x="16.50" y="178.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#ec6a3a" />
+<rect x="22.50" y="184.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="19.16" cy="201.73" r="0.47" fill="#ffffff" opacity="0.85" />
+<circle cx="37.21" cy="184.11" r="0.77" fill="#ffffff" opacity="0.85" />
+<circle cx="64.51" cy="180.61" r="0.46" fill="#ffd23f" opacity="0.85" />
+<circle cx="72.33" cy="188.71" r="0.53" fill="#ffffff" opacity="0.85" />
+<circle cx="48.51" cy="180.87" r="0.61" fill="#ffffff" opacity="0.85" />
+<circle cx="20.71" cy="224.14" r="0.38" fill="#ffffff" opacity="0.85" />
+<circle cx="71.33" cy="184.03" r="0.80" fill="#ffffff" opacity="0.85" />
+<circle cx="23.64" cy="181.32" r="0.46" fill="#ffffff" opacity="0.85" />
+<circle cx="20.70" cy="224.14" r="0.65" fill="#ffffff" opacity="0.85" />
+<circle cx="73.26" cy="206.67" r="0.38" fill="#ffffff" opacity="0.85" />
+<circle cx="44.62" cy="182.70" r="0.64" fill="#ffd23f" opacity="0.85" />
+<text x="46.0" y="196.718" text-anchor="middle" class="artist">HANAK</text>
+<text x="46.0" y="213.49" text-anchor="middle" class="year">2009</text>
+<text x="46.0" y="224.363" text-anchor="middle" class="title">Haifischzahn</text>
+<rect x="75.50" y="178.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#f0a92e" />
+<rect x="81.50" y="184.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="114.54" cy="183.74" r="0.73" fill="#ffffff" opacity="0.85" />
+<circle cx="106.83" cy="184.07" r="0.73" fill="#ffffff" opacity="0.85" />
+<circle cx="80.88" cy="190.07" r="0.80" fill="#ffffff" opacity="0.85" />
+<circle cx="81.13" cy="209.59" r="0.81" fill="#ffffff" opacity="0.85" />
+<circle cx="91.08" cy="183.97" r="0.34" fill="#ffd23f" opacity="0.85" />
+<circle cx="128.53" cy="182.18" r="0.43" fill="#ffd23f" opacity="0.85" />
+<circle cx="131.45" cy="196.79" r="0.43" fill="#ffffff" opacity="0.85" />
+<circle cx="119.86" cy="184.04" r="0.48" fill="#ffffff" opacity="0.85" />
+<circle cx="131.85" cy="202.40" r="0.55" fill="#ffffff" opacity="0.85" />
+<circle cx="95.72" cy="231.98" r="0.72" fill="#ffffff" opacity="0.85" />
+<circle cx="94.25" cy="230.83" r="0.63" fill="#ffd23f" opacity="0.85" />
+<text x="105.0" y="196.718" text-anchor="middle" class="artist">HÖHNER</text>
+<text x="105.0" y="213.49" text-anchor="middle" class="year">2009</text>
+<text x="105.0" y="224.363" text-anchor="middle" class="title">Himmelhoch High</text>
+<rect x="134.50" y="178.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#2c8f86" />
+<rect x="140.50" y="184.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="178.82" cy="232.31" r="0.51" fill="#ffffff" opacity="0.85" />
+<circle cx="155.23" cy="180.91" r="0.70" fill="#ffd23f" opacity="0.85" />
+<circle cx="152.23" cy="182.87" r="0.77" fill="#ffffff" opacity="0.85" />
+<circle cx="155.78" cy="232.46" r="0.81" fill="#ffffff" opacity="0.85" />
+<circle cx="166.58" cy="231.34" r="0.42" fill="#ffffff" opacity="0.85" />
+<circle cx="172.66" cy="232.56" r="0.34" fill="#ffffff" opacity="0.85" />
+<circle cx="188.34" cy="233.88" r="0.82" fill="#ffd23f" opacity="0.85" />
+<circle cx="143.61" cy="183.36" r="0.81" fill="#ffffff" opacity="0.85" />
+<circle cx="137.48" cy="232.24" r="0.82" fill="#ffd23f" opacity="0.85" />
+<circle cx="138.58" cy="223.00" r="0.35" fill="#ffffff" opacity="0.85" />
+<circle cx="188.87" cy="189.11" r="0.79" fill="#ffd23f" opacity="0.85" />
+<text x="164.0" y="196.718" text-anchor="middle" class="artist">CÖLLN GIRLS</text>
+<text x="164.0" y="213.49" text-anchor="middle" class="year">2009</text>
+<text x="164.0" y="221.663" text-anchor="middle" class="title">Mir sin jung, mir</text>
+<text x="164.0" y="227.06300000000002" text-anchor="middle" class="title">sin frei</text>
+<rect x="16.50" y="237.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#d23f93" />
+<rect x="22.50" y="243.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="71.68" cy="262.70" r="0.64" fill="#ffd23f" opacity="0.85" />
+<circle cx="68.34" cy="289.75" r="0.51" fill="#ffffff" opacity="0.85" />
+<circle cx="19.63" cy="277.10" r="0.46" fill="#ffffff" opacity="0.85" />
+<circle cx="66.85" cy="240.70" r="0.71" fill="#ffd23f" opacity="0.85" />
+<circle cx="33.01" cy="240.61" r="0.41" fill="#ffffff" opacity="0.85" />
+<circle cx="22.70" cy="262.72" r="0.68" fill="#ffffff" opacity="0.85" />
+<circle cx="39.77" cy="293.35" r="0.72" fill="#ffffff" opacity="0.85" />
+<circle cx="20.21" cy="244.26" r="0.63" fill="#ffffff" opacity="0.85" />
+<circle cx="70.37" cy="270.15" r="0.68" fill="#ffffff" opacity="0.85" />
+<circle cx="20.09" cy="281.32" r="0.69" fill="#ffd23f" opacity="0.85" />
+<circle cx="54.30" cy="290.12" r="0.66" fill="#ffffff" opacity="0.85" />
+<text x="46.0" y="255.718" text-anchor="middle" class="artist">HÖHNER</text>
+<text x="46.0" y="272.49" text-anchor="middle" class="year">2009</text>
+<text x="46.0" y="283.363" text-anchor="middle" class="title">Schenk mir dein Herz</text>
+<rect x="75.50" y="237.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#6b3fa0" />
+<rect x="81.50" y="243.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="91.16" cy="291.62" r="0.41" fill="#ffffff" opacity="0.85" />
+<circle cx="78.56" cy="240.21" r="0.35" fill="#ffffff" opacity="0.85" />
+<circle cx="77.77" cy="279.17" r="0.40" fill="#ffffff" opacity="0.85" />
+<circle cx="77.77" cy="248.82" r="0.34" fill="#ffffff" opacity="0.85" />
+<circle cx="118.05" cy="241.91" r="0.34" fill="#ffffff" opacity="0.85" />
+<circle cx="108.60" cy="239.83" r="0.60" fill="#ffd23f" opacity="0.85" />
+<circle cx="129.48" cy="276.23" r="0.56" fill="#ffd23f" opacity="0.85" />
+<circle cx="99.74" cy="289.61" r="0.63" fill="#ffd23f" opacity="0.85" />
+<circle cx="80.21" cy="239.48" r="0.82" fill="#ffffff" opacity="0.85" />
+<circle cx="81.79" cy="272.50" r="0.55" fill="#ffd23f" opacity="0.85" />
+<circle cx="111.55" cy="290.88" r="0.53" fill="#ffffff" opacity="0.85" />
+<text x="105.0" y="255.718" text-anchor="middle" class="artist">QUERBEAT</text>
+<text x="105.0" y="272.49" text-anchor="middle" class="year">2010</text>
+<text x="105.0" y="280.663" text-anchor="middle" class="title">Colonia Tropical -</text>
+<text x="105.0" y="286.063" text-anchor="middle" class="title">Radio Edit</text>
+<rect x="134.50" y="237.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#ec6a3a" />
+<rect x="140.50" y="243.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="138.30" cy="246.88" r="0.60" fill="#ffd23f" opacity="0.85" />
+<circle cx="138.55" cy="273.22" r="0.67" fill="#ffffff" opacity="0.85" />
+<circle cx="151.61" cy="293.34" r="0.67" fill="#ffffff" opacity="0.85" />
+<circle cx="188.81" cy="244.23" r="0.71" fill="#ffffff" opacity="0.85" />
+<circle cx="140.38" cy="286.66" r="0.62" fill="#ffffff" opacity="0.85" />
+<circle cx="187.38" cy="267.76" r="0.67" fill="#ffffff" opacity="0.85" />
+<circle cx="181.78" cy="241.28" r="0.82" fill="#ffffff" opacity="0.85" />
+<circle cx="137.59" cy="252.89" r="0.75" fill="#ffffff" opacity="0.85" />
+<circle cx="164.42" cy="291.74" r="0.62" fill="#ffffff" opacity="0.85" />
+<circle cx="140.33" cy="252.24" r="0.45" fill="#ffffff" opacity="0.85" />
+<circle cx="164.72" cy="293.58" r="0.34" fill="#ffffff" opacity="0.85" />
+<text x="164.0" y="255.718" text-anchor="middle" class="artist">BRINGS</text>
+<text x="164.0" y="272.49" text-anchor="middle" class="year">2010</text>
+<text x="164.0" y="280.663" text-anchor="middle" class="title">Halleluja - Single</text>
+<text x="164.0" y="286.063" text-anchor="middle" class="title">Version</text>
+</g>
+<g id="alignment">
+<line x1="13.50" y1="2.00" x2="21.50" y2="2.00" stroke="#888888" stroke-width="0.3" />
+<line x1="17.50" y1="-2.00" x2="17.50" y2="6.00" stroke="#888888" stroke-width="0.3" />
+<line x1="188.50" y1="2.00" x2="196.50" y2="2.00" stroke="#888888" stroke-width="0.3" />
+<line x1="192.50" y1="-2.00" x2="192.50" y2="6.00" stroke="#888888" stroke-width="0.3" />
+<line x1="13.50" y1="295.00" x2="21.50" y2="295.00" stroke="#888888" stroke-width="0.3" />
+<line x1="17.50" y1="291.00" x2="17.50" y2="299.00" stroke="#888888" stroke-width="0.3" />
+<line x1="188.50" y1="295.00" x2="196.50" y2="295.00" stroke="#888888" stroke-width="0.3" />
+<line x1="192.50" y1="291.00" x2="192.50" y2="299.00" stroke="#888888" stroke-width="0.3" />
+</g>
+</svg>

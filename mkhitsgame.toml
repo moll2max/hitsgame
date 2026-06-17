@@ -1,0 +1,8 @@
+url_prefix = "https://www.jeckster.net/a/"
+
+grid = false
+crop_marks = false
+
+# Cricut cut-only mode: 3x5 rounded 57mm cards per A4 sheet.
+# Generates print SVGs (front + back) and a separate cut SVG for Design Space.
+cricut = true
