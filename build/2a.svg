@@ -4,278 +4,278 @@
       text { fill: #1b1b1f; }
       .cut-line { stroke: #2f3e46; stroke-width: 0.25; }
       .grid-line { stroke: #2f3e46; stroke-width: 0.25; }
-      .year { font-family: 'Oswald'; font-size: 18px; font-weight: 700; fill: #cf1f2e; }
-      .artist { font-family: 'Oswald'; font-size: 4.9px; font-weight: 600; letter-spacing: 0.4px; fill: #1b1b1f; }
-      .title { font-family: 'Oswald'; font-size: 5.0px; font-weight: 400; fill: #1b1b1f; }
-      .caption { font-family: 'Oswald'; font-size: 3.0px; font-weight: 600; letter-spacing: 0.35px; fill: #ffffff; }
-      .footer { font-family: 'Oswald'; font-size: 4.0px; font-weight: 600; letter-spacing: 0.8px; fill: #ffffff; }
+      .year { font-family: Oswald; font-size: 18px; font-weight: 700; fill: #cf1f2e; }
+      .artist { font-family: Oswald; font-size: 4.9px; font-weight: 600; letter-spacing: 0.4px; fill: #1b1b1f; }
+      .title { font-family: Oswald; font-size: 5.0px; font-weight: 400; fill: #1b1b1f; }
+      .caption { font-family: Oswald; font-size: 3.0px; font-weight: 600; letter-spacing: 0.35px; fill: #ffffff; }
+      .footer { font-family: Oswald; font-size: 4.0px; font-weight: 600; letter-spacing: 0.8px; fill: #ffffff; }
     </style>
     
 <rect x="0" y="0" width="210.0" height="297.0" fill="#ffffff" />
 <g id="print">
-<rect x="16.50" y="1.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#f0a92e" />
-<rect x="22.50" y="7.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="19.76" cy="53.34" r="0.63" fill="#ffd23f" opacity="0.85" />
-<circle cx="19.59" cy="55.63" r="0.52" fill="#ffd23f" opacity="0.85" />
-<circle cx="19.94" cy="17.75" r="0.71" fill="#ffd23f" opacity="0.85" />
-<circle cx="72.21" cy="45.79" r="0.32" fill="#ffffff" opacity="0.85" />
-<circle cx="60.35" cy="57.70" r="0.78" fill="#ffffff" opacity="0.85" />
-<circle cx="70.89" cy="25.21" r="0.45" fill="#ffffff" opacity="0.85" />
-<circle cx="20.63" cy="43.65" r="0.80" fill="#ffffff" opacity="0.85" />
-<circle cx="69.63" cy="53.84" r="0.47" fill="#ffffff" opacity="0.85" />
-<circle cx="71.57" cy="47.18" r="0.44" fill="#ffffff" opacity="0.85" />
-<circle cx="30.15" cy="7.39" r="0.68" fill="#ffffff" opacity="0.85" />
-<circle cx="23.94" cy="57.78" r="0.52" fill="#ffffff" opacity="0.85" />
-<text x="46.0" y="19.718" text-anchor="middle" class="artist">JUPP SCHLÖSSER</text>
-<text x="46.0" y="36.48" text-anchor="middle" class="year">1938</text>
-<text x="46.0" y="41.962999999999994" text-anchor="middle" class="title">Die hinger der</text>
-<text x="46.0" y="47.363" text-anchor="middle" class="title">Gadinge stonn un</text>
-<text x="46.0" y="52.763" text-anchor="middle" class="title">spingse</text>
-<rect x="75.50" y="1.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#2c8f86" />
-<rect x="81.50" y="7.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="79.05" cy="43.12" r="0.69" fill="#ffffff" opacity="0.85" />
-<circle cx="132.25" cy="35.57" r="0.53" fill="#ffd23f" opacity="0.85" />
-<circle cx="80.94" cy="24.73" r="0.46" fill="#ffffff" opacity="0.85" />
-<circle cx="100.95" cy="5.38" r="0.36" fill="#ffd23f" opacity="0.85" />
-<circle cx="130.23" cy="51.82" r="0.54" fill="#ffd23f" opacity="0.85" />
-<circle cx="114.35" cy="4.35" r="0.80" fill="#ffffff" opacity="0.85" />
-<circle cx="96.69" cy="56.86" r="0.57" fill="#ffffff" opacity="0.85" />
-<circle cx="105.80" cy="4.71" r="0.67" fill="#ffffff" opacity="0.85" />
-<circle cx="90.81" cy="4.06" r="0.39" fill="#ffffff" opacity="0.85" />
-<circle cx="129.72" cy="47.74" r="0.35" fill="#ffd23f" opacity="0.85" />
-<circle cx="78.92" cy="52.43" r="0.56" fill="#ffffff" opacity="0.85" />
-<text x="105.0" y="19.718" text-anchor="middle" class="artist">DE VIER BOTZE</text>
-<text x="105.0" y="36.48" text-anchor="middle" class="year">1938</text>
-<text x="105.0" y="44.663" text-anchor="middle" class="title">Jo die uss dr</text>
-<text x="105.0" y="50.062999999999995" text-anchor="middle" class="title">Spillmannsgass</text>
-<rect x="134.50" y="1.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#d23f93" />
-<rect x="140.50" y="7.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="191.03" cy="51.69" r="0.43" fill="#ffd23f" opacity="0.85" />
-<circle cx="151.68" cy="56.43" r="0.82" fill="#ffd23f" opacity="0.85" />
-<circle cx="151.60" cy="5.52" r="0.43" fill="#ffffff" opacity="0.85" />
-<circle cx="144.28" cy="3.67" r="0.59" fill="#ffd23f" opacity="0.85" />
-<circle cx="189.57" cy="23.83" r="0.64" fill="#ffffff" opacity="0.85" />
-<circle cx="188.55" cy="47.49" r="0.43" fill="#ffffff" opacity="0.85" />
-<circle cx="148.45" cy="53.89" r="0.47" fill="#ffffff" opacity="0.85" />
-<circle cx="189.87" cy="24.76" r="0.73" fill="#ffd23f" opacity="0.85" />
-<circle cx="189.75" cy="13.60" r="0.60" fill="#ffd23f" opacity="0.85" />
-<circle cx="188.11" cy="30.11" r="0.71" fill="#ffffff" opacity="0.85" />
-<circle cx="157.89" cy="55.73" r="0.44" fill="#ffffff" opacity="0.85" />
-<text x="164.0" y="19.718" text-anchor="middle" class="artist">DE VIER BOTZE</text>
-<text x="164.0" y="36.48" text-anchor="middle" class="year">1945</text>
-<text x="164.0" y="44.663" text-anchor="middle" class="title">En d&#x27;r Kayjass</text>
-<text x="164.0" y="50.062999999999995" text-anchor="middle" class="title">Nummero Null</text>
-<rect x="16.50" y="60.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#6b3fa0" />
-<rect x="22.50" y="66.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="18.82" cy="81.59" r="0.70" fill="#ffffff" opacity="0.85" />
-<circle cx="31.49" cy="115.17" r="0.46" fill="#ffffff" opacity="0.85" />
-<circle cx="22.68" cy="64.20" r="0.61" fill="#ffd23f" opacity="0.85" />
-<circle cx="72.25" cy="92.95" r="0.55" fill="#ffd23f" opacity="0.85" />
-<circle cx="40.43" cy="113.01" r="0.54" fill="#ffffff" opacity="0.85" />
-<circle cx="22.62" cy="95.96" r="0.53" fill="#ffffff" opacity="0.85" />
-<circle cx="71.92" cy="109.44" r="0.73" fill="#ffd23f" opacity="0.85" />
-<circle cx="51.68" cy="62.91" r="0.81" fill="#ffffff" opacity="0.85" />
-<circle cx="72.05" cy="79.47" r="0.46" fill="#ffffff" opacity="0.85" />
-<circle cx="21.20" cy="111.93" r="0.66" fill="#ffffff" opacity="0.85" />
-<circle cx="72.99" cy="96.53" r="0.36" fill="#ffd23f" opacity="0.85" />
-<text x="46.0" y="78.718" text-anchor="middle" class="artist">JEAN FARINA</text>
-<text x="46.0" y="95.48" text-anchor="middle" class="year">1948</text>
-<text x="46.0" y="106.363" text-anchor="middle" class="title">Am Dom zu Kölle</text>
-<rect x="75.50" y="60.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#ec6a3a" />
-<rect x="81.50" y="66.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="113.76" cy="114.20" r="0.46" fill="#ffd23f" opacity="0.85" />
-<circle cx="78.58" cy="67.05" r="0.43" fill="#ffd23f" opacity="0.85" />
-<circle cx="131.26" cy="81.45" r="0.33" fill="#ffffff" opacity="0.85" />
-<circle cx="118.93" cy="112.93" r="0.73" fill="#ffd23f" opacity="0.85" />
-<circle cx="130.15" cy="62.94" r="0.33" fill="#ffd23f" opacity="0.85" />
-<circle cx="126.70" cy="116.73" r="0.56" fill="#ffd23f" opacity="0.85" />
-<circle cx="103.38" cy="64.90" r="0.70" fill="#ffffff" opacity="0.85" />
-<circle cx="119.21" cy="64.51" r="0.73" fill="#ffffff" opacity="0.85" />
-<circle cx="79.02" cy="69.08" r="0.78" fill="#ffffff" opacity="0.85" />
-<circle cx="123.00" cy="62.30" r="0.60" fill="#ffffff" opacity="0.85" />
-<circle cx="129.55" cy="78.92" r="0.56" fill="#ffffff" opacity="0.85" />
-<text x="105.0" y="78.718" text-anchor="middle" class="artist">JUPP SCHLÖSSER</text>
-<text x="105.0" y="95.48" text-anchor="middle" class="year">1948</text>
-<text x="105.0" y="106.363" text-anchor="middle" class="title">Sag ens Blootwoosch</text>
-<rect x="134.50" y="60.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#f0a92e" />
-<rect x="140.50" y="66.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="154.39" cy="115.68" r="0.75" fill="#ffffff" opacity="0.85" />
-<circle cx="178.68" cy="113.80" r="0.63" fill="#ffffff" opacity="0.85" />
-<circle cx="139.69" cy="62.41" r="0.74" fill="#ffffff" opacity="0.85" />
-<circle cx="148.63" cy="62.26" r="0.46" fill="#ffffff" opacity="0.85" />
-<circle cx="190.60" cy="108.05" r="0.42" fill="#ffffff" opacity="0.85" />
-<circle cx="168.76" cy="116.66" r="0.81" fill="#ffffff" opacity="0.85" />
-<circle cx="139.82" cy="81.00" r="0.34" fill="#ffffff" opacity="0.85" />
-<circle cx="137.60" cy="80.75" r="0.67" fill="#ffd23f" opacity="0.85" />
-<circle cx="178.66" cy="62.60" r="0.42" fill="#ffffff" opacity="0.85" />
-<circle cx="164.53" cy="114.52" r="0.50" fill="#ffffff" opacity="0.85" />
-<circle cx="151.24" cy="63.91" r="0.37" fill="#ffd23f" opacity="0.85" />
-<text x="164.0" y="78.718" text-anchor="middle" class="artist">KARL BERBUER</text>
-<text x="164.0" y="95.48" text-anchor="middle" class="year">1948</text>
-<text x="164.0" y="100.963" text-anchor="middle" class="title">Wir Sind Die</text>
-<text x="164.0" y="106.363" text-anchor="middle" class="title">Eingeborenen Von</text>
-<text x="164.0" y="111.763" text-anchor="middle" class="title">Trizonesien</text>
-<rect x="16.50" y="119.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#2c8f86" />
-<rect x="22.50" y="125.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="72.47" cy="164.43" r="0.77" fill="#ffffff" opacity="0.85" />
-<circle cx="46.04" cy="123.55" r="0.41" fill="#ffd23f" opacity="0.85" />
-<circle cx="43.38" cy="174.70" r="0.41" fill="#ffffff" opacity="0.85" />
-<circle cx="27.80" cy="124.78" r="0.72" fill="#ffffff" opacity="0.85" />
-<circle cx="21.35" cy="127.62" r="0.42" fill="#ffffff" opacity="0.85" />
-<circle cx="69.40" cy="157.45" r="0.82" fill="#ffffff" opacity="0.85" />
-<circle cx="59.37" cy="172.07" r="0.68" fill="#ffffff" opacity="0.85" />
-<circle cx="44.59" cy="171.97" r="0.64" fill="#ffffff" opacity="0.85" />
-<circle cx="21.13" cy="140.52" r="0.76" fill="#ffffff" opacity="0.85" />
-<circle cx="21.75" cy="139.22" r="0.75" fill="#ffd23f" opacity="0.85" />
-<circle cx="32.57" cy="121.46" r="0.61" fill="#ffffff" opacity="0.85" />
-<text x="46.0" y="137.718" text-anchor="middle" class="artist">JUPP SCHMITZ</text>
-<text x="46.0" y="154.49" text-anchor="middle" class="year">1949</text>
-<text x="46.0" y="165.363" text-anchor="middle" class="title">Et Plöckleed</text>
-<rect x="75.50" y="119.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#d23f93" />
-<rect x="81.50" y="125.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="129.77" cy="172.61" r="0.34" fill="#ffd23f" opacity="0.85" />
-<circle cx="94.41" cy="125.16" r="0.38" fill="#ffffff" opacity="0.85" />
-<circle cx="79.61" cy="143.04" r="0.51" fill="#ffffff" opacity="0.85" />
-<circle cx="93.37" cy="124.14" r="0.82" fill="#ffd23f" opacity="0.85" />
-<circle cx="80.26" cy="125.37" r="0.32" fill="#ffffff" opacity="0.85" />
-<circle cx="121.30" cy="175.21" r="0.77" fill="#ffffff" opacity="0.85" />
-<circle cx="91.36" cy="121.53" r="0.36" fill="#ffffff" opacity="0.85" />
-<circle cx="84.01" cy="172.36" r="0.51" fill="#ffffff" opacity="0.85" />
-<circle cx="130.75" cy="148.88" r="0.38" fill="#ffffff" opacity="0.85" />
-<circle cx="131.14" cy="122.28" r="0.59" fill="#ffffff" opacity="0.85" />
-<circle cx="131.52" cy="136.83" r="0.36" fill="#ffffff" opacity="0.85" />
-<text x="105.0" y="137.718" text-anchor="middle" class="artist">JUPP SCHMITZ</text>
-<text x="105.0" y="154.49" text-anchor="middle" class="year">1949</text>
-<text x="105.0" y="162.663" text-anchor="middle" class="title">Wer soll das</text>
-<text x="105.0" y="168.06300000000002" text-anchor="middle" class="title">bezahlen</text>
-<rect x="134.50" y="119.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#6b3fa0" />
-<rect x="140.50" y="125.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="136.73" cy="165.44" r="0.65" fill="#ffffff" opacity="0.85" />
-<circle cx="187.85" cy="162.73" r="0.62" fill="#ffffff" opacity="0.85" />
-<circle cx="187.40" cy="127.22" r="0.45" fill="#ffffff" opacity="0.85" />
-<circle cx="137.99" cy="141.44" r="0.59" fill="#ffffff" opacity="0.85" />
-<circle cx="140.13" cy="131.84" r="0.75" fill="#ffffff" opacity="0.85" />
-<circle cx="140.33" cy="139.37" r="0.42" fill="#ffffff" opacity="0.85" />
-<circle cx="156.72" cy="174.72" r="0.64" fill="#ffffff" opacity="0.85" />
-<circle cx="137.03" cy="137.68" r="0.70" fill="#ffffff" opacity="0.85" />
-<circle cx="184.52" cy="122.40" r="0.73" fill="#ffd23f" opacity="0.85" />
-<circle cx="174.08" cy="123.26" r="0.38" fill="#ffffff" opacity="0.85" />
-<circle cx="145.85" cy="124.55" r="0.57" fill="#ffd23f" opacity="0.85" />
-<text x="164.0" y="137.718" text-anchor="middle" class="artist">TONI STEINGASS</text>
-<text x="164.0" y="154.49" text-anchor="middle" class="year">1950</text>
-<text x="164.0" y="162.663" text-anchor="middle" class="title">Es mer op en</text>
-<text x="164.0" y="168.06300000000002" text-anchor="middle" class="title">Kinddäuf enjelade</text>
-<rect x="16.50" y="178.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#ec6a3a" />
-<rect x="22.50" y="184.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="71.53" cy="192.68" r="0.34" fill="#ffd23f" opacity="0.85" />
-<circle cx="55.27" cy="234.24" r="0.35" fill="#ffffff" opacity="0.85" />
-<circle cx="24.15" cy="230.70" r="0.82" fill="#ffffff" opacity="0.85" />
-<circle cx="48.48" cy="233.25" r="0.39" fill="#ffffff" opacity="0.85" />
-<circle cx="19.29" cy="194.36" r="0.52" fill="#ffffff" opacity="0.85" />
-<circle cx="20.08" cy="213.88" r="0.80" fill="#ffffff" opacity="0.85" />
-<circle cx="18.93" cy="225.71" r="0.33" fill="#ffd23f" opacity="0.85" />
-<circle cx="70.92" cy="209.99" r="0.59" fill="#ffffff" opacity="0.85" />
-<circle cx="42.40" cy="233.52" r="0.42" fill="#ffd23f" opacity="0.85" />
-<circle cx="49.35" cy="233.22" r="0.54" fill="#ffd23f" opacity="0.85" />
-<circle cx="25.11" cy="181.91" r="0.64" fill="#ffffff" opacity="0.85" />
-<text x="46.0" y="196.718" text-anchor="middle" class="artist">WILLY SCHNEIDER</text>
-<text x="46.0" y="213.49" text-anchor="middle" class="year">1950</text>
-<text x="46.0" y="218.96300000000002" text-anchor="middle" class="title">Wenn das Wasser im</text>
-<text x="46.0" y="224.363" text-anchor="middle" class="title">Rhein goldner Wein</text>
-<text x="46.0" y="229.763" text-anchor="middle" class="title">wär</text>
-<rect x="75.50" y="178.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#f0a92e" />
-<rect x="81.50" y="184.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="112.02" cy="182.43" r="0.37" fill="#ffffff" opacity="0.85" />
-<circle cx="128.12" cy="181.94" r="0.32" fill="#ffffff" opacity="0.85" />
-<circle cx="132.11" cy="214.02" r="0.43" fill="#ffd23f" opacity="0.85" />
-<circle cx="131.37" cy="216.84" r="0.80" fill="#ffffff" opacity="0.85" />
-<circle cx="107.28" cy="230.75" r="0.50" fill="#ffffff" opacity="0.85" />
-<circle cx="78.71" cy="195.30" r="0.39" fill="#ffffff" opacity="0.85" />
-<circle cx="107.16" cy="234.72" r="0.39" fill="#ffffff" opacity="0.85" />
-<circle cx="129.25" cy="217.23" r="0.34" fill="#ffffff" opacity="0.85" />
-<circle cx="109.24" cy="232.15" r="0.60" fill="#ffffff" opacity="0.85" />
-<circle cx="128.12" cy="230.26" r="0.48" fill="#ffd23f" opacity="0.85" />
-<circle cx="82.32" cy="182.32" r="0.58" fill="#ffffff" opacity="0.85" />
-<text x="105.0" y="196.718" text-anchor="middle" class="artist">DIETMAR KIVEL</text>
-<text x="105.0" y="213.49" text-anchor="middle" class="year">1951</text>
-<text x="105.0" y="218.96300000000002" text-anchor="middle" class="title">Du Darfst Mich</text>
-<text x="105.0" y="224.363" text-anchor="middle" class="title">Lieben Für Drei</text>
-<text x="105.0" y="229.763" text-anchor="middle" class="title">Tolle Tage</text>
-<rect x="134.50" y="178.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#2c8f86" />
-<rect x="140.50" y="184.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="184.91" cy="234.07" r="0.38" fill="#ffffff" opacity="0.85" />
-<circle cx="158.48" cy="182.11" r="0.42" fill="#ffffff" opacity="0.85" />
-<circle cx="190.82" cy="188.78" r="0.35" fill="#ffffff" opacity="0.85" />
-<circle cx="138.06" cy="221.90" r="0.49" fill="#ffffff" opacity="0.85" />
-<circle cx="138.04" cy="232.48" r="0.39" fill="#ffd23f" opacity="0.85" />
-<circle cx="189.51" cy="224.24" r="0.61" fill="#ffffff" opacity="0.85" />
-<circle cx="145.02" cy="231.53" r="0.37" fill="#ffffff" opacity="0.85" />
-<circle cx="190.90" cy="183.15" r="0.69" fill="#ffd23f" opacity="0.85" />
-<circle cx="158.51" cy="182.62" r="0.45" fill="#ffffff" opacity="0.85" />
-<circle cx="137.04" cy="207.96" r="0.47" fill="#ffffff" opacity="0.85" />
-<circle cx="151.34" cy="234.45" r="0.34" fill="#ffffff" opacity="0.85" />
-<text x="164.0" y="196.718" text-anchor="middle" class="artist">TONI STEINGASS</text>
-<text x="164.0" y="213.49" text-anchor="middle" class="year">1952</text>
-<text x="164.0" y="221.663" text-anchor="middle" class="title">De Hauptsach es et</text>
-<text x="164.0" y="227.06300000000002" text-anchor="middle" class="title">Hätz es good</text>
-<rect x="16.50" y="237.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#d23f93" />
-<rect x="22.50" y="243.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="70.59" cy="275.52" r="0.41" fill="#ffffff" opacity="0.85" />
-<circle cx="31.39" cy="240.64" r="0.76" fill="#ffd23f" opacity="0.85" />
-<circle cx="70.61" cy="252.64" r="0.63" fill="#ffffff" opacity="0.85" />
-<circle cx="72.01" cy="274.91" r="0.79" fill="#ffffff" opacity="0.85" />
-<circle cx="33.07" cy="292.30" r="0.68" fill="#ffffff" opacity="0.85" />
-<circle cx="18.81" cy="245.54" r="0.68" fill="#ffd23f" opacity="0.85" />
-<circle cx="23.06" cy="239.37" r="0.34" fill="#ffffff" opacity="0.85" />
-<circle cx="47.31" cy="291.94" r="0.57" fill="#ffd23f" opacity="0.85" />
-<circle cx="34.03" cy="243.01" r="0.71" fill="#ffffff" opacity="0.85" />
-<circle cx="20.96" cy="262.66" r="0.53" fill="#ffd23f" opacity="0.85" />
-<circle cx="69.47" cy="256.42" r="0.33" fill="#ffffff" opacity="0.85" />
-<text x="46.0" y="255.718" text-anchor="middle" class="artist">DE VIER BOTZE</text>
-<text x="46.0" y="272.49" text-anchor="middle" class="year">1952</text>
-<text x="46.0" y="283.363" text-anchor="middle" class="title">Der Knallkopp</text>
-<rect x="75.50" y="237.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#6b3fa0" />
-<rect x="81.50" y="243.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="83.71" cy="241.73" r="0.49" fill="#ffffff" opacity="0.85" />
-<circle cx="80.77" cy="257.92" r="0.80" fill="#ffffff" opacity="0.85" />
-<circle cx="128.43" cy="257.30" r="0.46" fill="#ffffff" opacity="0.85" />
-<circle cx="112.88" cy="240.86" r="0.72" fill="#ffffff" opacity="0.85" />
-<circle cx="105.23" cy="240.75" r="0.33" fill="#ffd23f" opacity="0.85" />
-<circle cx="132.21" cy="285.40" r="0.48" fill="#ffffff" opacity="0.85" />
-<circle cx="79.74" cy="279.52" r="0.68" fill="#ffffff" opacity="0.85" />
-<circle cx="85.76" cy="240.89" r="0.64" fill="#ffd23f" opacity="0.85" />
-<circle cx="130.86" cy="286.45" r="0.44" fill="#ffd23f" opacity="0.85" />
-<circle cx="122.97" cy="293.31" r="0.42" fill="#ffd23f" opacity="0.85" />
-<circle cx="110.99" cy="242.29" r="0.62" fill="#ffffff" opacity="0.85" />
-<text x="105.0" y="255.718" text-anchor="middle" class="artist">EILEMANN TRIO</text>
-<text x="105.0" y="272.49" text-anchor="middle" class="year">1952</text>
-<text x="105.0" y="283.363" text-anchor="middle" class="title">Etz kütt et rut</text>
-<rect x="134.50" y="237.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#ec6a3a" />
-<rect x="140.50" y="243.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="152.13" cy="240.45" r="0.54" fill="#ffd23f" opacity="0.85" />
-<circle cx="155.84" cy="239.69" r="0.76" fill="#ffffff" opacity="0.85" />
-<circle cx="138.49" cy="275.93" r="0.42" fill="#ffd23f" opacity="0.85" />
-<circle cx="188.87" cy="293.72" r="0.65" fill="#ffd23f" opacity="0.85" />
-<circle cx="188.60" cy="248.38" r="0.71" fill="#ffd23f" opacity="0.85" />
-<circle cx="138.44" cy="261.20" r="0.37" fill="#ffffff" opacity="0.85" />
-<circle cx="139.12" cy="271.07" r="0.40" fill="#ffffff" opacity="0.85" />
-<circle cx="139.08" cy="251.53" r="0.77" fill="#ffd23f" opacity="0.85" />
-<circle cx="140.52" cy="261.26" r="0.70" fill="#ffffff" opacity="0.85" />
-<circle cx="138.46" cy="246.22" r="0.78" fill="#ffffff" opacity="0.85" />
-<circle cx="187.48" cy="277.00" r="0.40" fill="#ffd23f" opacity="0.85" />
-<text x="164.0" y="255.718" text-anchor="middle" class="artist">JUPP SCHMITZ</text>
-<text x="164.0" y="272.49" text-anchor="middle" class="year">1953</text>
-<text x="164.0" y="280.663" text-anchor="middle" class="title">Am Aschermittwoch</text>
-<text x="164.0" y="286.063" text-anchor="middle" class="title">ist alles vorbei</text>
+<rect x="19.50" y="6.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#f0a92e" />
+<rect x="25.50" y="12.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="22.72" cy="56.51" r="0.63" fill="#ffd23f" opacity="0.85" />
+<circle cx="22.56" cy="58.71" r="0.52" fill="#ffd23f" opacity="0.85" />
+<circle cx="22.90" cy="22.21" r="0.71" fill="#ffd23f" opacity="0.85" />
+<circle cx="73.25" cy="49.23" r="0.32" fill="#ffffff" opacity="0.85" />
+<circle cx="61.83" cy="60.70" r="0.78" fill="#ffffff" opacity="0.85" />
+<circle cx="71.98" cy="29.41" r="0.45" fill="#ffffff" opacity="0.85" />
+<circle cx="23.55" cy="47.17" r="0.80" fill="#ffffff" opacity="0.85" />
+<circle cx="70.76" cy="56.98" r="0.47" fill="#ffffff" opacity="0.85" />
+<circle cx="45.79" cy="56.65" r="0.39" fill="#ffffff" opacity="0.85" />
+<circle cx="72.63" cy="50.57" r="0.44" fill="#ffffff" opacity="0.85" />
+<circle cx="32.73" cy="12.24" r="0.68" fill="#ffffff" opacity="0.85" />
+<text x="48.0" y="24.138" text-anchor="middle" class="artist">JUPP SCHLÖSSER</text>
+<text x="48.0" y="40.27" text-anchor="middle" class="year">1938</text>
+<text x="48.0" y="45.413" text-anchor="middle" class="title">Die hinger der</text>
+<text x="48.0" y="50.813" text-anchor="middle" class="title">Gadinge stonn un</text>
+<text x="48.0" y="56.213" text-anchor="middle" class="title">spingse</text>
+<rect x="76.50" y="6.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#2c8f86" />
+<rect x="82.50" y="12.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="80.01" cy="46.66" r="0.69" fill="#ffffff" opacity="0.85" />
+<circle cx="131.25" cy="39.39" r="0.53" fill="#ffd23f" opacity="0.85" />
+<circle cx="81.83" cy="28.94" r="0.46" fill="#ffffff" opacity="0.85" />
+<circle cx="101.10" cy="10.30" r="0.36" fill="#ffd23f" opacity="0.85" />
+<circle cx="129.31" cy="55.04" r="0.54" fill="#ffd23f" opacity="0.85" />
+<circle cx="114.00" cy="9.30" r="0.80" fill="#ffffff" opacity="0.85" />
+<circle cx="96.99" cy="59.90" r="0.57" fill="#ffffff" opacity="0.85" />
+<circle cx="105.77" cy="9.65" r="0.67" fill="#ffffff" opacity="0.85" />
+<circle cx="91.33" cy="9.03" r="0.39" fill="#ffffff" opacity="0.85" />
+<circle cx="128.81" cy="51.11" r="0.35" fill="#ffd23f" opacity="0.85" />
+<circle cx="79.87" cy="55.63" r="0.56" fill="#ffffff" opacity="0.85" />
+<text x="105.0" y="24.138" text-anchor="middle" class="artist">DE VIER BOTZE</text>
+<text x="105.0" y="40.27" text-anchor="middle" class="year">1938</text>
+<text x="105.0" y="48.113" text-anchor="middle" class="title">Jo die uss dr</text>
+<text x="105.0" y="53.513" text-anchor="middle" class="title">Spillmannsgass</text>
+<rect x="133.50" y="6.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#d23f93" />
+<rect x="139.50" y="12.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="188.04" cy="54.91" r="0.43" fill="#ffd23f" opacity="0.85" />
+<circle cx="150.13" cy="59.48" r="0.82" fill="#ffd23f" opacity="0.85" />
+<circle cx="150.06" cy="10.44" r="0.43" fill="#ffffff" opacity="0.85" />
+<circle cx="143.00" cy="8.65" r="0.59" fill="#ffd23f" opacity="0.85" />
+<circle cx="186.64" cy="28.07" r="0.64" fill="#ffffff" opacity="0.85" />
+<circle cx="185.65" cy="50.86" r="0.43" fill="#ffffff" opacity="0.85" />
+<circle cx="147.02" cy="57.03" r="0.47" fill="#ffffff" opacity="0.85" />
+<circle cx="186.92" cy="28.97" r="0.73" fill="#ffd23f" opacity="0.85" />
+<circle cx="186.80" cy="18.22" r="0.60" fill="#ffd23f" opacity="0.85" />
+<circle cx="185.23" cy="34.13" r="0.71" fill="#ffffff" opacity="0.85" />
+<circle cx="156.12" cy="58.81" r="0.44" fill="#ffffff" opacity="0.85" />
+<text x="162.0" y="24.138" text-anchor="middle" class="artist">DE VIER BOTZE</text>
+<text x="162.0" y="40.27" text-anchor="middle" class="year">1945</text>
+<text x="162.0" y="48.113" text-anchor="middle" class="title">En d&#x27;r Kayjass</text>
+<text x="162.0" y="53.513" text-anchor="middle" class="title">Nummero Null</text>
+<rect x="19.50" y="63.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#6b3fa0" />
+<rect x="25.50" y="69.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="21.81" cy="83.88" r="0.70" fill="#ffffff" opacity="0.85" />
+<circle cx="34.02" cy="116.23" r="0.46" fill="#ffffff" opacity="0.85" />
+<circle cx="25.53" cy="67.13" r="0.61" fill="#ffd23f" opacity="0.85" />
+<circle cx="73.29" cy="94.83" r="0.55" fill="#ffd23f" opacity="0.85" />
+<circle cx="42.64" cy="114.15" r="0.54" fill="#ffffff" opacity="0.85" />
+<circle cx="25.48" cy="97.73" r="0.53" fill="#ffffff" opacity="0.85" />
+<circle cx="72.97" cy="110.71" r="0.73" fill="#ffd23f" opacity="0.85" />
+<circle cx="53.47" cy="65.88" r="0.81" fill="#ffffff" opacity="0.85" />
+<circle cx="73.10" cy="81.83" r="0.46" fill="#ffffff" opacity="0.85" />
+<circle cx="24.11" cy="113.11" r="0.66" fill="#ffffff" opacity="0.85" />
+<circle cx="74.00" cy="98.27" r="0.36" fill="#ffd23f" opacity="0.85" />
+<text x="48.0" y="81.138" text-anchor="middle" class="artist">JEAN FARINA</text>
+<text x="48.0" y="97.28" text-anchor="middle" class="year">1948</text>
+<text x="48.0" y="107.813" text-anchor="middle" class="title">Am Dom zu Kölle</text>
+<rect x="76.50" y="63.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#ec6a3a" />
+<rect x="82.50" y="69.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="113.44" cy="115.29" r="0.46" fill="#ffd23f" opacity="0.85" />
+<circle cx="79.55" cy="69.88" r="0.43" fill="#ffd23f" opacity="0.85" />
+<circle cx="130.30" cy="83.74" r="0.33" fill="#ffffff" opacity="0.85" />
+<circle cx="118.42" cy="114.07" r="0.73" fill="#ffd23f" opacity="0.85" />
+<circle cx="129.23" cy="65.91" r="0.33" fill="#ffd23f" opacity="0.85" />
+<circle cx="125.90" cy="117.73" r="0.56" fill="#ffd23f" opacity="0.85" />
+<circle cx="103.43" cy="67.80" r="0.70" fill="#ffffff" opacity="0.85" />
+<circle cx="118.69" cy="67.43" r="0.73" fill="#ffffff" opacity="0.85" />
+<circle cx="79.97" cy="71.83" r="0.78" fill="#ffffff" opacity="0.85" />
+<circle cx="122.34" cy="65.29" r="0.60" fill="#ffffff" opacity="0.85" />
+<circle cx="128.66" cy="81.31" r="0.56" fill="#ffffff" opacity="0.85" />
+<text x="105.0" y="81.138" text-anchor="middle" class="artist">JUPP SCHLÖSSER</text>
+<text x="105.0" y="97.28" text-anchor="middle" class="year">1948</text>
+<text x="105.0" y="107.813" text-anchor="middle" class="title">Sag ens Blootwoosch</text>
+<rect x="133.50" y="63.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#f0a92e" />
+<rect x="139.50" y="69.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="152.74" cy="116.73" r="0.75" fill="#ffffff" opacity="0.85" />
+<circle cx="176.14" cy="114.91" r="0.63" fill="#ffffff" opacity="0.85" />
+<circle cx="138.58" cy="65.40" r="0.74" fill="#ffffff" opacity="0.85" />
+<circle cx="147.19" cy="65.26" r="0.46" fill="#ffffff" opacity="0.85" />
+<circle cx="139.79" cy="76.10" r="0.68" fill="#ffd23f" opacity="0.85" />
+<circle cx="187.63" cy="109.37" r="0.42" fill="#ffffff" opacity="0.85" />
+<circle cx="166.58" cy="117.67" r="0.81" fill="#ffffff" opacity="0.85" />
+<circle cx="138.71" cy="83.31" r="0.34" fill="#ffffff" opacity="0.85" />
+<circle cx="136.57" cy="83.07" r="0.67" fill="#ffd23f" opacity="0.85" />
+<circle cx="176.12" cy="65.59" r="0.42" fill="#ffffff" opacity="0.85" />
+<circle cx="162.51" cy="115.60" r="0.50" fill="#ffffff" opacity="0.85" />
+<text x="162.0" y="81.138" text-anchor="middle" class="artist">KARL BERBUER</text>
+<text x="162.0" y="97.28" text-anchor="middle" class="year">1948</text>
+<text x="162.0" y="102.413" text-anchor="middle" class="title">Wir Sind Die</text>
+<text x="162.0" y="107.813" text-anchor="middle" class="title">Eingeborenen Von</text>
+<text x="162.0" y="113.213" text-anchor="middle" class="title">Trizonesien</text>
+<rect x="19.50" y="120.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#2c8f86" />
+<rect x="25.50" y="126.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="73.50" cy="163.85" r="0.77" fill="#ffffff" opacity="0.85" />
+<circle cx="48.04" cy="124.46" r="0.41" fill="#ffd23f" opacity="0.85" />
+<circle cx="45.48" cy="173.74" r="0.41" fill="#ffffff" opacity="0.85" />
+<circle cx="30.46" cy="125.65" r="0.72" fill="#ffffff" opacity="0.85" />
+<circle cx="24.25" cy="128.39" r="0.42" fill="#ffffff" opacity="0.85" />
+<circle cx="70.54" cy="157.12" r="0.82" fill="#ffffff" opacity="0.85" />
+<circle cx="60.88" cy="171.21" r="0.68" fill="#ffffff" opacity="0.85" />
+<circle cx="46.64" cy="171.11" r="0.64" fill="#ffffff" opacity="0.85" />
+<circle cx="24.04" cy="140.81" r="0.76" fill="#ffffff" opacity="0.85" />
+<circle cx="24.64" cy="139.56" r="0.75" fill="#ffd23f" opacity="0.85" />
+<circle cx="35.06" cy="122.45" r="0.61" fill="#ffffff" opacity="0.85" />
+<text x="48.0" y="138.13799999999998" text-anchor="middle" class="artist">JUPP SCHMITZ</text>
+<text x="48.0" y="154.28" text-anchor="middle" class="year">1949</text>
+<text x="48.0" y="164.813" text-anchor="middle" class="title">Et Plöckleed</text>
+<rect x="76.50" y="120.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#d23f93" />
+<rect x="82.50" y="126.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="128.86" cy="171.72" r="0.34" fill="#ffd23f" opacity="0.85" />
+<circle cx="94.80" cy="126.01" r="0.38" fill="#ffffff" opacity="0.85" />
+<circle cx="120.91" cy="170.65" r="0.70" fill="#ffffff" opacity="0.85" />
+<circle cx="106.87" cy="126.39" r="0.77" fill="#ffd23f" opacity="0.85" />
+<circle cx="80.54" cy="143.24" r="0.51" fill="#ffffff" opacity="0.85" />
+<circle cx="93.80" cy="125.03" r="0.82" fill="#ffd23f" opacity="0.85" />
+<circle cx="81.16" cy="126.22" r="0.32" fill="#ffffff" opacity="0.85" />
+<circle cx="120.71" cy="174.23" r="0.77" fill="#ffffff" opacity="0.85" />
+<circle cx="91.86" cy="122.51" r="0.36" fill="#ffffff" opacity="0.85" />
+<circle cx="84.78" cy="171.49" r="0.51" fill="#ffffff" opacity="0.85" />
+<circle cx="129.80" cy="148.86" r="0.38" fill="#ffffff" opacity="0.85" />
+<text x="105.0" y="138.13799999999998" text-anchor="middle" class="artist">JUPP SCHMITZ</text>
+<text x="105.0" y="154.28" text-anchor="middle" class="year">1949</text>
+<text x="105.0" y="162.113" text-anchor="middle" class="title">Wer soll das</text>
+<text x="105.0" y="167.513" text-anchor="middle" class="title">bezahlen</text>
+<rect x="133.50" y="120.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#6b3fa0" />
+<rect x="139.50" y="126.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="135.73" cy="164.82" r="0.65" fill="#ffffff" opacity="0.85" />
+<circle cx="184.98" cy="162.21" r="0.62" fill="#ffffff" opacity="0.85" />
+<circle cx="184.55" cy="128.00" r="0.45" fill="#ffffff" opacity="0.85" />
+<circle cx="136.94" cy="141.70" r="0.59" fill="#ffffff" opacity="0.85" />
+<circle cx="139.00" cy="132.45" r="0.75" fill="#ffffff" opacity="0.85" />
+<circle cx="139.20" cy="139.70" r="0.42" fill="#ffffff" opacity="0.85" />
+<circle cx="154.98" cy="173.76" r="0.64" fill="#ffffff" opacity="0.85" />
+<circle cx="136.02" cy="138.08" r="0.70" fill="#ffffff" opacity="0.85" />
+<circle cx="181.77" cy="123.35" r="0.73" fill="#ffd23f" opacity="0.85" />
+<circle cx="171.71" cy="124.19" r="0.38" fill="#ffffff" opacity="0.85" />
+<circle cx="144.51" cy="125.43" r="0.57" fill="#ffd23f" opacity="0.85" />
+<text x="162.0" y="138.13799999999998" text-anchor="middle" class="artist">TONI STEINGASS</text>
+<text x="162.0" y="154.28" text-anchor="middle" class="year">1950</text>
+<text x="162.0" y="162.113" text-anchor="middle" class="title">Es mer op en</text>
+<text x="162.0" y="167.513" text-anchor="middle" class="title">Kinddäuf enjelade</text>
+<rect x="19.50" y="177.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#ec6a3a" />
+<rect x="25.50" y="183.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="72.60" cy="191.22" r="0.34" fill="#ffd23f" opacity="0.85" />
+<circle cx="61.72" cy="183.25" r="0.65" fill="#ffd23f" opacity="0.85" />
+<circle cx="24.95" cy="213.45" r="0.37" fill="#ffd23f" opacity="0.85" />
+<circle cx="73.87" cy="188.02" r="0.60" fill="#ffffff" opacity="0.85" />
+<circle cx="50.38" cy="230.31" r="0.39" fill="#ffffff" opacity="0.85" />
+<circle cx="22.27" cy="192.84" r="0.52" fill="#ffffff" opacity="0.85" />
+<circle cx="23.03" cy="211.65" r="0.80" fill="#ffffff" opacity="0.85" />
+<circle cx="21.92" cy="223.04" r="0.33" fill="#ffd23f" opacity="0.85" />
+<circle cx="72.01" cy="207.90" r="0.59" fill="#ffffff" opacity="0.85" />
+<circle cx="44.53" cy="230.56" r="0.42" fill="#ffd23f" opacity="0.85" />
+<circle cx="51.23" cy="230.28" r="0.54" fill="#ffd23f" opacity="0.85" />
+<text x="48.0" y="195.13799999999998" text-anchor="middle" class="artist">WILLY SCHNEIDER</text>
+<text x="48.0" y="211.28" text-anchor="middle" class="year">1950</text>
+<text x="48.0" y="216.413" text-anchor="middle" class="title">Wenn das Wasser im</text>
+<text x="48.0" y="221.813" text-anchor="middle" class="title">Rhein goldner Wein</text>
+<text x="48.0" y="227.213" text-anchor="middle" class="title">wär</text>
+<rect x="76.50" y="177.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#f0a92e" />
+<rect x="82.50" y="183.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="111.76" cy="181.34" r="0.37" fill="#ffffff" opacity="0.85" />
+<circle cx="127.28" cy="180.88" r="0.32" fill="#ffffff" opacity="0.85" />
+<circle cx="131.12" cy="211.78" r="0.43" fill="#ffd23f" opacity="0.85" />
+<circle cx="130.40" cy="214.50" r="0.80" fill="#ffffff" opacity="0.85" />
+<circle cx="127.14" cy="226.80" r="0.71" fill="#ffd23f" opacity="0.85" />
+<circle cx="107.20" cy="227.90" r="0.50" fill="#ffffff" opacity="0.85" />
+<circle cx="79.68" cy="193.74" r="0.39" fill="#ffffff" opacity="0.85" />
+<circle cx="107.08" cy="231.72" r="0.39" fill="#ffffff" opacity="0.85" />
+<circle cx="128.36" cy="214.88" r="0.34" fill="#ffffff" opacity="0.85" />
+<circle cx="109.08" cy="229.24" r="0.60" fill="#ffffff" opacity="0.85" />
+<circle cx="127.27" cy="227.42" r="0.48" fill="#ffd23f" opacity="0.85" />
+<text x="105.0" y="195.13799999999998" text-anchor="middle" class="artist">DIETMAR KIVEL</text>
+<text x="105.0" y="211.28" text-anchor="middle" class="year">1951</text>
+<text x="105.0" y="216.413" text-anchor="middle" class="title">Du Darfst Mich</text>
+<text x="105.0" y="221.813" text-anchor="middle" class="title">Lieben Für Drei</text>
+<text x="105.0" y="227.213" text-anchor="middle" class="title">Tolle Tage</text>
+<rect x="133.50" y="177.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#2c8f86" />
+<rect x="139.50" y="183.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="182.14" cy="231.10" r="0.38" fill="#ffffff" opacity="0.85" />
+<circle cx="156.68" cy="181.04" r="0.42" fill="#ffffff" opacity="0.85" />
+<circle cx="187.84" cy="187.47" r="0.35" fill="#ffffff" opacity="0.85" />
+<circle cx="137.01" cy="219.38" r="0.49" fill="#ffffff" opacity="0.85" />
+<circle cx="136.99" cy="229.57" r="0.39" fill="#ffd23f" opacity="0.85" />
+<circle cx="186.57" cy="221.63" r="0.61" fill="#ffffff" opacity="0.85" />
+<circle cx="143.72" cy="228.65" r="0.37" fill="#ffffff" opacity="0.85" />
+<circle cx="187.92" cy="182.04" r="0.69" fill="#ffd23f" opacity="0.85" />
+<circle cx="156.71" cy="181.53" r="0.45" fill="#ffffff" opacity="0.85" />
+<circle cx="136.03" cy="205.95" r="0.47" fill="#ffffff" opacity="0.85" />
+<circle cx="149.80" cy="231.46" r="0.34" fill="#ffffff" opacity="0.85" />
+<text x="162.0" y="195.13799999999998" text-anchor="middle" class="artist">TONI STEINGASS</text>
+<text x="162.0" y="211.28" text-anchor="middle" class="year">1952</text>
+<text x="162.0" y="219.113" text-anchor="middle" class="title">De Hauptsach es et</text>
+<text x="162.0" y="224.513" text-anchor="middle" class="title">Hätz es good</text>
+<rect x="19.50" y="234.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#d23f93" />
+<rect x="25.50" y="240.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="71.69" cy="271.19" r="0.41" fill="#ffffff" opacity="0.85" />
+<circle cx="33.92" cy="237.59" r="0.76" fill="#ffd23f" opacity="0.85" />
+<circle cx="71.71" cy="249.14" r="0.63" fill="#ffffff" opacity="0.85" />
+<circle cx="49.26" cy="284.75" r="0.53" fill="#ffffff" opacity="0.85" />
+<circle cx="73.06" cy="270.60" r="0.79" fill="#ffffff" opacity="0.85" />
+<circle cx="35.54" cy="287.36" r="0.68" fill="#ffffff" opacity="0.85" />
+<circle cx="21.80" cy="242.30" r="0.68" fill="#ffd23f" opacity="0.85" />
+<circle cx="25.90" cy="236.36" r="0.34" fill="#ffffff" opacity="0.85" />
+<circle cx="49.26" cy="287.01" r="0.57" fill="#ffd23f" opacity="0.85" />
+<circle cx="36.47" cy="239.87" r="0.71" fill="#ffffff" opacity="0.85" />
+<circle cx="23.87" cy="258.80" r="0.53" fill="#ffd23f" opacity="0.85" />
+<text x="48.0" y="252.13799999999998" text-anchor="middle" class="artist">DE VIER BOTZE</text>
+<text x="48.0" y="268.27" text-anchor="middle" class="year">1952</text>
+<text x="48.0" y="278.813" text-anchor="middle" class="title">Der Knallkopp</text>
+<rect x="76.50" y="234.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#6b3fa0" />
+<rect x="82.50" y="240.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="84.49" cy="238.64" r="0.49" fill="#ffffff" opacity="0.85" />
+<circle cx="81.66" cy="254.24" r="0.80" fill="#ffffff" opacity="0.85" />
+<circle cx="127.57" cy="253.64" r="0.46" fill="#ffffff" opacity="0.85" />
+<circle cx="112.59" cy="237.80" r="0.72" fill="#ffffff" opacity="0.85" />
+<circle cx="105.22" cy="237.70" r="0.33" fill="#ffd23f" opacity="0.85" />
+<circle cx="131.21" cy="280.71" r="0.48" fill="#ffffff" opacity="0.85" />
+<circle cx="80.67" cy="275.04" r="0.68" fill="#ffffff" opacity="0.85" />
+<circle cx="86.46" cy="237.83" r="0.64" fill="#ffd23f" opacity="0.85" />
+<circle cx="129.91" cy="281.71" r="0.44" fill="#ffd23f" opacity="0.85" />
+<circle cx="122.31" cy="288.32" r="0.42" fill="#ffd23f" opacity="0.85" />
+<circle cx="110.77" cy="239.18" r="0.62" fill="#ffffff" opacity="0.85" />
+<text x="105.0" y="252.13799999999998" text-anchor="middle" class="artist">EILEMANN TRIO</text>
+<text x="105.0" y="268.27" text-anchor="middle" class="year">1952</text>
+<text x="105.0" y="278.813" text-anchor="middle" class="title">Etz kütt et rut</text>
+<rect x="133.50" y="234.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#ec6a3a" />
+<rect x="139.50" y="240.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="150.56" cy="237.41" r="0.54" fill="#ffd23f" opacity="0.85" />
+<circle cx="154.14" cy="236.68" r="0.76" fill="#ffffff" opacity="0.85" />
+<circle cx="137.43" cy="271.58" r="0.42" fill="#ffd23f" opacity="0.85" />
+<circle cx="185.96" cy="288.73" r="0.65" fill="#ffd23f" opacity="0.85" />
+<circle cx="185.70" cy="245.05" r="0.71" fill="#ffd23f" opacity="0.85" />
+<circle cx="137.38" cy="257.39" r="0.37" fill="#ffffff" opacity="0.85" />
+<circle cx="138.03" cy="266.90" r="0.40" fill="#ffffff" opacity="0.85" />
+<circle cx="138.00" cy="248.08" r="0.77" fill="#ffd23f" opacity="0.85" />
+<circle cx="139.38" cy="257.45" r="0.70" fill="#ffffff" opacity="0.85" />
+<circle cx="137.39" cy="242.96" r="0.78" fill="#ffffff" opacity="0.85" />
+<circle cx="184.62" cy="272.62" r="0.40" fill="#ffd23f" opacity="0.85" />
+<text x="162.0" y="252.13799999999998" text-anchor="middle" class="artist">JUPP SCHMITZ</text>
+<text x="162.0" y="268.27" text-anchor="middle" class="year">1953</text>
+<text x="162.0" y="276.113" text-anchor="middle" class="title">Am Aschermittwoch</text>
+<text x="162.0" y="281.513" text-anchor="middle" class="title">ist alles vorbei</text>
 </g>
 <g id="alignment">
-<line x1="13.50" y1="2.00" x2="21.50" y2="2.00" stroke="#888888" stroke-width="0.3" />
-<line x1="17.50" y1="-2.00" x2="17.50" y2="6.00" stroke="#888888" stroke-width="0.3" />
-<line x1="188.50" y1="2.00" x2="196.50" y2="2.00" stroke="#888888" stroke-width="0.3" />
-<line x1="192.50" y1="-2.00" x2="192.50" y2="6.00" stroke="#888888" stroke-width="0.3" />
-<line x1="13.50" y1="295.00" x2="21.50" y2="295.00" stroke="#888888" stroke-width="0.3" />
-<line x1="17.50" y1="291.00" x2="17.50" y2="299.00" stroke="#888888" stroke-width="0.3" />
-<line x1="188.50" y1="295.00" x2="196.50" y2="295.00" stroke="#888888" stroke-width="0.3" />
-<line x1="192.50" y1="291.00" x2="192.50" y2="299.00" stroke="#888888" stroke-width="0.3" />
+<line x1="16.50" y1="7.00" x2="24.50" y2="7.00" stroke="#888888" stroke-width="0.3" />
+<line x1="20.50" y1="3.00" x2="20.50" y2="11.00" stroke="#888888" stroke-width="0.3" />
+<line x1="185.50" y1="7.00" x2="193.50" y2="7.00" stroke="#888888" stroke-width="0.3" />
+<line x1="189.50" y1="3.00" x2="189.50" y2="11.00" stroke="#888888" stroke-width="0.3" />
+<line x1="16.50" y1="290.00" x2="24.50" y2="290.00" stroke="#888888" stroke-width="0.3" />
+<line x1="20.50" y1="286.00" x2="20.50" y2="294.00" stroke="#888888" stroke-width="0.3" />
+<line x1="185.50" y1="290.00" x2="193.50" y2="290.00" stroke="#888888" stroke-width="0.3" />
+<line x1="189.50" y1="286.00" x2="189.50" y2="294.00" stroke="#888888" stroke-width="0.3" />
 </g>
 </svg>

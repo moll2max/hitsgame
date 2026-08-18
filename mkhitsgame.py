@@ -401,9 +401,20 @@ def line_break_text(s: str) -> List[str]:
     return [top, bot]
 
 
-def render_text_svg(x_mm: float, y_mm: float, s: str, class_: str) -> Iterable[str]:
+def render_text_svg(
+    x_mm: float,
+    y_mm: float,
+    s: str,
+    class_: str,
+    max_width_mm: float | None = None,
+    max_chars_per_line: int = 20,
+) -> Iterable[str]:
     """
-    Render the artist or title, broken across lines if needed.
+    Render the artist or title, broken across lines if needed. Line breaking
+    is based on character counts, not true text width, so a line can still
+    come out wider than the card. When that happens (line longer than
+    max_chars_per_line), constrain it with textLength so the SVG renderer
+    compresses it to max_width_mm and it stays inside the card's white area.
     """
     lines = line_break_text(s)
     line_height_mm = 6
@@ -411,9 +422,14 @@ def render_text_svg(x_mm: float, y_mm: float, s: str, class_: str) -> Iterable[s
 
     for i, line in enumerate(lines):
         dy_mm = line_height_mm * (1 + i) - h_mm / 2
+        fit_attr = (
+            f' textLength="{max_width_mm:.1f}" lengthAdjust="spacingAndGlyphs"'
+            if max_width_mm is not None and len(line) > max_chars_per_line
+            else ""
+        )
         yield (
             f'<text x="{x_mm}" y="{y_mm + dy_mm}" text-anchor="middle" '
-            f'class="{class_}">{html.escape(line)}</text>'
+            f'class="{class_}"{fit_attr}>{html.escape(line)}</text>'
         )
 
 
@@ -435,7 +451,7 @@ def render_page_style(config: Config) -> str:
               </linearGradient>
             </defs>
             <style>
-            text {{ font-family: {config.font!r}; fill: #1f2933; }}
+            text {{ font-family: {config.font}; fill: #1f2933; }}
             .cut-line {{ stroke: #2f3e46; stroke-width: 0.2; }}
             .grid-line {{ stroke: #9aa5ad; stroke-width: 0.16; }}
             .qr-safe-circle {{ fill: #ffffff; }}
@@ -462,7 +478,20 @@ def render_qr_safe_circle(parts: List[str], x_mm: float, y_mm: float, side_mm: f
 
 
 def build_pdf_command(pdf_inputs: List[str]) -> List[str]:
-    return ["rsvg-convert", "--format=pdf", "--output=build/cards.pdf", *pdf_inputs]
+    # rsvg-convert defaults to 90 DPI and bakes physical (mm) sizes into
+    # pixel counts at that DPI, then writes those pixel counts straight into
+    # the PDF as points (1px -> 1pt). That inflates every page by 90/72x
+    # versus its intended physical size (e.g. A4 becomes ~262x371mm instead
+    # of 210x297mm). Forcing 72 DPI makes px and pt coincide, so the PDF
+    # page matches the SVG's real-world mm dimensions.
+    return [
+        "rsvg-convert",
+        "--format=pdf",
+        "--dpi-x=72",
+        "--dpi-y=72",
+        "--output=build/cards.pdf",
+        *pdf_inputs,
+    ]
 
 
 class Table(NamedTuple):
@@ -574,9 +603,10 @@ class Table(NamedTuple):
                     f'<text x="{x_mm}" y="{y_mm + 6.8}" text-anchor="middle" '
                     f'class="year">{track.year}</text>'
                 )
-                for part in render_text_svg(x_mm, y_mm - 17, track.artist, "artist"):
+                text_w_mm = side_mm - 2 * CARD_INSET_MM - 4.0
+                for part in render_text_svg(x_mm, y_mm - 17, track.artist, "artist", max_width_mm=text_w_mm):
                     parts.append(part)
-                for part in render_text_svg(x_mm, y_mm + 23, track.title, "title"):
+                for part in render_text_svg(x_mm, y_mm + 23, track.title, "title", max_width_mm=text_w_mm):
                     parts.append(part)
 
         parts.append(

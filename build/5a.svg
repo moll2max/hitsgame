@@ -4,272 +4,272 @@
       text { fill: #1b1b1f; }
       .cut-line { stroke: #2f3e46; stroke-width: 0.25; }
       .grid-line { stroke: #2f3e46; stroke-width: 0.25; }
-      .year { font-family: 'Oswald'; font-size: 18px; font-weight: 700; fill: #cf1f2e; }
-      .artist { font-family: 'Oswald'; font-size: 4.9px; font-weight: 600; letter-spacing: 0.4px; fill: #1b1b1f; }
-      .title { font-family: 'Oswald'; font-size: 5.0px; font-weight: 400; fill: #1b1b1f; }
-      .caption { font-family: 'Oswald'; font-size: 3.0px; font-weight: 600; letter-spacing: 0.35px; fill: #ffffff; }
-      .footer { font-family: 'Oswald'; font-size: 4.0px; font-weight: 600; letter-spacing: 0.8px; fill: #ffffff; }
+      .year { font-family: Oswald; font-size: 18px; font-weight: 700; fill: #cf1f2e; }
+      .artist { font-family: Oswald; font-size: 4.9px; font-weight: 600; letter-spacing: 0.4px; fill: #1b1b1f; }
+      .title { font-family: Oswald; font-size: 5.0px; font-weight: 400; fill: #1b1b1f; }
+      .caption { font-family: Oswald; font-size: 3.0px; font-weight: 600; letter-spacing: 0.35px; fill: #ffffff; }
+      .footer { font-family: Oswald; font-size: 4.0px; font-weight: 600; letter-spacing: 0.8px; fill: #ffffff; }
     </style>
     
 <rect x="0" y="0" width="210.0" height="297.0" fill="#ffffff" />
 <g id="print">
-<rect x="16.50" y="1.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#f0a92e" />
-<rect x="22.50" y="7.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="59.08" cy="55.33" r="0.32" fill="#ffffff" opacity="0.85" />
-<circle cx="48.58" cy="3.95" r="0.53" fill="#ffffff" opacity="0.85" />
-<circle cx="22.81" cy="52.34" r="0.35" fill="#ffffff" opacity="0.85" />
-<circle cx="40.10" cy="3.85" r="0.60" fill="#ffffff" opacity="0.85" />
-<circle cx="58.34" cy="54.16" r="0.59" fill="#ffffff" opacity="0.85" />
-<circle cx="20.30" cy="53.38" r="0.39" fill="#ffffff" opacity="0.85" />
-<circle cx="71.42" cy="28.63" r="0.46" fill="#ffffff" opacity="0.85" />
-<circle cx="71.94" cy="17.03" r="0.44" fill="#ffffff" opacity="0.85" />
-<circle cx="19.27" cy="49.80" r="0.57" fill="#ffffff" opacity="0.85" />
-<circle cx="72.11" cy="3.98" r="0.50" fill="#ffd23f" opacity="0.85" />
-<circle cx="22.82" cy="26.31" r="0.60" fill="#ffffff" opacity="0.85" />
-<text x="46.0" y="19.718" text-anchor="middle" class="artist">HÖHNER</text>
-<text x="46.0" y="36.48" text-anchor="middle" class="year">1978</text>
-<text x="46.0" y="44.663" text-anchor="middle" class="title">Blootwoosch, Kölsch</text>
-<text x="46.0" y="50.062999999999995" text-anchor="middle" class="title">un e lecker Mädchen</text>
-<rect x="75.50" y="1.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#2c8f86" />
-<rect x="81.50" y="7.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="112.51" cy="6.34" r="0.60" fill="#ffffff" opacity="0.85" />
-<circle cx="101.31" cy="7.01" r="0.40" fill="#ffffff" opacity="0.85" />
-<circle cx="118.31" cy="4.63" r="0.71" fill="#ffffff" opacity="0.85" />
-<circle cx="127.84" cy="56.92" r="0.37" fill="#ffffff" opacity="0.85" />
-<circle cx="112.10" cy="5.08" r="0.57" fill="#ffd23f" opacity="0.85" />
-<circle cx="81.60" cy="9.06" r="0.67" fill="#ffd23f" opacity="0.85" />
-<circle cx="129.89" cy="6.65" r="0.69" fill="#ffd23f" opacity="0.85" />
-<circle cx="127.60" cy="4.23" r="0.81" fill="#ffffff" opacity="0.85" />
-<circle cx="78.51" cy="34.35" r="0.55" fill="#ffffff" opacity="0.85" />
-<circle cx="78.42" cy="52.79" r="0.76" fill="#ffd23f" opacity="0.85" />
-<circle cx="130.32" cy="24.03" r="0.67" fill="#ffffff" opacity="0.85" />
-<text x="105.0" y="19.718" text-anchor="middle" class="artist">BLÄCK FÖÖSS</text>
-<text x="105.0" y="36.48" text-anchor="middle" class="year">1978</text>
-<text x="105.0" y="47.363" text-anchor="middle" class="title">Kaffeebud</text>
-<rect x="134.50" y="1.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#d23f93" />
-<rect x="140.50" y="7.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="140.42" cy="8.80" r="0.53" fill="#ffd23f" opacity="0.85" />
-<circle cx="190.62" cy="31.63" r="0.62" fill="#ffd23f" opacity="0.85" />
-<circle cx="187.85" cy="53.21" r="0.53" fill="#ffd23f" opacity="0.85" />
-<circle cx="185.99" cy="3.45" r="0.39" fill="#ffd23f" opacity="0.85" />
-<circle cx="138.79" cy="42.15" r="0.54" fill="#ffd23f" opacity="0.85" />
-<circle cx="187.02" cy="55.83" r="0.55" fill="#ffffff" opacity="0.85" />
-<circle cx="180.07" cy="55.93" r="0.59" fill="#ffd23f" opacity="0.85" />
-<circle cx="163.13" cy="56.01" r="0.64" fill="#ffffff" opacity="0.85" />
-<circle cx="170.91" cy="55.03" r="0.47" fill="#ffffff" opacity="0.85" />
-<circle cx="190.51" cy="47.44" r="0.80" fill="#ffd23f" opacity="0.85" />
-<circle cx="137.30" cy="17.42" r="0.60" fill="#ffffff" opacity="0.85" />
-<text x="164.0" y="19.718" text-anchor="middle" class="artist">BLOM UN BLÖMCHER</text>
-<text x="164.0" y="36.48" text-anchor="middle" class="year">1979</text>
-<text x="164.0" y="44.663" text-anchor="middle" class="title">Ob de Hohn bes oder</text>
-<text x="164.0" y="50.062999999999995" text-anchor="middle" class="title">Hahn</text>
-<rect x="16.50" y="60.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#6b3fa0" />
-<rect x="22.50" y="66.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="38.77" cy="112.65" r="0.37" fill="#ffd23f" opacity="0.85" />
-<circle cx="20.22" cy="110.93" r="0.50" fill="#ffffff" opacity="0.85" />
-<circle cx="72.56" cy="104.68" r="0.81" fill="#ffffff" opacity="0.85" />
-<circle cx="21.41" cy="80.10" r="0.61" fill="#ffffff" opacity="0.85" />
-<circle cx="72.65" cy="64.25" r="0.45" fill="#ffd23f" opacity="0.85" />
-<circle cx="36.95" cy="62.75" r="0.35" fill="#ffffff" opacity="0.85" />
-<circle cx="72.18" cy="69.02" r="0.37" fill="#ffffff" opacity="0.85" />
-<circle cx="42.40" cy="116.75" r="0.42" fill="#ffffff" opacity="0.85" />
-<circle cx="61.90" cy="114.38" r="0.48" fill="#ffd23f" opacity="0.85" />
-<circle cx="70.48" cy="94.53" r="0.72" fill="#ffffff" opacity="0.85" />
-<circle cx="22.43" cy="84.15" r="0.79" fill="#ffffff" opacity="0.85" />
-<text x="46.0" y="78.718" text-anchor="middle" class="artist">BAP</text>
-<text x="46.0" y="95.48" text-anchor="middle" class="year">1981</text>
-<text x="46.0" y="106.363" text-anchor="middle" class="title">Jraaduss</text>
-<rect x="75.50" y="60.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#ec6a3a" />
-<rect x="81.50" y="66.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="128.34" cy="85.67" r="0.59" fill="#ffffff" opacity="0.85" />
-<circle cx="87.92" cy="114.51" r="0.71" fill="#ffffff" opacity="0.85" />
-<circle cx="129.35" cy="90.26" r="0.50" fill="#ffd23f" opacity="0.85" />
-<circle cx="121.30" cy="113.09" r="0.71" fill="#ffffff" opacity="0.85" />
-<circle cx="128.73" cy="108.20" r="0.57" fill="#ffffff" opacity="0.85" />
-<circle cx="91.22" cy="64.80" r="0.71" fill="#ffffff" opacity="0.85" />
-<circle cx="80.33" cy="95.31" r="0.55" fill="#ffffff" opacity="0.85" />
-<circle cx="128.92" cy="83.05" r="0.32" fill="#ffffff" opacity="0.85" />
-<circle cx="78.17" cy="91.18" r="0.74" fill="#ffffff" opacity="0.85" />
-<circle cx="78.21" cy="96.13" r="0.35" fill="#ffffff" opacity="0.85" />
-<circle cx="129.25" cy="64.83" r="0.66" fill="#ffffff" opacity="0.85" />
-<text x="105.0" y="78.718" text-anchor="middle" class="artist">KLAUS &amp; KLAUS</text>
-<text x="105.0" y="95.48" text-anchor="middle" class="year">1982</text>
-<text x="105.0" y="103.663" text-anchor="middle" class="title">Da steht ein Pferd</text>
-<text x="105.0" y="109.063" text-anchor="middle" class="title">auf&#x27;m Flur</text>
-<rect x="134.50" y="60.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#f0a92e" />
-<rect x="140.50" y="66.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="140.25" cy="91.15" r="0.81" fill="#ffffff" opacity="0.85" />
-<circle cx="140.17" cy="102.98" r="0.70" fill="#ffffff" opacity="0.85" />
-<circle cx="166.17" cy="65.04" r="0.64" fill="#ffd23f" opacity="0.85" />
-<circle cx="149.22" cy="113.53" r="0.55" fill="#ffffff" opacity="0.85" />
-<circle cx="138.38" cy="110.49" r="0.79" fill="#ffffff" opacity="0.85" />
-<circle cx="169.09" cy="114.54" r="0.78" fill="#ffffff" opacity="0.85" />
-<circle cx="187.95" cy="76.65" r="0.51" fill="#ffffff" opacity="0.85" />
-<circle cx="139.22" cy="108.01" r="0.67" fill="#ffd23f" opacity="0.85" />
-<circle cx="175.61" cy="114.45" r="0.50" fill="#ffffff" opacity="0.85" />
-<circle cx="190.06" cy="88.10" r="0.32" fill="#ffd23f" opacity="0.85" />
-<circle cx="188.26" cy="99.29" r="0.70" fill="#ffffff" opacity="0.85" />
-<text x="164.0" y="78.718" text-anchor="middle" class="artist">HÖHNER</text>
-<text x="164.0" y="95.48" text-anchor="middle" class="year">1982</text>
-<text x="164.0" y="106.363" text-anchor="middle" class="title">Dat Hätz vun dr Welt</text>
-<rect x="16.50" y="119.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#2c8f86" />
-<rect x="22.50" y="125.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="19.87" cy="130.34" r="0.72" fill="#ffffff" opacity="0.85" />
-<circle cx="70.02" cy="150.44" r="0.70" fill="#ffffff" opacity="0.85" />
-<circle cx="46.33" cy="174.74" r="0.46" fill="#ffffff" opacity="0.85" />
-<circle cx="54.74" cy="172.96" r="0.39" fill="#ffffff" opacity="0.85" />
-<circle cx="19.82" cy="171.22" r="0.74" fill="#ffd23f" opacity="0.85" />
-<circle cx="20.16" cy="126.96" r="0.75" fill="#ffd23f" opacity="0.85" />
-<circle cx="24.11" cy="121.51" r="0.67" fill="#ffffff" opacity="0.85" />
-<circle cx="22.18" cy="132.51" r="0.46" fill="#ffffff" opacity="0.85" />
-<circle cx="19.43" cy="159.40" r="0.69" fill="#ffffff" opacity="0.85" />
-<circle cx="41.99" cy="173.42" r="0.36" fill="#ffffff" opacity="0.85" />
-<circle cx="72.16" cy="167.58" r="0.58" fill="#ffd23f" opacity="0.85" />
-<text x="46.0" y="137.718" text-anchor="middle" class="artist">DIE 3 COLONIAS</text>
-<text x="46.0" y="154.49" text-anchor="middle" class="year">1983</text>
-<text x="46.0" y="162.663" text-anchor="middle" class="title">Bier un &#x27;nen</text>
-<text x="46.0" y="168.06300000000002" text-anchor="middle" class="title">Appelkorn</text>
-<rect x="75.50" y="119.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#d23f93" />
-<rect x="81.50" y="125.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="81.44" cy="123.18" r="0.53" fill="#ffffff" opacity="0.85" />
-<circle cx="110.01" cy="173.09" r="0.41" fill="#ffd23f" opacity="0.85" />
-<circle cx="102.78" cy="173.51" r="0.60" fill="#ffffff" opacity="0.85" />
-<circle cx="82.66" cy="173.40" r="0.73" fill="#ffffff" opacity="0.85" />
-<circle cx="120.22" cy="123.18" r="0.36" fill="#ffffff" opacity="0.85" />
-<circle cx="79.05" cy="126.97" r="0.43" fill="#ffd23f" opacity="0.85" />
-<circle cx="131.86" cy="169.67" r="0.36" fill="#ffd23f" opacity="0.85" />
-<circle cx="78.29" cy="171.70" r="0.62" fill="#ffd23f" opacity="0.85" />
-<circle cx="132.28" cy="125.74" r="0.71" fill="#ffffff" opacity="0.85" />
-<circle cx="80.62" cy="158.34" r="0.81" fill="#ffffff" opacity="0.85" />
-<circle cx="115.98" cy="122.14" r="0.68" fill="#ffd23f" opacity="0.85" />
-<text x="105.0" y="137.718" text-anchor="middle" class="artist">BLÄCK FÖÖSS</text>
-<text x="105.0" y="154.49" text-anchor="middle" class="year">1983</text>
-<text x="105.0" y="165.363" text-anchor="middle" class="title">Dat Wasser vun Kölle</text>
-<rect x="134.50" y="119.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#6b3fa0" />
-<rect x="140.50" y="125.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="139.30" cy="174.00" r="0.38" fill="#ffd23f" opacity="0.85" />
-<circle cx="139.65" cy="174.66" r="0.67" fill="#ffffff" opacity="0.85" />
-<circle cx="137.32" cy="121.27" r="0.75" fill="#ffd23f" opacity="0.85" />
-<circle cx="153.13" cy="174.17" r="0.58" fill="#ffd23f" opacity="0.85" />
-<circle cx="170.22" cy="121.63" r="0.41" fill="#ffffff" opacity="0.85" />
-<circle cx="179.33" cy="175.08" r="0.46" fill="#ffffff" opacity="0.85" />
-<circle cx="137.80" cy="138.50" r="0.34" fill="#ffffff" opacity="0.85" />
-<circle cx="138.57" cy="166.75" r="0.71" fill="#ffd23f" opacity="0.85" />
-<circle cx="190.89" cy="142.25" r="0.37" fill="#ffffff" opacity="0.85" />
-<circle cx="136.90" cy="124.74" r="0.79" fill="#ffffff" opacity="0.85" />
-<circle cx="150.91" cy="175.75" r="0.66" fill="#ffffff" opacity="0.85" />
-<text x="164.0" y="137.718" text-anchor="middle" class="artist">BLÄCK FÖÖSS</text>
-<text x="164.0" y="154.49" text-anchor="middle" class="year">1983</text>
-<text x="164.0" y="165.363" text-anchor="middle" class="title">Polterovend..</text>
-<rect x="16.50" y="178.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#ec6a3a" />
-<rect x="22.50" y="184.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="58.31" cy="233.05" r="0.62" fill="#ffd23f" opacity="0.85" />
-<circle cx="69.86" cy="187.67" r="0.52" fill="#ffffff" opacity="0.85" />
-<circle cx="20.62" cy="208.11" r="0.80" fill="#ffd23f" opacity="0.85" />
-<circle cx="33.15" cy="231.97" r="0.66" fill="#ffffff" opacity="0.85" />
-<circle cx="72.01" cy="196.86" r="0.34" fill="#ffd23f" opacity="0.85" />
-<circle cx="20.30" cy="222.78" r="0.76" fill="#ffd23f" opacity="0.85" />
-<circle cx="21.38" cy="222.48" r="0.53" fill="#ffffff" opacity="0.85" />
-<circle cx="73.05" cy="205.34" r="0.72" fill="#ffffff" opacity="0.85" />
-<circle cx="20.92" cy="210.27" r="0.47" fill="#ffd23f" opacity="0.85" />
-<circle cx="43.82" cy="234.08" r="0.78" fill="#ffd23f" opacity="0.85" />
-<circle cx="36.42" cy="232.50" r="0.75" fill="#ffffff" opacity="0.85" />
-<text x="46.0" y="196.718" text-anchor="middle" class="artist">PAVEIER</text>
-<text x="46.0" y="213.49" text-anchor="middle" class="year">1988</text>
-<text x="46.0" y="224.363" text-anchor="middle" class="title">Buenos Dias Mathias</text>
-<rect x="75.50" y="178.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#f0a92e" />
-<rect x="81.50" y="184.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="78.23" cy="206.05" r="0.33" fill="#ffffff" opacity="0.85" />
-<circle cx="130.82" cy="202.16" r="0.70" fill="#ffffff" opacity="0.85" />
-<circle cx="98.63" cy="233.71" r="0.76" fill="#ffffff" opacity="0.85" />
-<circle cx="126.96" cy="183.59" r="0.63" fill="#ffffff" opacity="0.85" />
-<circle cx="129.71" cy="182.15" r="0.43" fill="#ffffff" opacity="0.85" />
-<circle cx="118.18" cy="233.16" r="0.32" fill="#ffffff" opacity="0.85" />
-<circle cx="131.44" cy="191.29" r="0.57" fill="#ffd23f" opacity="0.85" />
-<circle cx="93.27" cy="233.98" r="0.50" fill="#ffffff" opacity="0.85" />
-<circle cx="115.63" cy="184.01" r="0.36" fill="#ffffff" opacity="0.85" />
-<circle cx="81.04" cy="223.03" r="0.60" fill="#ffd23f" opacity="0.85" />
-<circle cx="79.16" cy="197.39" r="0.32" fill="#ffffff" opacity="0.85" />
-<text x="105.0" y="194.018" text-anchor="middle" class="artist">WILLY</text>
-<text x="105.0" y="199.418" text-anchor="middle" class="artist">MILLOWITSCH</text>
-<text x="105.0" y="213.49" text-anchor="middle" class="year">1988</text>
-<text x="105.0" y="224.363" text-anchor="middle" class="title">Der treue Husar</text>
-<rect x="134.50" y="178.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#2c8f86" />
-<rect x="140.50" y="184.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="138.36" cy="202.24" r="0.45" fill="#ffffff" opacity="0.85" />
-<circle cx="188.40" cy="192.82" r="0.48" fill="#ffffff" opacity="0.85" />
-<circle cx="163.08" cy="232.11" r="0.36" fill="#ffd23f" opacity="0.85" />
-<circle cx="181.15" cy="234.15" r="0.60" fill="#ffffff" opacity="0.85" />
-<circle cx="138.27" cy="234.63" r="0.38" fill="#ffd23f" opacity="0.85" />
-<circle cx="189.19" cy="233.97" r="0.70" fill="#ffffff" opacity="0.85" />
-<circle cx="190.10" cy="192.02" r="0.36" fill="#ffffff" opacity="0.85" />
-<circle cx="146.53" cy="232.69" r="0.74" fill="#ffffff" opacity="0.85" />
-<circle cx="148.66" cy="232.43" r="0.39" fill="#ffd23f" opacity="0.85" />
-<circle cx="140.67" cy="190.22" r="0.64" fill="#ffffff" opacity="0.85" />
-<circle cx="174.88" cy="232.24" r="0.71" fill="#ffffff" opacity="0.85" />
-<text x="164.0" y="196.718" text-anchor="middle" class="artist">DIE 3 COLONIAS</text>
-<text x="164.0" y="213.49" text-anchor="middle" class="year">1988</text>
-<text x="164.0" y="218.96300000000002" text-anchor="middle" class="title">Es war in</text>
-<text x="164.0" y="224.363" text-anchor="middle" class="title">Königswinter -</text>
-<text x="164.0" y="229.763" text-anchor="middle" class="title">Remake 2000</text>
-<rect x="16.50" y="237.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#d23f93" />
-<rect x="22.50" y="243.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="52.74" cy="241.82" r="0.47" fill="#ffffff" opacity="0.85" />
-<circle cx="35.91" cy="240.93" r="0.44" fill="#ffffff" opacity="0.85" />
-<circle cx="32.08" cy="293.59" r="0.44" fill="#ffffff" opacity="0.85" />
-<circle cx="22.11" cy="263.88" r="0.65" fill="#ffffff" opacity="0.85" />
-<circle cx="20.71" cy="254.00" r="0.79" fill="#ffd23f" opacity="0.85" />
-<circle cx="19.92" cy="291.19" r="0.43" fill="#ffd23f" opacity="0.85" />
-<circle cx="22.77" cy="269.09" r="0.37" fill="#ffffff" opacity="0.85" />
-<circle cx="22.86" cy="265.13" r="0.55" fill="#ffd23f" opacity="0.85" />
-<circle cx="65.87" cy="243.32" r="0.52" fill="#ffffff" opacity="0.85" />
-<circle cx="49.09" cy="239.33" r="0.45" fill="#ffffff" opacity="0.85" />
-<circle cx="29.69" cy="242.95" r="0.37" fill="#ffffff" opacity="0.85" />
-<text x="46.0" y="255.718" text-anchor="middle" class="artist">MARITA KÖLLNER</text>
-<text x="46.0" y="272.49" text-anchor="middle" class="year">1989</text>
-<text x="46.0" y="280.663" text-anchor="middle" class="title">Denn mir sin kölsche</text>
-<text x="46.0" y="286.063" text-anchor="middle" class="title">Mädcher</text>
-<rect x="75.50" y="237.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#6b3fa0" />
-<rect x="81.50" y="243.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="96.93" cy="240.74" r="0.50" fill="#ffffff" opacity="0.85" />
-<circle cx="89.10" cy="242.80" r="0.36" fill="#ffffff" opacity="0.85" />
-<circle cx="127.57" cy="241.14" r="0.56" fill="#ffd23f" opacity="0.85" />
-<circle cx="130.80" cy="276.06" r="0.66" fill="#ffffff" opacity="0.85" />
-<circle cx="131.11" cy="244.89" r="0.69" fill="#ffffff" opacity="0.85" />
-<circle cx="109.02" cy="290.31" r="0.48" fill="#ffd23f" opacity="0.85" />
-<circle cx="80.59" cy="271.98" r="0.72" fill="#ffd23f" opacity="0.85" />
-<circle cx="96.64" cy="239.83" r="0.57" fill="#ffd23f" opacity="0.85" />
-<circle cx="85.53" cy="292.65" r="0.46" fill="#ffd23f" opacity="0.85" />
-<circle cx="131.10" cy="289.77" r="0.49" fill="#ffd23f" opacity="0.85" />
-<circle cx="79.27" cy="276.64" r="0.72" fill="#ffffff" opacity="0.85" />
-<text x="105.0" y="255.718" text-anchor="middle" class="artist">KLAUS &amp; KLAUS</text>
-<text x="105.0" y="272.49" text-anchor="middle" class="year">1989</text>
-<text x="105.0" y="283.363" text-anchor="middle" class="title">Der Eiermann</text>
-<rect x="134.50" y="237.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#ec6a3a" />
-<rect x="140.50" y="243.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="137.42" cy="285.08" r="0.52" fill="#ffffff" opacity="0.85" />
-<circle cx="188.65" cy="285.35" r="0.66" fill="#ffd23f" opacity="0.85" />
-<circle cx="188.83" cy="288.34" r="0.47" fill="#ffd23f" opacity="0.85" />
-<circle cx="142.52" cy="239.87" r="0.62" fill="#ffd23f" opacity="0.85" />
-<circle cx="172.81" cy="240.25" r="0.34" fill="#ffffff" opacity="0.85" />
-<circle cx="157.64" cy="290.20" r="0.47" fill="#ffffff" opacity="0.85" />
-<circle cx="187.60" cy="257.00" r="0.48" fill="#ffffff" opacity="0.85" />
-<circle cx="184.19" cy="293.78" r="0.47" fill="#ffd23f" opacity="0.85" />
-<circle cx="173.36" cy="243.06" r="0.70" fill="#ffd23f" opacity="0.85" />
-<circle cx="169.16" cy="292.51" r="0.73" fill="#ffffff" opacity="0.85" />
-<circle cx="187.10" cy="292.82" r="0.75" fill="#ffffff" opacity="0.85" />
-<text x="164.0" y="255.718" text-anchor="middle" class="artist">BLÄCK FÖÖSS</text>
-<text x="164.0" y="272.49" text-anchor="middle" class="year">1990</text>
-<text x="164.0" y="283.363" text-anchor="middle" class="title">Schötzefess</text>
+<rect x="19.50" y="6.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#f0a92e" />
+<rect x="25.50" y="12.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="60.60" cy="58.42" r="0.32" fill="#ffffff" opacity="0.85" />
+<circle cx="50.49" cy="8.93" r="0.53" fill="#ffffff" opacity="0.85" />
+<circle cx="25.65" cy="55.54" r="0.35" fill="#ffffff" opacity="0.85" />
+<circle cx="42.32" cy="8.83" r="0.60" fill="#ffffff" opacity="0.85" />
+<circle cx="59.89" cy="57.29" r="0.59" fill="#ffffff" opacity="0.85" />
+<circle cx="23.25" cy="56.54" r="0.39" fill="#ffffff" opacity="0.85" />
+<circle cx="72.49" cy="32.70" r="0.46" fill="#ffffff" opacity="0.85" />
+<circle cx="72.99" cy="21.52" r="0.44" fill="#ffffff" opacity="0.85" />
+<circle cx="22.25" cy="53.10" r="0.57" fill="#ffffff" opacity="0.85" />
+<circle cx="73.16" cy="8.96" r="0.50" fill="#ffd23f" opacity="0.85" />
+<circle cx="25.67" cy="30.47" r="0.60" fill="#ffffff" opacity="0.85" />
+<text x="48.0" y="24.138" text-anchor="middle" class="artist">HÖHNER</text>
+<text x="48.0" y="40.27" text-anchor="middle" class="year">1978</text>
+<text x="48.0" y="48.113" text-anchor="middle" class="title">Blootwoosch, Kölsch</text>
+<text x="48.0" y="53.513" text-anchor="middle" class="title">un e lecker Mädchen</text>
+<rect x="76.50" y="6.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#2c8f86" />
+<rect x="82.50" y="12.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="112.23" cy="11.22" r="0.60" fill="#ffffff" opacity="0.85" />
+<circle cx="101.45" cy="11.87" r="0.40" fill="#ffffff" opacity="0.85" />
+<circle cx="117.82" cy="9.57" r="0.71" fill="#ffffff" opacity="0.85" />
+<circle cx="127.00" cy="59.95" r="0.37" fill="#ffffff" opacity="0.85" />
+<circle cx="111.84" cy="10.01" r="0.57" fill="#ffd23f" opacity="0.85" />
+<circle cx="92.31" cy="56.71" r="0.47" fill="#ffffff" opacity="0.85" />
+<circle cx="82.46" cy="13.84" r="0.67" fill="#ffd23f" opacity="0.85" />
+<circle cx="128.98" cy="11.52" r="0.69" fill="#ffd23f" opacity="0.85" />
+<circle cx="126.78" cy="9.19" r="0.81" fill="#ffffff" opacity="0.85" />
+<circle cx="79.48" cy="38.21" r="0.55" fill="#ffffff" opacity="0.85" />
+<circle cx="79.39" cy="55.98" r="0.76" fill="#ffd23f" opacity="0.85" />
+<text x="105.0" y="24.138" text-anchor="middle" class="artist">BLÄCK FÖÖSS</text>
+<text x="105.0" y="40.27" text-anchor="middle" class="year">1978</text>
+<text x="105.0" y="50.813" text-anchor="middle" class="title">Kaffeebud</text>
+<rect x="133.50" y="6.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#d23f93" />
+<rect x="139.50" y="12.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="139.29" cy="13.59" r="0.53" fill="#ffd23f" opacity="0.85" />
+<circle cx="187.65" cy="35.59" r="0.62" fill="#ffd23f" opacity="0.85" />
+<circle cx="184.98" cy="56.38" r="0.53" fill="#ffd23f" opacity="0.85" />
+<circle cx="183.19" cy="8.44" r="0.39" fill="#ffd23f" opacity="0.85" />
+<circle cx="137.72" cy="45.72" r="0.54" fill="#ffd23f" opacity="0.85" />
+<circle cx="184.18" cy="58.91" r="0.55" fill="#ffffff" opacity="0.85" />
+<circle cx="177.48" cy="58.99" r="0.59" fill="#ffd23f" opacity="0.85" />
+<circle cx="161.16" cy="59.08" r="0.64" fill="#ffffff" opacity="0.85" />
+<circle cx="168.65" cy="58.13" r="0.47" fill="#ffffff" opacity="0.85" />
+<circle cx="187.54" cy="50.82" r="0.80" fill="#ffd23f" opacity="0.85" />
+<circle cx="136.28" cy="21.90" r="0.60" fill="#ffffff" opacity="0.85" />
+<text x="162.0" y="24.138" text-anchor="middle" class="artist" textLength="41.0" lengthAdjust="spacingAndGlyphs">BLOM UN BLÖMCHER</text>
+<text x="162.0" y="40.27" text-anchor="middle" class="year">1979</text>
+<text x="162.0" y="48.113" text-anchor="middle" class="title">Ob de Hohn bes oder</text>
+<text x="162.0" y="53.513" text-anchor="middle" class="title">Hahn</text>
+<rect x="19.50" y="63.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#6b3fa0" />
+<rect x="25.50" y="69.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="41.04" cy="113.80" r="0.37" fill="#ffd23f" opacity="0.85" />
+<circle cx="23.17" cy="112.15" r="0.50" fill="#ffffff" opacity="0.85" />
+<circle cx="73.59" cy="106.12" r="0.81" fill="#ffffff" opacity="0.85" />
+<circle cx="24.31" cy="82.44" r="0.61" fill="#ffffff" opacity="0.85" />
+<circle cx="73.67" cy="67.18" r="0.45" fill="#ffd23f" opacity="0.85" />
+<circle cx="39.28" cy="65.73" r="0.35" fill="#ffffff" opacity="0.85" />
+<circle cx="73.22" cy="71.77" r="0.37" fill="#ffffff" opacity="0.85" />
+<circle cx="44.53" cy="117.75" r="0.42" fill="#ffffff" opacity="0.85" />
+<circle cx="63.32" cy="115.47" r="0.48" fill="#ffd23f" opacity="0.85" />
+<circle cx="31.34" cy="69.30" r="0.47" fill="#ffd23f" opacity="0.85" />
+<circle cx="71.58" cy="96.35" r="0.72" fill="#ffffff" opacity="0.85" />
+<text x="48.0" y="81.138" text-anchor="middle" class="artist">BAP</text>
+<text x="48.0" y="97.28" text-anchor="middle" class="year">1981</text>
+<text x="48.0" y="107.813" text-anchor="middle" class="title">Jraaduss</text>
+<rect x="76.50" y="63.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#ec6a3a" />
+<rect x="82.50" y="69.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="127.49" cy="87.81" r="0.59" fill="#ffffff" opacity="0.85" />
+<circle cx="88.54" cy="115.60" r="0.71" fill="#ffffff" opacity="0.85" />
+<circle cx="128.46" cy="92.23" r="0.50" fill="#ffd23f" opacity="0.85" />
+<circle cx="120.70" cy="114.22" r="0.71" fill="#ffffff" opacity="0.85" />
+<circle cx="127.86" cy="109.52" r="0.57" fill="#ffffff" opacity="0.85" />
+<circle cx="91.72" cy="67.71" r="0.71" fill="#ffffff" opacity="0.85" />
+<circle cx="81.23" cy="97.10" r="0.55" fill="#ffffff" opacity="0.85" />
+<circle cx="128.04" cy="85.29" r="0.32" fill="#ffffff" opacity="0.85" />
+<circle cx="79.15" cy="93.12" r="0.74" fill="#ffffff" opacity="0.85" />
+<circle cx="79.19" cy="97.88" r="0.35" fill="#ffffff" opacity="0.85" />
+<circle cx="128.36" cy="67.73" r="0.66" fill="#ffffff" opacity="0.85" />
+<text x="105.0" y="81.138" text-anchor="middle" class="artist">KLAUS &amp; KLAUS</text>
+<text x="105.0" y="97.28" text-anchor="middle" class="year">1982</text>
+<text x="105.0" y="105.113" text-anchor="middle" class="title">Da steht ein Pferd</text>
+<text x="105.0" y="110.513" text-anchor="middle" class="title">auf&#x27;m Flur</text>
+<rect x="133.50" y="63.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#f0a92e" />
+<rect x="139.50" y="69.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="139.12" cy="93.09" r="0.81" fill="#ffffff" opacity="0.85" />
+<circle cx="139.04" cy="104.48" r="0.70" fill="#ffffff" opacity="0.85" />
+<circle cx="164.09" cy="67.93" r="0.64" fill="#ffd23f" opacity="0.85" />
+<circle cx="147.76" cy="114.65" r="0.55" fill="#ffffff" opacity="0.85" />
+<circle cx="137.32" cy="111.72" r="0.79" fill="#ffffff" opacity="0.85" />
+<circle cx="166.91" cy="115.63" r="0.78" fill="#ffffff" opacity="0.85" />
+<circle cx="185.07" cy="79.12" r="0.51" fill="#ffffff" opacity="0.85" />
+<circle cx="138.13" cy="109.33" r="0.67" fill="#ffd23f" opacity="0.85" />
+<circle cx="173.18" cy="115.54" r="0.50" fill="#ffffff" opacity="0.85" />
+<circle cx="187.11" cy="90.16" r="0.32" fill="#ffd23f" opacity="0.85" />
+<circle cx="185.37" cy="100.93" r="0.70" fill="#ffffff" opacity="0.85" />
+<text x="162.0" y="81.138" text-anchor="middle" class="artist">HÖHNER</text>
+<text x="162.0" y="97.28" text-anchor="middle" class="year">1982</text>
+<text x="162.0" y="107.813" text-anchor="middle" class="title">Dat Hätz vun dr Welt</text>
+<rect x="19.50" y="120.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#2c8f86" />
+<rect x="25.50" y="126.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="22.83" cy="131.01" r="0.72" fill="#ffffff" opacity="0.85" />
+<circle cx="71.14" cy="150.37" r="0.70" fill="#ffffff" opacity="0.85" />
+<circle cx="48.32" cy="173.78" r="0.46" fill="#ffffff" opacity="0.85" />
+<circle cx="56.42" cy="172.07" r="0.39" fill="#ffffff" opacity="0.85" />
+<circle cx="22.77" cy="170.39" r="0.74" fill="#ffd23f" opacity="0.85" />
+<circle cx="23.10" cy="127.75" r="0.75" fill="#ffd23f" opacity="0.85" />
+<circle cx="26.91" cy="122.50" r="0.67" fill="#ffffff" opacity="0.85" />
+<circle cx="25.05" cy="133.10" r="0.46" fill="#ffffff" opacity="0.85" />
+<circle cx="22.40" cy="159.00" r="0.69" fill="#ffffff" opacity="0.85" />
+<circle cx="44.14" cy="172.51" r="0.36" fill="#ffffff" opacity="0.85" />
+<circle cx="73.20" cy="166.88" r="0.58" fill="#ffd23f" opacity="0.85" />
+<text x="48.0" y="138.13799999999998" text-anchor="middle" class="artist">DIE 3 COLONIAS</text>
+<text x="48.0" y="154.28" text-anchor="middle" class="year">1983</text>
+<text x="48.0" y="162.113" text-anchor="middle" class="title">Bier un &#x27;nen</text>
+<text x="48.0" y="167.513" text-anchor="middle" class="title">Appelkorn</text>
+<rect x="76.50" y="120.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#d23f93" />
+<rect x="82.50" y="126.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="82.30" cy="124.11" r="0.53" fill="#ffffff" opacity="0.85" />
+<circle cx="109.83" cy="172.19" r="0.41" fill="#ffd23f" opacity="0.85" />
+<circle cx="102.86" cy="172.59" r="0.60" fill="#ffffff" opacity="0.85" />
+<circle cx="83.48" cy="172.49" r="0.73" fill="#ffffff" opacity="0.85" />
+<circle cx="119.67" cy="124.11" r="0.36" fill="#ffffff" opacity="0.85" />
+<circle cx="80.01" cy="127.76" r="0.43" fill="#ffd23f" opacity="0.85" />
+<circle cx="130.87" cy="168.89" r="0.36" fill="#ffd23f" opacity="0.85" />
+<circle cx="79.26" cy="170.85" r="0.62" fill="#ffd23f" opacity="0.85" />
+<circle cx="131.28" cy="126.57" r="0.71" fill="#ffffff" opacity="0.85" />
+<circle cx="81.51" cy="157.98" r="0.81" fill="#ffffff" opacity="0.85" />
+<circle cx="115.58" cy="123.11" r="0.68" fill="#ffd23f" opacity="0.85" />
+<text x="105.0" y="138.13799999999998" text-anchor="middle" class="artist">BLÄCK FÖÖSS</text>
+<text x="105.0" y="154.28" text-anchor="middle" class="year">1983</text>
+<text x="105.0" y="164.813" text-anchor="middle" class="title">Dat Wasser vun Kölle</text>
+<rect x="133.50" y="120.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#6b3fa0" />
+<rect x="139.50" y="126.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="138.21" cy="173.06" r="0.38" fill="#ffd23f" opacity="0.85" />
+<circle cx="138.55" cy="173.70" r="0.67" fill="#ffffff" opacity="0.85" />
+<circle cx="136.30" cy="122.27" r="0.75" fill="#ffd23f" opacity="0.85" />
+<circle cx="151.53" cy="173.23" r="0.58" fill="#ffd23f" opacity="0.85" />
+<circle cx="168.00" cy="122.61" r="0.41" fill="#ffffff" opacity="0.85" />
+<circle cx="176.77" cy="174.11" r="0.46" fill="#ffffff" opacity="0.85" />
+<circle cx="136.76" cy="138.87" r="0.34" fill="#ffffff" opacity="0.85" />
+<circle cx="137.50" cy="166.08" r="0.71" fill="#ffd23f" opacity="0.85" />
+<circle cx="187.91" cy="142.48" r="0.37" fill="#ffffff" opacity="0.85" />
+<circle cx="135.89" cy="125.61" r="0.79" fill="#ffffff" opacity="0.85" />
+<circle cx="149.39" cy="174.75" r="0.66" fill="#ffffff" opacity="0.85" />
+<text x="162.0" y="138.13799999999998" text-anchor="middle" class="artist">BLÄCK FÖÖSS</text>
+<text x="162.0" y="154.28" text-anchor="middle" class="year">1983</text>
+<text x="162.0" y="164.813" text-anchor="middle" class="title">Polterovend..</text>
+<rect x="19.50" y="177.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#ec6a3a" />
+<rect x="25.50" y="183.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="59.86" cy="230.12" r="0.62" fill="#ffd23f" opacity="0.85" />
+<circle cx="70.99" cy="186.39" r="0.52" fill="#ffffff" opacity="0.85" />
+<circle cx="23.55" cy="206.09" r="0.80" fill="#ffd23f" opacity="0.85" />
+<circle cx="35.62" cy="229.07" r="0.66" fill="#ffffff" opacity="0.85" />
+<circle cx="73.06" cy="195.25" r="0.34" fill="#ffd23f" opacity="0.85" />
+<circle cx="23.24" cy="220.22" r="0.76" fill="#ffd23f" opacity="0.85" />
+<circle cx="24.28" cy="219.93" r="0.53" fill="#ffffff" opacity="0.85" />
+<circle cx="74.06" cy="203.42" r="0.72" fill="#ffffff" opacity="0.85" />
+<circle cx="23.84" cy="208.17" r="0.47" fill="#ffd23f" opacity="0.85" />
+<circle cx="45.90" cy="231.11" r="0.78" fill="#ffd23f" opacity="0.85" />
+<circle cx="38.77" cy="229.59" r="0.75" fill="#ffffff" opacity="0.85" />
+<text x="48.0" y="195.13799999999998" text-anchor="middle" class="artist">PAVEIER</text>
+<text x="48.0" y="211.28" text-anchor="middle" class="year">1988</text>
+<text x="48.0" y="221.813" text-anchor="middle" class="title">Buenos Dias Mathias</text>
+<rect x="76.50" y="177.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#f0a92e" />
+<rect x="82.50" y="183.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="79.21" cy="204.10" r="0.33" fill="#ffffff" opacity="0.85" />
+<circle cx="129.87" cy="200.36" r="0.70" fill="#ffffff" opacity="0.85" />
+<circle cx="98.86" cy="230.75" r="0.76" fill="#ffffff" opacity="0.85" />
+<circle cx="126.15" cy="182.46" r="0.63" fill="#ffffff" opacity="0.85" />
+<circle cx="128.80" cy="181.08" r="0.43" fill="#ffffff" opacity="0.85" />
+<circle cx="117.69" cy="230.22" r="0.32" fill="#ffffff" opacity="0.85" />
+<circle cx="130.47" cy="189.88" r="0.57" fill="#ffd23f" opacity="0.85" />
+<circle cx="93.70" cy="231.01" r="0.50" fill="#ffffff" opacity="0.85" />
+<circle cx="115.24" cy="182.87" r="0.36" fill="#ffffff" opacity="0.85" />
+<circle cx="81.92" cy="220.46" r="0.60" fill="#ffd23f" opacity="0.85" />
+<circle cx="80.11" cy="195.76" r="0.32" fill="#ffffff" opacity="0.85" />
+<text x="105.0" y="192.438" text-anchor="middle" class="artist">WILLY</text>
+<text x="105.0" y="197.838" text-anchor="middle" class="artist">MILLOWITSCH</text>
+<text x="105.0" y="211.28" text-anchor="middle" class="year">1988</text>
+<text x="105.0" y="221.813" text-anchor="middle" class="title">Der treue Husar</text>
+<rect x="133.50" y="177.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#2c8f86" />
+<rect x="139.50" y="183.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="137.30" cy="200.43" r="0.45" fill="#ffffff" opacity="0.85" />
+<circle cx="185.51" cy="191.36" r="0.48" fill="#ffffff" opacity="0.85" />
+<circle cx="161.11" cy="229.21" r="0.36" fill="#ffd23f" opacity="0.85" />
+<circle cx="178.53" cy="231.18" r="0.60" fill="#ffffff" opacity="0.85" />
+<circle cx="137.21" cy="231.64" r="0.38" fill="#ffd23f" opacity="0.85" />
+<circle cx="186.26" cy="231.00" r="0.70" fill="#ffffff" opacity="0.85" />
+<circle cx="187.15" cy="190.59" r="0.36" fill="#ffffff" opacity="0.85" />
+<circle cx="145.17" cy="229.77" r="0.74" fill="#ffffff" opacity="0.85" />
+<circle cx="147.22" cy="229.52" r="0.39" fill="#ffd23f" opacity="0.85" />
+<circle cx="139.53" cy="188.85" r="0.64" fill="#ffffff" opacity="0.85" />
+<circle cx="139.88" cy="223.38" r="0.44" fill="#ffffff" opacity="0.85" />
+<text x="162.0" y="195.13799999999998" text-anchor="middle" class="artist">DIE 3 COLONIAS</text>
+<text x="162.0" y="211.28" text-anchor="middle" class="year">1988</text>
+<text x="162.0" y="216.413" text-anchor="middle" class="title">Es war in</text>
+<text x="162.0" y="221.813" text-anchor="middle" class="title">Königswinter -</text>
+<text x="162.0" y="227.213" text-anchor="middle" class="title">Remake 2000</text>
+<rect x="19.50" y="234.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#d23f93" />
+<rect x="25.50" y="240.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="54.50" cy="238.72" r="0.47" fill="#ffffff" opacity="0.85" />
+<circle cx="38.28" cy="237.87" r="0.44" fill="#ffffff" opacity="0.85" />
+<circle cx="34.59" cy="288.60" r="0.44" fill="#ffffff" opacity="0.85" />
+<circle cx="24.98" cy="259.98" r="0.65" fill="#ffffff" opacity="0.85" />
+<circle cx="23.64" cy="250.46" r="0.79" fill="#ffd23f" opacity="0.85" />
+<circle cx="22.88" cy="286.29" r="0.43" fill="#ffd23f" opacity="0.85" />
+<circle cx="25.62" cy="264.99" r="0.37" fill="#ffffff" opacity="0.85" />
+<circle cx="25.70" cy="261.18" r="0.55" fill="#ffd23f" opacity="0.85" />
+<circle cx="29.36" cy="240.35" r="0.54" fill="#ffd23f" opacity="0.85" />
+<circle cx="67.14" cy="240.17" r="0.52" fill="#ffffff" opacity="0.85" />
+<circle cx="50.98" cy="236.33" r="0.45" fill="#ffffff" opacity="0.85" />
+<text x="48.0" y="252.13799999999998" text-anchor="middle" class="artist">MARITA KÖLLNER</text>
+<text x="48.0" y="268.27" text-anchor="middle" class="year">1989</text>
+<text x="48.0" y="276.113" text-anchor="middle" class="title">Denn mir sin kölsche</text>
+<text x="48.0" y="281.513" text-anchor="middle" class="title">Mädcher</text>
+<rect x="76.50" y="234.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#6b3fa0" />
+<rect x="82.50" y="240.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="97.23" cy="237.68" r="0.50" fill="#ffffff" opacity="0.85" />
+<circle cx="89.68" cy="239.67" r="0.36" fill="#ffffff" opacity="0.85" />
+<circle cx="126.75" cy="238.07" r="0.56" fill="#ffd23f" opacity="0.85" />
+<circle cx="129.85" cy="271.71" r="0.66" fill="#ffffff" opacity="0.85" />
+<circle cx="130.16" cy="241.68" r="0.69" fill="#ffffff" opacity="0.85" />
+<circle cx="108.87" cy="285.44" r="0.48" fill="#ffd23f" opacity="0.85" />
+<circle cx="81.49" cy="267.78" r="0.72" fill="#ffd23f" opacity="0.85" />
+<circle cx="96.95" cy="236.80" r="0.57" fill="#ffd23f" opacity="0.85" />
+<circle cx="86.24" cy="287.69" r="0.46" fill="#ffd23f" opacity="0.85" />
+<circle cx="130.14" cy="284.92" r="0.49" fill="#ffd23f" opacity="0.85" />
+<circle cx="80.21" cy="272.27" r="0.72" fill="#ffffff" opacity="0.85" />
+<text x="105.0" y="252.13799999999998" text-anchor="middle" class="artist">KLAUS &amp; KLAUS</text>
+<text x="105.0" y="268.27" text-anchor="middle" class="year">1989</text>
+<text x="105.0" y="278.813" text-anchor="middle" class="title">Der Eiermann</text>
+<rect x="133.50" y="234.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#ec6a3a" />
+<rect x="139.50" y="240.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="136.39" cy="280.40" r="0.52" fill="#ffffff" opacity="0.85" />
+<circle cx="185.74" cy="280.66" r="0.66" fill="#ffd23f" opacity="0.85" />
+<circle cx="185.92" cy="283.54" r="0.47" fill="#ffd23f" opacity="0.85" />
+<circle cx="141.31" cy="236.84" r="0.62" fill="#ffd23f" opacity="0.85" />
+<circle cx="170.49" cy="237.21" r="0.34" fill="#ffffff" opacity="0.85" />
+<circle cx="155.87" cy="285.33" r="0.47" fill="#ffffff" opacity="0.85" />
+<circle cx="184.73" cy="253.34" r="0.48" fill="#ffffff" opacity="0.85" />
+<circle cx="181.45" cy="288.78" r="0.47" fill="#ffd23f" opacity="0.85" />
+<circle cx="171.01" cy="239.92" r="0.70" fill="#ffd23f" opacity="0.85" />
+<circle cx="166.97" cy="287.56" r="0.73" fill="#ffffff" opacity="0.85" />
+<circle cx="184.25" cy="287.85" r="0.75" fill="#ffffff" opacity="0.85" />
+<text x="162.0" y="252.13799999999998" text-anchor="middle" class="artist">BLÄCK FÖÖSS</text>
+<text x="162.0" y="268.27" text-anchor="middle" class="year">1990</text>
+<text x="162.0" y="278.813" text-anchor="middle" class="title">Schötzefess</text>
 </g>
 <g id="alignment">
-<line x1="13.50" y1="2.00" x2="21.50" y2="2.00" stroke="#888888" stroke-width="0.3" />
-<line x1="17.50" y1="-2.00" x2="17.50" y2="6.00" stroke="#888888" stroke-width="0.3" />
-<line x1="188.50" y1="2.00" x2="196.50" y2="2.00" stroke="#888888" stroke-width="0.3" />
-<line x1="192.50" y1="-2.00" x2="192.50" y2="6.00" stroke="#888888" stroke-width="0.3" />
-<line x1="13.50" y1="295.00" x2="21.50" y2="295.00" stroke="#888888" stroke-width="0.3" />
-<line x1="17.50" y1="291.00" x2="17.50" y2="299.00" stroke="#888888" stroke-width="0.3" />
-<line x1="188.50" y1="295.00" x2="196.50" y2="295.00" stroke="#888888" stroke-width="0.3" />
-<line x1="192.50" y1="291.00" x2="192.50" y2="299.00" stroke="#888888" stroke-width="0.3" />
+<line x1="16.50" y1="7.00" x2="24.50" y2="7.00" stroke="#888888" stroke-width="0.3" />
+<line x1="20.50" y1="3.00" x2="20.50" y2="11.00" stroke="#888888" stroke-width="0.3" />
+<line x1="185.50" y1="7.00" x2="193.50" y2="7.00" stroke="#888888" stroke-width="0.3" />
+<line x1="189.50" y1="3.00" x2="189.50" y2="11.00" stroke="#888888" stroke-width="0.3" />
+<line x1="16.50" y1="290.00" x2="24.50" y2="290.00" stroke="#888888" stroke-width="0.3" />
+<line x1="20.50" y1="286.00" x2="20.50" y2="294.00" stroke="#888888" stroke-width="0.3" />
+<line x1="185.50" y1="290.00" x2="193.50" y2="290.00" stroke="#888888" stroke-width="0.3" />
+<line x1="189.50" y1="286.00" x2="189.50" y2="294.00" stroke="#888888" stroke-width="0.3" />
 </g>
 </svg>

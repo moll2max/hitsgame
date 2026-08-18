@@ -252,7 +252,7 @@ class Table(NamedTuple):
         parts.append(
             f"""
             <style>
-            text {{ font-family: {config.font!r}; }}
+            text {{ font-family: {config.font}; }}
             .year {{ font-size: 18px; font-weight: 900; }}
             .title, .artist, .footer {{ font-size: 5.2px; font-weight: 400; }}
             .title {{ font-style: italic; }}
@@ -393,7 +393,18 @@ def main() -> None:
             f.write(table.render_svg(config, "qr", f"{p}b"))
 
     # Combine the svgs into a single pdf for easy printing.
-    cmd = ["rsvg-convert", "--format=pdf", "--output=build/cards.pdf", *pdf_inputs]
+    # rsvg-convert defaults to 90 DPI and bakes physical (mm) sizes into
+    # pixel counts at that DPI, then writes those pixel counts straight into
+    # the PDF as points (1px -> 1pt), inflating the page 90/72x past A4.
+    # Forcing 72 DPI makes px and pt coincide with the SVG's real mm size.
+    cmd = [
+        "rsvg-convert",
+        "--format=pdf",
+        "--dpi-x=72",
+        "--dpi-y=72",
+        "--output=build/cards.pdf",
+        *pdf_inputs,
+    ]
     subprocess.check_call(cmd)
 
 

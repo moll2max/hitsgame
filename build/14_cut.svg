@@ -1,23 +1,23 @@
 <svg version="1.1" width="210.0mm" height="297.0mm" viewBox="0 0 210.0 297.0" xmlns="http://www.w3.org/2000/svg">
 <rect width="210.0" height="297.0" fill="white" />
 <g id="cut">
-<rect x="17.50" y="2.00" width="57.0" height="57.0" rx="4.0" ry="4.0" fill="#1f6fff" />
-<rect x="76.50" y="2.00" width="57.0" height="57.0" rx="4.0" ry="4.0" fill="#1f6fff" />
-<rect x="135.50" y="2.00" width="57.0" height="57.0" rx="4.0" ry="4.0" fill="#1f6fff" />
-<rect x="17.50" y="61.00" width="57.0" height="57.0" rx="4.0" ry="4.0" fill="#1f6fff" />
-<rect x="76.50" y="61.00" width="57.0" height="57.0" rx="4.0" ry="4.0" fill="#1f6fff" />
-<rect x="135.50" y="61.00" width="57.0" height="57.0" rx="4.0" ry="4.0" fill="#1f6fff" />
-<rect x="17.50" y="120.00" width="57.0" height="57.0" rx="4.0" ry="4.0" fill="#1f6fff" />
-<rect x="76.50" y="120.00" width="57.0" height="57.0" rx="4.0" ry="4.0" fill="#1f6fff" />
+<rect x="20.50" y="7.00" width="55.0" height="55.0" rx="4.0" ry="4.0" fill="#1f6fff" />
+<rect x="77.50" y="7.00" width="55.0" height="55.0" rx="4.0" ry="4.0" fill="#1f6fff" />
+<rect x="134.50" y="7.00" width="55.0" height="55.0" rx="4.0" ry="4.0" fill="#1f6fff" />
+<rect x="20.50" y="64.00" width="55.0" height="55.0" rx="4.0" ry="4.0" fill="#1f6fff" />
+<rect x="77.50" y="64.00" width="55.0" height="55.0" rx="4.0" ry="4.0" fill="#1f6fff" />
+<rect x="134.50" y="64.00" width="55.0" height="55.0" rx="4.0" ry="4.0" fill="#1f6fff" />
+<rect x="20.50" y="121.00" width="55.0" height="55.0" rx="4.0" ry="4.0" fill="#1f6fff" />
+<rect x="77.50" y="121.00" width="55.0" height="55.0" rx="4.0" ry="4.0" fill="#1f6fff" />
 </g>
 <g id="alignment">
-<line x1="13.50" y1="2.00" x2="21.50" y2="2.00" stroke="#888888" stroke-width="0.3" />
-<line x1="17.50" y1="-2.00" x2="17.50" y2="6.00" stroke="#888888" stroke-width="0.3" />
-<line x1="188.50" y1="2.00" x2="196.50" y2="2.00" stroke="#888888" stroke-width="0.3" />
-<line x1="192.50" y1="-2.00" x2="192.50" y2="6.00" stroke="#888888" stroke-width="0.3" />
-<line x1="13.50" y1="295.00" x2="21.50" y2="295.00" stroke="#888888" stroke-width="0.3" />
-<line x1="17.50" y1="291.00" x2="17.50" y2="299.00" stroke="#888888" stroke-width="0.3" />
-<line x1="188.50" y1="295.00" x2="196.50" y2="295.00" stroke="#888888" stroke-width="0.3" />
-<line x1="192.50" y1="291.00" x2="192.50" y2="299.00" stroke="#888888" stroke-width="0.3" />
+<line x1="16.50" y1="7.00" x2="24.50" y2="7.00" stroke="#888888" stroke-width="0.3" />
+<line x1="20.50" y1="3.00" x2="20.50" y2="11.00" stroke="#888888" stroke-width="0.3" />
+<line x1="185.50" y1="7.00" x2="193.50" y2="7.00" stroke="#888888" stroke-width="0.3" />
+<line x1="189.50" y1="3.00" x2="189.50" y2="11.00" stroke="#888888" stroke-width="0.3" />
+<line x1="16.50" y1="290.00" x2="24.50" y2="290.00" stroke="#888888" stroke-width="0.3" />
+<line x1="20.50" y1="286.00" x2="20.50" y2="294.00" stroke="#888888" stroke-width="0.3" />
+<line x1="185.50" y1="290.00" x2="193.50" y2="290.00" stroke="#888888" stroke-width="0.3" />
+<line x1="189.50" y1="286.00" x2="189.50" y2="294.00" stroke="#888888" stroke-width="0.3" />
 </g>
 </svg>

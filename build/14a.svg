@@ -4,157 +4,157 @@
       text { fill: #1b1b1f; }
       .cut-line { stroke: #2f3e46; stroke-width: 0.25; }
       .grid-line { stroke: #2f3e46; stroke-width: 0.25; }
-      .year { font-family: 'Oswald'; font-size: 18px; font-weight: 700; fill: #cf1f2e; }
-      .artist { font-family: 'Oswald'; font-size: 4.9px; font-weight: 600; letter-spacing: 0.4px; fill: #1b1b1f; }
-      .title { font-family: 'Oswald'; font-size: 5.0px; font-weight: 400; fill: #1b1b1f; }
-      .caption { font-family: 'Oswald'; font-size: 3.0px; font-weight: 600; letter-spacing: 0.35px; fill: #ffffff; }
-      .footer { font-family: 'Oswald'; font-size: 4.0px; font-weight: 600; letter-spacing: 0.8px; fill: #ffffff; }
+      .year { font-family: Oswald; font-size: 18px; font-weight: 700; fill: #cf1f2e; }
+      .artist { font-family: Oswald; font-size: 4.9px; font-weight: 600; letter-spacing: 0.4px; fill: #1b1b1f; }
+      .title { font-family: Oswald; font-size: 5.0px; font-weight: 400; fill: #1b1b1f; }
+      .caption { font-family: Oswald; font-size: 3.0px; font-weight: 600; letter-spacing: 0.35px; fill: #ffffff; }
+      .footer { font-family: Oswald; font-size: 4.0px; font-weight: 600; letter-spacing: 0.8px; fill: #ffffff; }
     </style>
     
 <rect x="0" y="0" width="210.0" height="297.0" fill="#ffffff" />
 <g id="print">
-<rect x="16.50" y="1.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#f0a92e" />
-<rect x="22.50" y="7.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="72.40" cy="9.81" r="0.36" fill="#ffffff" opacity="0.85" />
-<circle cx="28.75" cy="57.01" r="0.82" fill="#ffffff" opacity="0.85" />
-<circle cx="31.56" cy="56.83" r="0.32" fill="#ffffff" opacity="0.85" />
-<circle cx="69.66" cy="55.82" r="0.37" fill="#ffffff" opacity="0.85" />
-<circle cx="56.80" cy="7.16" r="0.54" fill="#ffffff" opacity="0.85" />
-<circle cx="69.65" cy="16.38" r="0.33" fill="#ffffff" opacity="0.85" />
-<circle cx="70.17" cy="16.27" r="0.63" fill="#ffffff" opacity="0.85" />
-<circle cx="71.06" cy="20.55" r="0.47" fill="#ffffff" opacity="0.85" />
-<circle cx="33.69" cy="7.39" r="0.41" fill="#ffffff" opacity="0.85" />
-<circle cx="72.89" cy="30.98" r="0.67" fill="#ffffff" opacity="0.85" />
-<circle cx="70.17" cy="17.62" r="0.50" fill="#ffffff" opacity="0.85" />
-<text x="46.0" y="19.718" text-anchor="middle" class="artist">BLÄCK FÖÖSS</text>
-<text x="46.0" y="36.48" text-anchor="middle" class="year">2024</text>
-<text x="46.0" y="44.663" text-anchor="middle" class="title">Du kriss Kölle nit</text>
-<text x="46.0" y="50.062999999999995" text-anchor="middle" class="title">us mir</text>
-<rect x="75.50" y="1.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#2c8f86" />
-<rect x="81.50" y="7.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="112.88" cy="54.16" r="0.39" fill="#ffffff" opacity="0.85" />
-<circle cx="125.50" cy="7.00" r="0.59" fill="#ffffff" opacity="0.85" />
-<circle cx="100.12" cy="6.86" r="0.55" fill="#ffffff" opacity="0.85" />
-<circle cx="107.08" cy="6.33" r="0.47" fill="#ffffff" opacity="0.85" />
-<circle cx="114.09" cy="57.27" r="0.66" fill="#ffffff" opacity="0.85" />
-<circle cx="114.12" cy="3.34" r="0.66" fill="#ffffff" opacity="0.85" />
-<circle cx="86.74" cy="54.63" r="0.49" fill="#ffd23f" opacity="0.85" />
-<circle cx="130.68" cy="21.82" r="0.33" fill="#ffffff" opacity="0.85" />
-<circle cx="78.96" cy="45.75" r="0.66" fill="#ffd23f" opacity="0.85" />
-<circle cx="104.71" cy="56.63" r="0.36" fill="#ffd23f" opacity="0.85" />
-<circle cx="85.08" cy="57.24" r="0.45" fill="#ffffff" opacity="0.85" />
-<text x="105.0" y="19.718" text-anchor="middle" class="artist">JULIE VOYAGE</text>
-<text x="105.0" y="36.48" text-anchor="middle" class="year">2024</text>
-<text x="105.0" y="47.363" text-anchor="middle" class="title">Eijelstein</text>
-<rect x="134.50" y="1.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#d23f93" />
-<rect x="140.50" y="7.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="146.43" cy="56.51" r="0.54" fill="#ffd23f" opacity="0.85" />
-<circle cx="190.59" cy="19.27" r="0.67" fill="#ffd23f" opacity="0.85" />
-<circle cx="138.08" cy="44.41" r="0.37" fill="#ffd23f" opacity="0.85" />
-<circle cx="185.64" cy="54.69" r="0.34" fill="#ffffff" opacity="0.85" />
-<circle cx="155.75" cy="7.13" r="0.63" fill="#ffffff" opacity="0.85" />
-<circle cx="138.61" cy="18.35" r="0.37" fill="#ffffff" opacity="0.85" />
-<circle cx="140.31" cy="31.07" r="0.71" fill="#ffffff" opacity="0.85" />
-<circle cx="139.58" cy="19.33" r="0.59" fill="#ffffff" opacity="0.85" />
-<circle cx="150.52" cy="4.19" r="0.39" fill="#ffd23f" opacity="0.85" />
-<circle cx="189.23" cy="47.82" r="0.34" fill="#ffffff" opacity="0.85" />
-<circle cx="165.82" cy="6.21" r="0.72" fill="#ffd23f" opacity="0.85" />
-<text x="164.0" y="19.718" text-anchor="middle" class="artist">KING LOUI</text>
-<text x="164.0" y="36.48" text-anchor="middle" class="year">2024</text>
-<text x="164.0" y="47.363" text-anchor="middle" class="title">Konfetti in der Hand</text>
-<rect x="16.50" y="60.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#6b3fa0" />
-<rect x="22.50" y="66.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="71.45" cy="92.66" r="0.43" fill="#ffd23f" opacity="0.85" />
-<circle cx="22.90" cy="75.18" r="0.63" fill="#ffffff" opacity="0.85" />
-<circle cx="47.53" cy="62.54" r="0.34" fill="#ffffff" opacity="0.85" />
-<circle cx="72.14" cy="89.30" r="0.43" fill="#ffd23f" opacity="0.85" />
-<circle cx="66.37" cy="112.73" r="0.51" fill="#ffffff" opacity="0.85" />
-<circle cx="21.08" cy="75.65" r="0.37" fill="#ffffff" opacity="0.85" />
-<circle cx="72.68" cy="85.90" r="0.39" fill="#ffffff" opacity="0.85" />
-<circle cx="58.92" cy="66.03" r="0.49" fill="#ffffff" opacity="0.85" />
-<circle cx="22.74" cy="89.99" r="0.39" fill="#ffffff" opacity="0.85" />
-<circle cx="22.28" cy="113.74" r="0.76" fill="#ffffff" opacity="0.85" />
-<circle cx="59.66" cy="62.92" r="0.65" fill="#ffffff" opacity="0.85" />
-<text x="46.0" y="78.718" text-anchor="middle" class="artist">FIASKO</text>
-<text x="46.0" y="95.48" text-anchor="middle" class="year">2024</text>
-<text x="46.0" y="103.663" text-anchor="middle" class="title">Leider widder</text>
-<text x="46.0" y="109.063" text-anchor="middle" class="title">eskaliert</text>
-<rect x="75.50" y="60.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#ec6a3a" />
-<rect x="81.50" y="66.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="129.00" cy="87.18" r="0.51" fill="#ffd23f" opacity="0.85" />
-<circle cx="91.14" cy="63.53" r="0.35" fill="#ffffff" opacity="0.85" />
-<circle cx="130.05" cy="62.98" r="0.68" fill="#ffd23f" opacity="0.85" />
-<circle cx="80.02" cy="98.60" r="0.49" fill="#ffffff" opacity="0.85" />
-<circle cx="128.30" cy="92.82" r="0.69" fill="#ffffff" opacity="0.85" />
-<circle cx="78.84" cy="74.51" r="0.69" fill="#ffd23f" opacity="0.85" />
-<circle cx="77.71" cy="66.10" r="0.71" fill="#ffffff" opacity="0.85" />
-<circle cx="118.77" cy="65.32" r="0.38" fill="#ffffff" opacity="0.85" />
-<circle cx="81.10" cy="83.98" r="0.34" fill="#ffffff" opacity="0.85" />
-<circle cx="79.96" cy="88.47" r="0.48" fill="#ffffff" opacity="0.85" />
-<circle cx="116.35" cy="113.53" r="0.82" fill="#ffffff" opacity="0.85" />
-<text x="105.0" y="78.718" text-anchor="middle" class="artist">OIMARA</text>
-<text x="105.0" y="95.48" text-anchor="middle" class="year">2024</text>
-<text x="105.0" y="106.363" text-anchor="middle" class="title">Wackelkontakt</text>
-<rect x="134.50" y="60.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#f0a92e" />
-<rect x="140.50" y="66.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="155.19" cy="66.15" r="0.51" fill="#ffffff" opacity="0.85" />
-<circle cx="157.98" cy="63.42" r="0.52" fill="#ffd23f" opacity="0.85" />
-<circle cx="152.68" cy="64.43" r="0.52" fill="#ffd23f" opacity="0.85" />
-<circle cx="140.23" cy="67.58" r="0.60" fill="#ffffff" opacity="0.85" />
-<circle cx="155.51" cy="63.79" r="0.39" fill="#ffd23f" opacity="0.85" />
-<circle cx="187.79" cy="101.11" r="0.53" fill="#ffd23f" opacity="0.85" />
-<circle cx="138.68" cy="79.97" r="0.66" fill="#ffffff" opacity="0.85" />
-<circle cx="156.34" cy="113.04" r="0.61" fill="#ffffff" opacity="0.85" />
-<circle cx="139.33" cy="77.54" r="0.42" fill="#ffffff" opacity="0.85" />
-<circle cx="153.52" cy="116.75" r="0.79" fill="#ffffff" opacity="0.85" />
-<circle cx="140.47" cy="102.28" r="0.61" fill="#ffffff" opacity="0.85" />
-<text x="164.0" y="78.718" text-anchor="middle" class="artist">KEMPES FEINEST</text>
-<text x="164.0" y="95.48" text-anchor="middle" class="year">2024</text>
-<text x="164.0" y="103.663" text-anchor="middle" class="title">Wenn et Leech</text>
-<text x="164.0" y="109.063" text-anchor="middle" class="title">usjeiht</text>
-<rect x="16.50" y="119.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#2c8f86" />
-<rect x="22.50" y="125.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="70.51" cy="175.50" r="0.50" fill="#ffffff" opacity="0.85" />
-<circle cx="71.64" cy="147.94" r="0.45" fill="#ffffff" opacity="0.85" />
-<circle cx="71.25" cy="171.36" r="0.73" fill="#ffffff" opacity="0.85" />
-<circle cx="59.01" cy="122.59" r="0.60" fill="#ffd23f" opacity="0.85" />
-<circle cx="22.64" cy="163.68" r="0.71" fill="#ffffff" opacity="0.85" />
-<circle cx="54.26" cy="125.07" r="0.80" fill="#ffffff" opacity="0.85" />
-<circle cx="25.42" cy="123.75" r="0.54" fill="#ffffff" opacity="0.85" />
-<circle cx="37.94" cy="172.71" r="0.38" fill="#ffd23f" opacity="0.85" />
-<circle cx="52.06" cy="172.75" r="0.73" fill="#ffffff" opacity="0.85" />
-<circle cx="64.01" cy="172.75" r="0.58" fill="#ffffff" opacity="0.85" />
-<circle cx="48.81" cy="175.03" r="0.72" fill="#ffffff" opacity="0.85" />
-<text x="46.0" y="132.318" text-anchor="middle" class="artist">BJÖRN HEUSER,</text>
-<text x="46.0" y="137.718" text-anchor="middle" class="artist">BJÖRN HEUSER &amp;</text>
-<text x="46.0" y="143.118" text-anchor="middle" class="artist">FRÜNDE</text>
-<text x="46.0" y="154.49" text-anchor="middle" class="year">2025</text>
-<text x="46.0" y="165.363" text-anchor="middle" class="title">All die Leeder</text>
-<rect x="75.50" y="119.00" width="59.00" height="59.00" rx="5.00" ry="5.00" fill="#d23f93" />
-<rect x="81.50" y="125.00" width="47.00" height="47.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="108.55" cy="172.83" r="0.67" fill="#ffffff" opacity="0.85" />
-<circle cx="91.42" cy="123.30" r="0.71" fill="#ffffff" opacity="0.85" />
-<circle cx="132.21" cy="169.00" r="0.71" fill="#ffd23f" opacity="0.85" />
-<circle cx="128.67" cy="164.19" r="0.81" fill="#ffffff" opacity="0.85" />
-<circle cx="78.06" cy="129.13" r="0.77" fill="#ffffff" opacity="0.85" />
-<circle cx="81.38" cy="124.86" r="0.33" fill="#ffffff" opacity="0.85" />
-<circle cx="119.93" cy="125.19" r="0.36" fill="#ffffff" opacity="0.85" />
-<circle cx="100.57" cy="175.67" r="0.54" fill="#ffffff" opacity="0.85" />
-<circle cx="78.29" cy="154.28" r="0.61" fill="#ffd23f" opacity="0.85" />
-<circle cx="83.74" cy="122.24" r="0.75" fill="#ffffff" opacity="0.85" />
-<circle cx="111.81" cy="125.06" r="0.70" fill="#ffd23f" opacity="0.85" />
-<text x="105.0" y="137.718" text-anchor="middle" class="artist">MILJÖ</text>
-<text x="105.0" y="154.49" text-anchor="middle" class="year">2025</text>
-<text x="105.0" y="165.363" text-anchor="middle" class="title">Superheld</text>
+<rect x="19.50" y="6.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#f0a92e" />
+<rect x="25.50" y="12.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="73.43" cy="14.57" r="0.36" fill="#ffffff" opacity="0.85" />
+<circle cx="31.38" cy="60.04" r="0.82" fill="#ffffff" opacity="0.85" />
+<circle cx="34.09" cy="59.87" r="0.32" fill="#ffffff" opacity="0.85" />
+<circle cx="70.80" cy="58.89" r="0.37" fill="#ffffff" opacity="0.85" />
+<circle cx="58.41" cy="12.01" r="0.54" fill="#ffffff" opacity="0.85" />
+<circle cx="70.78" cy="20.89" r="0.33" fill="#ffffff" opacity="0.85" />
+<circle cx="71.29" cy="20.79" r="0.63" fill="#ffffff" opacity="0.85" />
+<circle cx="72.15" cy="24.92" r="0.47" fill="#ffffff" opacity="0.85" />
+<circle cx="36.14" cy="12.24" r="0.41" fill="#ffffff" opacity="0.85" />
+<circle cx="73.90" cy="34.96" r="0.67" fill="#ffffff" opacity="0.85" />
+<circle cx="71.28" cy="22.09" r="0.50" fill="#ffffff" opacity="0.85" />
+<text x="48.0" y="24.138" text-anchor="middle" class="artist">BLÄCK FÖÖSS</text>
+<text x="48.0" y="40.27" text-anchor="middle" class="year">2024</text>
+<text x="48.0" y="48.113" text-anchor="middle" class="title">Du kriss Kölle nit</text>
+<text x="48.0" y="53.513" text-anchor="middle" class="title">us mir</text>
+<rect x="76.50" y="6.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#2c8f86" />
+<rect x="82.50" y="12.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="112.59" cy="57.29" r="0.39" fill="#ffffff" opacity="0.85" />
+<circle cx="124.75" cy="11.86" r="0.59" fill="#ffffff" opacity="0.85" />
+<circle cx="100.30" cy="11.73" r="0.55" fill="#ffffff" opacity="0.85" />
+<circle cx="107.01" cy="11.21" r="0.47" fill="#ffffff" opacity="0.85" />
+<circle cx="113.75" cy="60.29" r="0.66" fill="#ffffff" opacity="0.85" />
+<circle cx="113.79" cy="8.33" r="0.66" fill="#ffffff" opacity="0.85" />
+<circle cx="87.41" cy="57.75" r="0.49" fill="#ffd23f" opacity="0.85" />
+<circle cx="129.74" cy="26.14" r="0.33" fill="#ffffff" opacity="0.85" />
+<circle cx="79.91" cy="49.19" r="0.66" fill="#ffd23f" opacity="0.85" />
+<circle cx="104.72" cy="59.67" r="0.36" fill="#ffd23f" opacity="0.85" />
+<circle cx="85.81" cy="60.26" r="0.45" fill="#ffffff" opacity="0.85" />
+<text x="105.0" y="24.138" text-anchor="middle" class="artist">JULIE VOYAGE</text>
+<text x="105.0" y="40.27" text-anchor="middle" class="year">2024</text>
+<text x="105.0" y="50.813" text-anchor="middle" class="title">Eijelstein</text>
+<rect x="133.50" y="6.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#d23f93" />
+<rect x="139.50" y="12.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="145.07" cy="59.56" r="0.54" fill="#ffd23f" opacity="0.85" />
+<circle cx="187.62" cy="23.68" r="0.67" fill="#ffd23f" opacity="0.85" />
+<circle cx="137.02" cy="47.90" r="0.37" fill="#ffd23f" opacity="0.85" />
+<circle cx="182.84" cy="57.81" r="0.34" fill="#ffffff" opacity="0.85" />
+<circle cx="154.06" cy="11.98" r="0.63" fill="#ffffff" opacity="0.85" />
+<circle cx="137.54" cy="22.79" r="0.37" fill="#ffffff" opacity="0.85" />
+<circle cx="139.18" cy="35.05" r="0.71" fill="#ffffff" opacity="0.85" />
+<circle cx="138.48" cy="23.74" r="0.59" fill="#ffffff" opacity="0.85" />
+<circle cx="149.01" cy="9.15" r="0.39" fill="#ffd23f" opacity="0.85" />
+<circle cx="186.30" cy="51.19" r="0.34" fill="#ffffff" opacity="0.85" />
+<circle cx="163.75" cy="11.10" r="0.72" fill="#ffd23f" opacity="0.85" />
+<text x="162.0" y="24.138" text-anchor="middle" class="artist">KING LOUI</text>
+<text x="162.0" y="40.27" text-anchor="middle" class="year">2024</text>
+<text x="162.0" y="50.813" text-anchor="middle" class="title">Konfetti in der Hand</text>
+<rect x="19.50" y="63.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#6b3fa0" />
+<rect x="25.50" y="69.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="72.52" cy="94.54" r="0.43" fill="#ffd23f" opacity="0.85" />
+<circle cx="25.74" cy="77.70" r="0.63" fill="#ffffff" opacity="0.85" />
+<circle cx="49.48" cy="65.53" r="0.34" fill="#ffffff" opacity="0.85" />
+<circle cx="73.18" cy="91.30" r="0.43" fill="#ffd23f" opacity="0.85" />
+<circle cx="67.62" cy="113.88" r="0.51" fill="#ffffff" opacity="0.85" />
+<circle cx="24.00" cy="78.16" r="0.37" fill="#ffffff" opacity="0.85" />
+<circle cx="73.71" cy="88.04" r="0.39" fill="#ffffff" opacity="0.85" />
+<circle cx="60.45" cy="68.88" r="0.49" fill="#ffffff" opacity="0.85" />
+<circle cx="25.59" cy="91.97" r="0.39" fill="#ffffff" opacity="0.85" />
+<circle cx="25.15" cy="114.85" r="0.76" fill="#ffffff" opacity="0.85" />
+<circle cx="61.16" cy="65.89" r="0.65" fill="#ffffff" opacity="0.85" />
+<text x="48.0" y="81.138" text-anchor="middle" class="artist">FIASKO</text>
+<text x="48.0" y="97.28" text-anchor="middle" class="year">2024</text>
+<text x="48.0" y="105.113" text-anchor="middle" class="title">Leider widder</text>
+<text x="48.0" y="110.513" text-anchor="middle" class="title">eskaliert</text>
+<rect x="76.50" y="63.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#ec6a3a" />
+<rect x="82.50" y="69.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="128.12" cy="89.27" r="0.51" fill="#ffd23f" opacity="0.85" />
+<circle cx="91.65" cy="66.48" r="0.35" fill="#ffffff" opacity="0.85" />
+<circle cx="129.14" cy="65.95" r="0.68" fill="#ffd23f" opacity="0.85" />
+<circle cx="80.93" cy="100.27" r="0.49" fill="#ffffff" opacity="0.85" />
+<circle cx="127.45" cy="94.70" r="0.69" fill="#ffffff" opacity="0.85" />
+<circle cx="79.79" cy="77.06" r="0.69" fill="#ffd23f" opacity="0.85" />
+<circle cx="78.71" cy="68.96" r="0.71" fill="#ffffff" opacity="0.85" />
+<circle cx="118.27" cy="68.20" r="0.38" fill="#ffffff" opacity="0.85" />
+<circle cx="81.98" cy="86.18" r="0.34" fill="#ffffff" opacity="0.85" />
+<circle cx="82.80" cy="71.20" r="0.54" fill="#ffd23f" opacity="0.85" />
+<circle cx="80.88" cy="90.51" r="0.48" fill="#ffffff" opacity="0.85" />
+<text x="105.0" y="81.138" text-anchor="middle" class="artist">OIMARA</text>
+<text x="105.0" y="97.28" text-anchor="middle" class="year">2024</text>
+<text x="105.0" y="107.813" text-anchor="middle" class="title">Wackelkontakt</text>
+<rect x="133.50" y="63.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#f0a92e" />
+<rect x="139.50" y="69.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="153.52" cy="69.01" r="0.51" fill="#ffffff" opacity="0.85" />
+<circle cx="156.20" cy="66.38" r="0.52" fill="#ffd23f" opacity="0.85" />
+<circle cx="151.09" cy="67.35" r="0.52" fill="#ffd23f" opacity="0.85" />
+<circle cx="139.10" cy="70.38" r="0.60" fill="#ffffff" opacity="0.85" />
+<circle cx="153.82" cy="66.73" r="0.39" fill="#ffd23f" opacity="0.85" />
+<circle cx="184.91" cy="102.68" r="0.53" fill="#ffd23f" opacity="0.85" />
+<circle cx="137.60" cy="82.32" r="0.66" fill="#ffffff" opacity="0.85" />
+<circle cx="154.62" cy="114.18" r="0.61" fill="#ffffff" opacity="0.85" />
+<circle cx="138.23" cy="79.98" r="0.42" fill="#ffffff" opacity="0.85" />
+<circle cx="151.90" cy="117.75" r="0.79" fill="#ffffff" opacity="0.85" />
+<circle cx="139.33" cy="103.81" r="0.61" fill="#ffffff" opacity="0.85" />
+<text x="162.0" y="81.138" text-anchor="middle" class="artist">KEMPES FEINEST</text>
+<text x="162.0" y="97.28" text-anchor="middle" class="year">2024</text>
+<text x="162.0" y="105.113" text-anchor="middle" class="title">Wenn et Leech</text>
+<text x="162.0" y="110.513" text-anchor="middle" class="title">usjeiht</text>
+<rect x="19.50" y="120.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#2c8f86" />
+<rect x="25.50" y="126.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="71.61" cy="174.51" r="0.50" fill="#ffffff" opacity="0.85" />
+<circle cx="72.71" cy="147.96" r="0.45" fill="#ffffff" opacity="0.85" />
+<circle cx="72.32" cy="170.52" r="0.73" fill="#ffffff" opacity="0.85" />
+<circle cx="60.53" cy="123.54" r="0.60" fill="#ffd23f" opacity="0.85" />
+<circle cx="25.49" cy="163.12" r="0.71" fill="#ffffff" opacity="0.85" />
+<circle cx="55.96" cy="125.93" r="0.80" fill="#ffffff" opacity="0.85" />
+<circle cx="28.17" cy="124.66" r="0.54" fill="#ffffff" opacity="0.85" />
+<circle cx="40.23" cy="171.83" r="0.38" fill="#ffd23f" opacity="0.85" />
+<circle cx="53.84" cy="171.87" r="0.73" fill="#ffffff" opacity="0.85" />
+<circle cx="65.35" cy="171.86" r="0.58" fill="#ffffff" opacity="0.85" />
+<circle cx="50.70" cy="174.05" r="0.72" fill="#ffffff" opacity="0.85" />
+<text x="48.0" y="132.738" text-anchor="middle" class="artist">BJÖRN HEUSER,</text>
+<text x="48.0" y="138.13799999999998" text-anchor="middle" class="artist">BJÖRN HEUSER &amp;</text>
+<text x="48.0" y="143.53799999999998" text-anchor="middle" class="artist">FRÜNDE</text>
+<text x="48.0" y="154.28" text-anchor="middle" class="year">2025</text>
+<text x="48.0" y="164.813" text-anchor="middle" class="title">All die Leeder</text>
+<rect x="76.50" y="120.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#d23f93" />
+<rect x="82.50" y="126.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="108.42" cy="171.94" r="0.67" fill="#ffffff" opacity="0.85" />
+<circle cx="91.92" cy="124.22" r="0.71" fill="#ffffff" opacity="0.85" />
+<circle cx="131.22" cy="168.25" r="0.71" fill="#ffd23f" opacity="0.85" />
+<circle cx="127.80" cy="163.61" r="0.81" fill="#ffffff" opacity="0.85" />
+<circle cx="79.05" cy="129.84" r="0.77" fill="#ffffff" opacity="0.85" />
+<circle cx="82.24" cy="125.73" r="0.33" fill="#ffffff" opacity="0.85" />
+<circle cx="119.39" cy="126.04" r="0.36" fill="#ffffff" opacity="0.85" />
+<circle cx="100.74" cy="174.67" r="0.54" fill="#ffffff" opacity="0.85" />
+<circle cx="79.27" cy="154.06" r="0.61" fill="#ffd23f" opacity="0.85" />
+<circle cx="84.52" cy="123.20" r="0.75" fill="#ffffff" opacity="0.85" />
+<circle cx="111.56" cy="125.92" r="0.70" fill="#ffd23f" opacity="0.85" />
+<text x="105.0" y="138.13799999999998" text-anchor="middle" class="artist">MILJÖ</text>
+<text x="105.0" y="154.28" text-anchor="middle" class="year">2025</text>
+<text x="105.0" y="164.813" text-anchor="middle" class="title">Superheld</text>
 </g>
 <g id="alignment">
-<line x1="13.50" y1="2.00" x2="21.50" y2="2.00" stroke="#888888" stroke-width="0.3" />
-<line x1="17.50" y1="-2.00" x2="17.50" y2="6.00" stroke="#888888" stroke-width="0.3" />
-<line x1="188.50" y1="2.00" x2="196.50" y2="2.00" stroke="#888888" stroke-width="0.3" />
-<line x1="192.50" y1="-2.00" x2="192.50" y2="6.00" stroke="#888888" stroke-width="0.3" />
-<line x1="13.50" y1="295.00" x2="21.50" y2="295.00" stroke="#888888" stroke-width="0.3" />
-<line x1="17.50" y1="291.00" x2="17.50" y2="299.00" stroke="#888888" stroke-width="0.3" />
-<line x1="188.50" y1="295.00" x2="196.50" y2="295.00" stroke="#888888" stroke-width="0.3" />
-<line x1="192.50" y1="291.00" x2="192.50" y2="299.00" stroke="#888888" stroke-width="0.3" />
+<line x1="16.50" y1="7.00" x2="24.50" y2="7.00" stroke="#888888" stroke-width="0.3" />
+<line x1="20.50" y1="3.00" x2="20.50" y2="11.00" stroke="#888888" stroke-width="0.3" />
+<line x1="185.50" y1="7.00" x2="193.50" y2="7.00" stroke="#888888" stroke-width="0.3" />
+<line x1="189.50" y1="3.00" x2="189.50" y2="11.00" stroke="#888888" stroke-width="0.3" />
+<line x1="16.50" y1="290.00" x2="24.50" y2="290.00" stroke="#888888" stroke-width="0.3" />
+<line x1="20.50" y1="286.00" x2="20.50" y2="294.00" stroke="#888888" stroke-width="0.3" />
+<line x1="185.50" y1="290.00" x2="193.50" y2="290.00" stroke="#888888" stroke-width="0.3" />
+<line x1="189.50" y1="286.00" x2="189.50" y2="294.00" stroke="#888888" stroke-width="0.3" />
 </g>
 </svg>

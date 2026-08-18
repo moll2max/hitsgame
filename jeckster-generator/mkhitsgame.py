@@ -56,8 +56,10 @@ FRAME_INSET_MM = 5.0
 FIELD_RADIUS_MM = 3.0
 
 # --- Cricut cut-only mode (home duplex print + Cricut cuts) ------------------
-# 3×5 = 15 cards/sheet; 5×57 + 4×2 = 293mm vertically → 2mm margin each side.
-CRICUT_CARD_SIDE_MM = 57.0
+# 3×5 = 15 cards/sheet; 5×55 + 4×2 = 283mm vertically → 7mm margin each side.
+# (Was 57mm/2mm margin; most printers can't print that close to the edge and
+# were silently auto-shrinking the page to fit, throwing off print/cut scale.)
+CRICUT_CARD_SIDE_MM = 55.0
 CRICUT_COLS = 3
 CRICUT_ROWS = 5
 CRICUT_GAP_MM = 2.0           # gap between cards (room for the blade + bleed)
@@ -510,6 +512,68 @@ def line_break_text(s: str, max_chars_per_line: int = 20) -> List[str]:
     return lines
 
 
+# Glyph advance widths (as a fraction of font-size) for Oswald SemiBold and
+# Regular, sampled directly from the font for codepoints 0x20-0xFF (Basic
+# Latin + Latin-1 Supplement, which covers umlauts/accents in band names like
+# "BLOM UN BLUEMCHER"). Indexed by (codepoint - 0x20); codepoints outside this
+# range fall back to the widest measured ratio as a safe upper bound.
+# A flat per-character guess (e.g. "assume every char is ~0.5 * font-size")
+# is either too loose -- letting genuinely too-wide lines render uncompressed
+# past the card's white field -- or, if tuned conservative enough to never
+# miss those, too tight, needlessly compressing most lines that actually fit
+# fine. Real per-glyph widths avoid both failure modes.
+OSWALD_SEMIBOLD_CHAR_WIDTH = [
+    0.25, 0.247, 0.34, 0.524, 0.486, 0.982, 0.578, 0.161, 0.329, 0.314, 0.418, 0.442, 0.227, 0.32, 0.232, 0.411,
+    0.543, 0.384, 0.506, 0.506, 0.515, 0.502, 0.531, 0.428, 0.516, 0.53, 0.261, 0.27, 0.393, 0.436, 0.393, 0.483,
+    0.94, 0.538, 0.574, 0.553, 0.573, 0.438, 0.425, 0.572, 0.6, 0.29, 0.339, 0.552, 0.433, 0.695, 0.554, 0.576,
+    0.552, 0.576, 0.583, 0.505, 0.438, 0.578, 0.522, 0.704, 0.508, 0.49, 0.43, 0.334, 0.411, 0.321, 0.469, 0.363,
+    0.301, 0.449, 0.493, 0.456, 0.49, 0.46, 0.313, 0.489, 0.495, 0.257, 0.261, 0.493, 0.264, 0.737, 0.493, 0.471,
+    0.492, 0.491, 0.37, 0.413, 0.342, 0.49, 0.413, 0.595, 0.431, 0.436, 0.382, 0.358, 0.257, 0.367, 0.474, 0.982,
+    0.982, 0.982, 0.982, 0.982, 0.982, 0.982, 0.982, 0.982, 0.982, 0.982, 0.982, 0.982, 0.982, 0.982, 0.982, 0.982,
+    0.982, 0.982, 0.982, 0.982, 0.982, 0.982, 0.982, 0.982, 0.982, 0.982, 0.982, 0.982, 0.982, 0.982, 0.982, 0.982,
+    0.25, 0.231, 0.442, 0.47, 0.554, 0.471, 0.216, 0.463, 0.42, 0.879, 0.426, 0.481, 0.475, 0.982, 0.89, 0.35,
+    0.521, 0.442, 0.463, 0.464, 0.301, 0.48, 0.515, 0.215, 0.353, 0.368, 0.429, 0.491, 0.872, 0.906, 0.912, 0.482,
+    0.538, 0.538, 0.538, 0.538, 0.538, 0.538, 0.692, 0.553, 0.438, 0.438, 0.438, 0.438, 0.29, 0.29, 0.29, 0.29,
+    0.553, 0.554, 0.576, 0.576, 0.576, 0.576, 0.576, 0.464, 0.565, 0.578, 0.578, 0.578, 0.578, 0.49, 0.549, 0.536,
+    0.449, 0.449, 0.449, 0.449, 0.449, 0.449, 0.672, 0.456, 0.46, 0.46, 0.46, 0.46, 0.268, 0.268, 0.268, 0.268,
+    0.51, 0.493, 0.471, 0.471, 0.471, 0.471, 0.471, 0.433, 0.466, 0.49, 0.49, 0.49, 0.49, 0.436, 0.484, 0.436,
+]
+OSWALD_REGULAR_CHAR_WIDTH = [
+    0.229, 0.208, 0.266, 0.486, 0.491, 0.891, 0.606, 0.127, 0.298, 0.26, 0.398, 0.415, 0.187, 0.303, 0.188, 0.369,
+    0.517, 0.378, 0.478, 0.477, 0.483, 0.476, 0.503, 0.386, 0.499, 0.502, 0.197, 0.215, 0.373, 0.415, 0.373, 0.483,
+    0.904, 0.492, 0.524, 0.515, 0.527, 0.407, 0.391, 0.535, 0.561, 0.248, 0.301, 0.495, 0.397, 0.66, 0.528, 0.539,
+    0.48, 0.541, 0.519, 0.473, 0.413, 0.543, 0.505, 0.729, 0.482, 0.481, 0.417, 0.34, 0.369, 0.31, 0.443, 0.344,
+    0.278, 0.409, 0.447, 0.411, 0.442, 0.421, 0.287, 0.441, 0.445, 0.229, 0.23, 0.429, 0.229, 0.68, 0.439, 0.425,
+    0.446, 0.443, 0.321, 0.374, 0.308, 0.44, 0.385, 0.588, 0.389, 0.392, 0.347, 0.3, 0.239, 0.321, 0.447, 0.945,
+    0.945, 0.945, 0.945, 0.945, 0.945, 0.945, 0.945, 0.945, 0.945, 0.945, 0.945, 0.945, 0.945, 0.945, 0.945, 0.945,
+    0.945, 0.945, 0.945, 0.945, 0.945, 0.945, 0.945, 0.945, 0.945, 0.945, 0.945, 0.945, 0.945, 0.945, 0.945, 0.945,
+    0.229, 0.208, 0.388, 0.398, 0.55, 0.457, 0.212, 0.427, 0.4, 0.862, 0.373, 0.455, 0.387, 0.945, 0.888, 0.284,
+    0.453, 0.415, 0.422, 0.426, 0.277, 0.441, 0.492, 0.176, 0.352, 0.34, 0.419, 0.481, 0.945, 0.945, 0.874, 0.48,
+    0.492, 0.492, 0.492, 0.492, 0.492, 0.492, 0.635, 0.515, 0.407, 0.407, 0.407, 0.407, 0.248, 0.248, 0.248, 0.248,
+    0.518, 0.528, 0.539, 0.539, 0.539, 0.539, 0.539, 0.383, 0.54, 0.543, 0.543, 0.543, 0.543, 0.481, 0.503, 0.515,
+    0.409, 0.409, 0.409, 0.409, 0.409, 0.409, 0.651, 0.411, 0.421, 0.421, 0.421, 0.421, 0.224, 0.224, 0.224, 0.224,
+    0.471, 0.439, 0.425, 0.425, 0.425, 0.425, 0.425, 0.346, 0.424, 0.44, 0.44, 0.44, 0.44, 0.392, 0.447, 0.392,
+]
+
+
+def estimate_text_width_mm(
+    s: str, char_width_ratios: List[float], font_size_mm: float, letter_spacing_mm: float = 0.0
+) -> float:
+    """Estimate rendered width using per-glyph advance ratios (see above)."""
+    if not s:
+        return 0.0
+    fallback = max(char_width_ratios)
+    total = 0.0
+    for ch in s:
+        idx = ord(ch) - 0x20
+        ratio = char_width_ratios[idx] if 0 <= idx < len(char_width_ratios) else fallback
+        total += ratio
+    width_mm = total * font_size_mm
+    if len(s) > 1:
+        width_mm += letter_spacing_mm * (len(s) - 1)
+    return width_mm
+
+
 def render_text_svg(
     x_mm: float,
     y_mm: float,
@@ -518,12 +582,16 @@ def render_text_svg(
     line_height_mm: float = 5.4,
     max_width_mm: float | None = None,
     max_chars_per_line: int = 20,
+    char_width_ratios: List[float] | None = None,
+    font_size_mm: float = 5.0,
+    letter_spacing_mm: float = 0.0,
 ) -> Iterable[str]:
     """
     Render text broken across lines, vertically centred around y_mm.
-    max_chars_per_line controls both where lines are broken and when scaling
-    kicks in. Two scaling modes:
-      - Per-line textLength: for a single unbreakable word longer than the limit.
+    max_chars_per_line controls where lines are broken. Two scaling modes:
+      - Per-line textLength: when a line's estimated rendered width (from
+        char_width_ratios, or a char-count fallback if not given) exceeds
+        max_width_mm.
       - Whole-block SVG scale: when overflow was folded onto line 3 (meaning the
         content would need 4+ lines); the entire block is scaled down uniformly
         around (x_mm, y_mm) so it fits in 3 lines without horizontal overflow.
@@ -548,10 +616,16 @@ def render_text_svg(
     for i, line in enumerate(lines):
         dy_mm = line_height_mm * (1 + i) - h_mm / 2 - line_height_mm * 0.28
         # Per-line textLength only when not already covered by block_scale.
+        needs_fit = False
+        if block_scale == 1.0 and max_width_mm is not None:
+            if char_width_ratios is not None:
+                needs_fit = (
+                    estimate_text_width_mm(line, char_width_ratios, font_size_mm, letter_spacing_mm) > max_width_mm
+                )
+            else:
+                needs_fit = len(line) > max_chars_per_line
         line_scale = (
-            f' textLength="{max_width_mm:.1f}" lengthAdjust="spacingAndGlyphs"'
-            if block_scale == 1.0 and max_width_mm is not None and len(line) > max_chars_per_line
-            else ""
+            f' textLength="{max_width_mm:.1f}" lengthAdjust="spacingAndGlyphs"' if needs_fit else ""
         )
         yield (
             f'<text x="{x_mm}" y="{y_mm + dy_mm}" text-anchor="middle"'
@@ -576,11 +650,11 @@ def render_page_style(config: Config) -> str:
       text {{ fill: {config.ink_color}; }}
       .cut-line {{ stroke: #2f3e46; stroke-width: 0.25; }}
       .grid-line {{ stroke: #2f3e46; stroke-width: 0.25; }}
-      .year {{ font-family: {config.display_font!r}; font-size: 18px; font-weight: 700; fill: {config.brand_color}; }}
-      .artist {{ font-family: {config.display_font!r}; font-size: 4.9px; font-weight: 600; letter-spacing: 0.4px; fill: {config.ink_color}; }}
-      .title {{ font-family: {config.display_font!r}; font-size: 5.0px; font-weight: 400; fill: {config.ink_color}; }}
-      .caption {{ font-family: {config.display_font!r}; font-size: 3.0px; font-weight: 600; letter-spacing: 0.35px; fill: #ffffff; }}
-      .footer {{ font-family: {config.display_font!r}; font-size: 4.0px; font-weight: 600; letter-spacing: 0.8px; fill: #ffffff; }}
+      .year {{ font-family: {config.display_font}; font-size: 18px; font-weight: 700; fill: {config.brand_color}; }}
+      .artist {{ font-family: {config.display_font}; font-size: 4.9px; font-weight: 600; letter-spacing: 0.4px; fill: {config.ink_color}; }}
+      .title {{ font-family: {config.display_font}; font-size: 5.0px; font-weight: 400; fill: {config.ink_color}; }}
+      .caption {{ font-family: {config.display_font}; font-size: 3.0px; font-weight: 600; letter-spacing: 0.35px; fill: #ffffff; }}
+      .footer {{ font-family: {config.display_font}; font-size: 4.0px; font-weight: 600; letter-spacing: 0.8px; fill: #ffffff; }}
     </style>
     """
 
@@ -647,7 +721,20 @@ def render_card_frame(parts: List[str], x_mm: float, y_mm: float, side_mm: float
 
 
 def build_pdf_command(pdf_inputs: List[str]) -> List[str]:
-    return ["rsvg-convert", "--format=pdf", "--output=build/cards.pdf", *pdf_inputs]
+    # rsvg-convert defaults to 90 DPI and bakes physical (mm) sizes into
+    # pixel counts at that DPI, then writes those pixel counts straight into
+    # the PDF as points (1px -> 1pt). That inflates every page by 90/72x
+    # versus its intended physical size (e.g. A4 becomes ~262x371mm instead
+    # of 210x297mm). Forcing 72 DPI makes px and pt coincide, so the PDF
+    # page matches the SVG's real-world mm dimensions.
+    return [
+        "rsvg-convert",
+        "--format=pdf",
+        "--dpi-x=72",
+        "--dpi-y=72",
+        "--output=build/cards.pdf",
+        *pdf_inputs,
+    ]
 
 
 class Table(NamedTuple):
@@ -746,13 +833,19 @@ class Table(NamedTuple):
                 text_w = side_mm - 2 * FRAME_INSET_MM - 4.0  # usable text width
 
                 # Artist (uppercase) above, year hero centered, title below.
-                for part in render_text_svg(cx_mm, cy_mm - 13.0, track.artist.upper(), "artist", max_width_mm=text_w, max_chars_per_line=16):
+                for part in render_text_svg(
+                    cx_mm, cy_mm - 13.0, track.artist.upper(), "artist", max_width_mm=text_w, max_chars_per_line=16,
+                    char_width_ratios=OSWALD_SEMIBOLD_CHAR_WIDTH, font_size_mm=4.9, letter_spacing_mm=0.4,
+                ):
                     parts.append(part)
                 parts.append(
                     f'<text x="{cx_mm}" y="{cy_mm + 6.4}" text-anchor="middle" '
                     f'class="year">{track.year}</text>'
                 )
-                for part in render_text_svg(cx_mm, cy_mm + 17.0, track.title, "title", max_width_mm=text_w):
+                for part in render_text_svg(
+                    cx_mm, cy_mm + 17.0, track.title, "title", max_width_mm=text_w,
+                    char_width_ratios=OSWALD_REGULAR_CHAR_WIDTH, font_size_mm=5.0,
+                ):
                     parts.append(part)
 
         # --- 2. Draw grid + crop marks ON TOP so they stay visible -----------
@@ -863,13 +956,19 @@ class Table(NamedTuple):
             if mode == "title":
                 # Offsets scale with the (smaller) Cricut card so nothing crowds
                 # the edges of the white field.
-                for part in render_text_svg(cx, cy - 0.21 * side, track.artist.upper(), "artist", max_width_mm=text_w, max_chars_per_line=16):
+                for part in render_text_svg(
+                    cx, cy - 0.21 * side, track.artist.upper(), "artist", max_width_mm=text_w, max_chars_per_line=16,
+                    char_width_ratios=OSWALD_SEMIBOLD_CHAR_WIDTH, font_size_mm=4.9, letter_spacing_mm=0.4,
+                ):
                     art.append(part)
                 art.append(
                     f'<text x="{cx}" y="{cy + 0.105 * side:.2f}" text-anchor="middle" '
                     f'class="year">{track.year}</text>'
                 )
-                for part in render_text_svg(cx, cy + 0.275 * side, track.title, "title", max_width_mm=text_w):
+                for part in render_text_svg(
+                    cx, cy + 0.275 * side, track.title, "title", max_width_mm=text_w,
+                    char_width_ratios=OSWALD_REGULAR_CHAR_WIDTH, font_size_mm=5.0,
+                ):
                     art.append(part)
                 # Solid fill so Design Space imports it as a cuttable shape.
                 cut.append(
@@ -1024,22 +1123,22 @@ def main() -> None:
 
     if config.cricut:
         print(
-            "\nCRICUT MODE — files written (3×5 = 15 cards / sheet, 57mm):"
-            "\n  build/<n>a.svg    front artwork  → print side A on your home printer"
-            "\n  build/<n>b.svg    back QR codes  → print side B (duplex, flip long edge)"
-            "\n  build/<n>_cut.svg cut shapes     → Cricut Design Space (Cut mode only)"
+            "\nCRICUT MODE - files written (3x5 = 15 cards / sheet, 55mm):"
+            "\n  build/<n>a.svg    front artwork  -> print side A on your home printer"
+            "\n  build/<n>b.svg    back QR codes  -> print side B (duplex, flip long edge)"
+            "\n  build/<n>_cut.svg cut shapes     -> Cricut Design Space (Cut mode only)"
             "\n"
             "\nCut-only workflow (no Cricut printing):"
             "\n  1. Print <n>a.svg + <n>b.svg duplex on your home printer."
             "\n  2. Open <n>_cut.svg in Cricut Design Space."
-            "\n     Select all → set operation to 'Cut' (NOT 'Print then Cut')."
-            "\n     Delete the grey alignment-mark lines — they are for your eyes only."
+            "\n     Select all -> set operation to 'Cut' (NOT 'Print then Cut')."
+            "\n     Delete the grey alignment-mark lines - they are for your eyes only."
             "\n  3. In Design Space set the design position to X=0, Y=0."
             "\n  4. Place the printed sheet on the Cricut mat so the sheet's"
             "\n     top-left corner sits exactly at the mat's (0, 0) corner mark."
             "\n     The grey crosshairs printed on the sheet show the card-block"
-            "\n     corners — check they match the blue rectangles on screen."
-            "\n  5. Send to Cricut → Cut."
+            "\n     corners - check they match the blue rectangles on screen."
+            "\n  5. Send to Cricut -> Cut."
         )
 
     # Combine the svgs into a single pdf for easy printing.
