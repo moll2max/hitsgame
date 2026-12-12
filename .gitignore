@@ -1,0 +1,26 @@
+# Local music library, metadata backups and exported audio
+/tracks/
+/out/
+
+# Keep the current print deck, excluding caches and diagnostic files
+/build/*
+!/build/[0-9]*a.svg
+!/build/[0-9]*b.svg
+!/build/[0-9]*_cut.svg
+!/build/cards.pdf
+!/build/ptc_front.pdf
+!/build/ptc_back.pdf
+
+# Historical builds and song reports
+/build_[0-9]*/
+/song_list_*.csv
+/song_list_*.txt
+
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Machine-specific preferences
+/.claude/settings.local.json

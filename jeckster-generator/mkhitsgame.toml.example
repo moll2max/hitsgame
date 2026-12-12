@@ -16,9 +16,8 @@ page_background = "#ffffff"
 confetti        = true
 accent_palette  = ["#f0a92e", "#2c8f86", "#d23f93", "#6b3fa0", "#ec6a3a"]
 
-# --- Cricut Print-then-Cut ---
-# Set cricut = true to output rounded 2x3 A4 sheets with a cut-line layer and
-# bleed, instead of the full A4 paper-cutter sheet. Upload build/<n>a.svg to
-# Cricut Design Space; duplex-print build/<n>b.svg on the reverse.
+# Set cricut = true for 3 x 4 rounded 53.5 mm cards and separate cut SVGs.
+# For Print Then Cut with a Design Space PDF, see JECKSTER_NOTES.md.
 cricut    = false
+print_offset_x_mm = 0.0
 cut_color = "#1f6fff"   # hairline colour of the cut lines (non-print)

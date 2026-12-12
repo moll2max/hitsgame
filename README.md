@@ -6,11 +6,33 @@ needed to play. The program generates a pdf with cards like this:
 
 ![Two sides of an example output page](example.png)
 
+## Jeckster quick start
+
+Run commands from the repository root. Create `tracks/` and add tagged MP3 or
+FLAC files. Check `url_prefix` in `mkhitsgame.toml` before printing. Each QR code
+contains the full URL of its audio file.
+
+```sh
+python jeckster-generator/mkhitsgame.py
+```
+
+See the [Jeckster guide](jeckster-generator/JECKSTER_NOTES.md) for Cricut
+templates and duplex printing. For guided tag repair, run
+`python mkhitsgame_interactive.py`. This can update the original audio files.
+
+Git tracks the current deck in `build/`, including numbered front, back and
+cut SVGs, `cards.pdf`, `ptc_front.pdf` and `ptc_back.pdf`. Before committing a
+smaller deck, check for leftover numbered sheets from the previous build.
+
+Git ignores `tracks/`, `out/`, build caches, diagnostics, dated builds and song reports.
+Back up your library and deployed audio separately. Older printed cards may
+still need files from earlier exports.
+
 ## Ingredients
 
 Ingredients:
 
- * A collection of properly tagged flac files. These files must have the
+ * A collection of properly tagged MP3 or FLAC files. These files must have the
    `TITLE`, `ARTIST`, and `ORIGINALDATE` or `DATE` tags set.
  * A webserver that can serve static files.
  * Sheets of A4 paper, preferably 180 g/m².
@@ -28,22 +50,21 @@ Software tools needed:
    run with `nix develop --command ./mkhitsgame.py`.
  * Or install manually:
    * Python ≥ 3.11 with `qrcode==7.4.2` package.
-   * ffmpeg 5.1.3 or n6.1.
+   * FFmpeg with ffprobe, plus metaflac from the FLAC tools.
    * rsvg-convert (from librsvg) 2.55.1 or 2.57.1.
 
-## Preparation
+## Classic generator
 
  1. Create a directory named `tracks` and put the tracks in there that you want
     to include.
- 2. Create a file named `mkhitsgame.toml` next to the `tracks` directory, and
-    add the configuration as shown in the next section.
+ 2. Check `mkhitsgame.toml` next to the `tracks` directory. The classic
+    generator requires a `font` entry. Add it if missing, as shown below.
  3. Run `mkhitsgame.py`. It will print statistics about the track distribution
     over years and decades, so you can tweak the track selection to balance out
     the game.
  4. You now have two new directories: `build` and `out`. `out` contains the
     tracks, compressed and anonymized. These files contain no metadata, and the
-    file names are long enough to be virtually unguessable, so they are safe to
-    serve from a public webserver without additional authentication. `build`
+    anyone with a card URL can access the corresponding public file. `build`
     contains the pdf with the cards, as well as intermediate svg files.
  5. Upload the contents of `out` to your webserver.
  6. Print `build/cards.pdf` and cut out the cards.

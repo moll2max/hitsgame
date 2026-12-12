@@ -1,9 +1,7 @@
 # Jeckster cards — hitsgame generator
 
-A drop-in replacement for `mkhitsgame.py` that renders the **Jeckster** (Cologne
-Karneval) card design. All of the upstream audio / metadata / encoding logic is
-**unchanged** — only the SVG drawing was replaced, so your existing workflow,
-`tracks/` folder, caching and double-sided layout all work exactly as before.
+Run the Jeckster generator from the repository root. It shares the local
+music library, configuration and output directories with the classic generator.
 
 ## What it produces
 
@@ -17,31 +15,19 @@ Karneval) card design. All of the upstream audio / metadata / encoding logic is
   identical to upstream. Grid / crop lines are drawn **on top** of the frames so
   they still work as cut guides.
 
-## Install
+## Setup and generation
 
-```
-# 1. Drop this file in over your existing mkhitsgame.py
-cp jeckster-generator/mkhitsgame.py /path/to/hitsgame/mkhitsgame.py
+Install Python 3.11+, FFmpeg with ffprobe, metaflac, rsvg-convert and the
+Oswald font. Put tagged MP3 or FLAC files in `tracks/`. Set `url_prefix` to
+your audio hosting directory, including its trailing slash.
 
-# 2. Make sure the Oswald font is installed (the year hero + caption use it).
-#    Linux:  sudo apt install fonts-oswald     (or copy the .ttf into ~/.fonts && fc-cache)
-#    macOS:  install Oswald from Google Fonts via Font Book
-#    Then check it's visible to the renderer:
-fc-list | grep -i oswald
+```sh
+python -m pip install qrcode==7.4.2
+python jeckster-generator/mkhitsgame.py
 ```
 
-Same software deps as upstream: Python ≥ 3.11 with `qrcode==7.4.2`, `ffmpeg`,
-`rsvg-convert` (librsvg), and `metaflac` for FLAC.
-
-## Run
-
-Unchanged:
-
-```
-./mkhitsgame.py
-# -> build/cards.pdf  (print this, double-sided, flip on the LONG edge)
-# -> out/*.mp4        (upload to your webserver under url_prefix)
-```
+Upload `out/*.mp4` to the configured location. Print `build/cards.pdf`
+double-sided at actual size, flipping on the long edge.
 
 ## mkhitsgame.toml
 
@@ -76,59 +62,33 @@ accent_palette = ["#f0a92e", "#2c8f86", "#d23f93", "#6b3fa0", "#ec6a3a"]
 - **Colour by decade instead of per-card:** in the `"title"` block, swap the
   `frame_color = ...` line for
   `frame_color = config.accent_palette[(track.year // 10) % len(config.accent_palette)]`.
-- A visual reference of the design lives in `Jeckster Cards.html` (the deck I
-  built with you). `jeckster-generator/Sheet Preview.html` shows a mock A4 sheet.
+- See [the design reference](Jeckster%20Cards%20%28design%20reference%29.html)
+  for a preview of the card style.
 
-## Cricut "Print then Cut" mode
+## Cricut cut-only workflow
 
-Set `cricut = true` in `mkhitsgame.toml` to switch the output to a Cricut-ready
-layout: a **centred 3×4 block of rounded 57 mm cards** per A4 sheet (12 cards),
-with **1 mm bleed**, a separate **cut-line layer** on the fronts, the backs
-**mirrored** for duplex, and **no crop marks / grid** (the wide white margins
-are left empty for the registration marks Cricut prints itself). The cards are
-57 mm (not 62) so 3 columns fit the A4 Print-then-Cut usable width — about
-**7.2 in / 183 mm** on Explore 3 and newer (3 × 62 = 186 mm would overrun it; 3 ×
-57 + gaps + bleed ≈ 179 mm fits with margin). `jeckster-generator/Cricut Sheet
-Preview.html` shows exactly what a sheet looks like.
+Set `cricut = true` in the root configuration and run the generator above.
+Each A4 sheet holds up to 12 rounded 53.5 mm cards in three columns and four
+rows, with 2 mm gaps and 1 mm bleed.
 
-```toml
-cricut    = true
-cut_color = "#1f6fff"
+- Print `build/<n>a.svg` and `build/<n>b.svg` as a duplex pair or use the PDF.
+- Import `build/<n>_cut.svg` into Design Space for cutting. Remove the grey
+  alignment guides before cutting and keep the design at its original size.
+- Adjust `print_offset_x_mm` for horizontal printer drift. Negative values
+  move the artwork left. The cut paths stay in place.
+
+## Cricut Print Then Cut
+
+For registration marks, use a matching Design Space template with 12 slots.
+After generating the audio and artwork above, run these commands from the
+repository root.
+
+```sh
+python -m pip install numpy Pillow PyMuPDF
+python jeckster-generator/compose_ptc.py "cricut print and cut A4.pdf"
 ```
 
-Running `./mkhitsgame.py` then writes, per sheet:
-
-- `build/<n>a.svg` — **front** (art + 6 rounded cut lines)
-- `build/<n>b.svg` — **back** (QR side, mirrored)
-
-### Double-sided workflow (duplex-print, Cricut cuts both)
-
-Cricut Print-then-Cut prints + cuts in **one Design Space session** and is
-single-sided, so do this:
-
-1. In Design Space → **Settings**, set the Print-then-Cut page size to **A4**,
-   and run **Calibration → Print Then Cut** once.
-2. **Upload `build/1a.svg`** (front). It comes in as the card art plus 6
-   rounded rectangles. Select the **art** and **Flatten** it into one
-   Print-then-Cut image; make sure the 6 rounded rectangles are set to
-   **Cut** (Operation = Basic Cut). Don't resize or re-centre it.
-3. **Make It → Print.** Use your **best/highest** quality, A4, "actual size"
-   (100%, no fit-to-page). Cricut prints the front **with its registration
-   marks**.
-4. **Duplex the back:** feed that printed sheet back into your printer and print
-   `build/1b.svg` on the reverse at **100% / actual size**, same A4 orientation.
-   Because 1b is the mirror of 1a at the identical layout, the backs land behind
-   the fronts (flip on the **long edge**). The 1 mm bleed hides small drift.
-5. Put the sheet on the mat, **Continue**, and let the machine cut — it reads the
-   front registration marks and cuts the rounded cards through **both** layers.
-
-Tips
-- Run one **test sheet** first to dial in your printer's duplex alignment.
-- Matte paper scans most reliably; keep the page **margins white** (don't add
-  anything out there) so the sensor finds the registration marks.
-- Prefer gluing two single-sided sheets instead? Print `1a.svg` and `1b.svg` as
-  two separate Print-then-Cut jobs, cut both, and glue back-to-back.
-- More/less per sheet, card size or gaps: `CRICUT_CARD_SIDE_MM` (57),
-  `CRICUT_COLS` (3), `CRICUT_ROWS` (4), `CRICUT_GAP_MM`, `CRICUT_BLEED_MM`,
-  `CARD_CORNER_MM` near the top of the file. Keeping 62 mm? Then use 2 columns
-  (8/sheet) on A4, or switch to A3 for a 62 mm 3×4.
+Pair corresponding pages of `build/ptc_front.pdf` and `build/ptc_back.pdf`.
+Print one pair at actual size and check duplex alignment before printing
+the full deck. Use the same Design Space project that produced the template
+for cutting.
