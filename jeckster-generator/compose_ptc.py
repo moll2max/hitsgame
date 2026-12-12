@@ -253,15 +253,7 @@ def main() -> None:
     template_path = sys.argv[1]
 
     config = jm.Config.load("mkhitsgame.toml")
-    track_cache = jm.load_track_cache()
-
-    tracks = []
-    for fname in os.listdir("tracks"):
-        if not (fname.lower().endswith(".flac") or fname.lower().endswith(".mp3")):
-            continue
-        fname_full = os.path.join("tracks", fname)
-        tracks.append(jm.Track.load(config, fname_full, track_cache))
-    tracks.sort()
+    tracks = jm.songs.load_tracks(config, jm.Track)
 
     capacity = jm.CRICUT_COLS * jm.CRICUT_ROWS
     tables = []

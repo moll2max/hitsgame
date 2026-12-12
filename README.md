@@ -17,8 +17,39 @@ python jeckster-generator/mkhitsgame.py
 ```
 
 See the [Jeckster guide](jeckster-generator/JECKSTER_NOTES.md) for Cricut
-templates and duplex printing. For guided tag repair, run
-`python mkhitsgame_interactive.py`. This can update the original audio files.
+templates and duplex printing. For guided tag repair on new files, run
+`python mkhitsgame_interactive.py` before syncing. Its repair prompts can
+update the original audio files.
+
+## Editing the song catalog
+
+All generators and Print Then Cut read [songs.csv](songs.csv). To start a
+different library, save the existing CSV elsewhere before the first sync.
+
+```sh
+python songs.py sync
+python songs.py validate
+python songs.py stats
+```
+
+1. Add MP3 or FLAC files to `tracks/`. Sync appends new filenames using their
+   tags, preferring `ORIGINALDATE` over `DATE`. Generators also sync automatically.
+   Existing rows stay intact even when tags change or files disappear.
+2. Open the CSV in Excel as **UTF-8 with a semicolon delimiter**. Keep the
+   header, column order and unique numeric IDs. Edit `artist`, `title` and
+   `year` (1800 through the current year). Set `verified` to `Yes` after review.
+   Use `enabled=No` to omit a song from the deck. Review status never hides a song.
+3. Save as UTF-8 CSV with semicolons and close the file. Run `validate` before
+   printing. Fix errors in the CSV. Possible duplicate artist/title pairs
+   and missing files or metadata on disabled rows produce warnings.
+4. Run `stats` for totals and enabled songs by decade. Regenerate the deck
+   and any Print Then Cut PDFs after edits. CSV edits leave audio and QR URLs
+   unchanged. Replacing or retagging an MP3 can change its URL.
+
+Match filenames exactly, including extensions. If you rename a file, update
+its row before syncing. Deleting a row while the audio still exists causes a
+fresh import. Keep `songs.csv` in Git. The disposable `build/track_cache.json`
+holds only file signatures and hashes.
 
 Git tracks the current deck in `build/`, including numbered front, back and
 cut SVGs, `cards.pdf`, `ptc_front.pdf` and `ptc_back.pdf`. Before committing a
@@ -58,12 +89,12 @@ Software tools needed:
  1. Create a directory named `tracks` and put the tracks in there that you want
     to include.
  2. Check `mkhitsgame.toml` next to the `tracks` directory. The classic
-    generator requires a `font` entry. Add it if missing, as shown below.
+    generator uses Cantarell by default.
  3. Run `mkhitsgame.py`. It will print statistics about the track distribution
     over years and decades, so you can tweak the track selection to balance out
     the game.
  4. You now have two new directories: `build` and `out`. `out` contains the
-    tracks, compressed and anonymized. These files contain no metadata, and the
+    tracks, compressed and anonymized. On a public server,
     anyone with a card URL can access the corresponding public file. `build`
     contains the pdf with the cards, as well as intermediate svg files.
  5. Upload the contents of `out` to your webserver.

@@ -8,9 +8,11 @@ card artwork in `build/`, and writes anonymized output audio files to `out/`.
 
 ## Project Layout
 
-- `mkhitsgame.py`: Main non-interactive generator.
+- `songs.csv`: Editable catalog for all generators. Preserve manual corrections.
+- `songs.py`: Catalog sync, validation, statistics and audio hashes.
+- `jeckster-generator/mkhitsgame.py`: Jeckster artwork and Cricut generator.
+- `mkhitsgame.py`: Classic non-interactive generator.
 - `mkhitsgame_interactive.py`: Interactive variant with metadata-repair flows.
-- `mkhitsgame_original.py`: Older reference implementation.
 - `ffmpeg_utils.py`: FFmpeg and metadata helper utilities.
 - `mkhitsgame.toml`: Local runtime configuration.
 - `tracks/`: Input audio library.
@@ -41,9 +43,9 @@ card artwork in `build/`, and writes anonymized output audio files to `out/`.
 - Run the interactive generator:
   - `python .\mkhitsgame_interactive.py`
 - Run lightweight regression scripts:
+  - `python -m unittest test_songs`
   - `python .\test_date_fix.py`
   - `python .\test_ffmpeg_fix.py`
-  - `python .\test_tags.py`
 
 ## Working Agreements
 

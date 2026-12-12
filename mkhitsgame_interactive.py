@@ -16,10 +16,9 @@ import re
 import subprocess
 import sys
 import tomllib
-import hashlib
 import shutil
-import json
 
+import songs
 import qrcode  # type: ignore
 
 from typing import Dict, Iterable, List, Literal, NamedTuple, Tuple, Optional
@@ -52,7 +51,6 @@ CRICUT_GAP_MM = 2.0
 CRICUT_BLEED_MM = 1.0
 CARD_CORNER_MM = 4.0
 
-TRACK_CACHE_PATH = os.path.join("build", "track_cache.json")
 
 
 def extract_valid_year(fname: str, date_value: str, raw_tags: Dict[str, str]) -> Optional[int]:
@@ -357,178 +355,6 @@ def check_tool_availability():
     return tools
 
 
-def metaflac_get_tags(fname: str) -> Tuple[str, Dict[str, str], Dict[str, str]]:
-    """
-    Return the metadata tags (Vorbis comments) from the file. If a tag is
-    repeated, only the last value is kept. Returns the audio data md5sum as
-    well.
-    Returns: (md5sum, normalized_tags, raw_tags)
-    """
-    try:
-        out = subprocess.check_output(
-            ["metaflac", "--show-md5sum", "--export-tags-to=-", fname],
-            encoding="utf-8",
-        )
-    except FileNotFoundError:
-        print(f"Error: metaflac not found. Please install FLAC tools and ensure they are in your PATH.")
-        sys.exit(1)
-    except subprocess.CalledProcessError as e:
-        print(f"Error running metaflac on {fname}: {e}")
-        sys.exit(1)
-        
-    lines = out.splitlines()
-    md5sum = lines[0]
-    if md5sum == "00000000000000000000000000000000":
-        print(f"{fname} has no embedded md5sum, re-encode with -f8")
-        sys.exit(1)
-    tags = [line.split("=", maxsplit=1) for line in lines[1:]]
-    tags = [t for t in tags if len(t) == 2]
-    raw_tags = {k: v for k, v in tags}
-    normalized_tags = {k.upper(): v for k, v in tags}
-    return md5sum, normalized_tags, raw_tags
-
-
-def ffprobe_get_tags(fname: str) -> Tuple[str, Dict[str, str], Dict[str, str]]:
-    """
-    Return the metadata tags from MP3 files using ffprobe.
-    Since MP3 files don't have embedded MD5 checksums, we calculate one from the file content.
-    Returns: (md5sum, normalized_tags, raw_tags)
-    """
-    try:
-        # Get metadata using ffprobe
-        out = subprocess.check_output([
-            "ffprobe", "-v", "quiet", "-print_format", "json", "-show_format", fname
-        ], encoding="utf-8", stderr=subprocess.DEVNULL)
-    except FileNotFoundError:
-        print(f"Error: ffprobe not found. Please install FFmpeg and ensure it's in your PATH.")
-        sys.exit(1)
-    except subprocess.CalledProcessError as e:
-        print(f"Error running ffprobe on {fname}: {e}")
-        sys.exit(1)
-    
-    import json
-    try:
-        data = json.loads(out)
-    except json.JSONDecodeError:
-        print(f"Error: Invalid JSON output from ffprobe for {fname}")
-        sys.exit(1)
-    
-    # Extract tags from the format section
-    format_tags = data.get("format", {}).get("tags", {})
-    
-    # Normalize tag names to uppercase (similar to FLAC Vorbis comments)
-    tags = {}
-    for key, value in format_tags.items():
-        # Handle common MP3 tag variations
-        key_upper = key.upper()
-        if key_upper in ["ARTIST", "TITLE", "DATE", "ORIGINALDATE"]:
-            tags[key_upper] = value
-        elif key_upper == "TPE1":  # ID3v2 artist tag
-            tags["ARTIST"] = value
-        elif key_upper == "TIT2":  # ID3v2 title tag
-            tags["TITLE"] = value
-        elif key_upper == "TDRC":  # ID3v2 recording date
-            tags["DATE"] = value
-        elif key_upper == "TDOR":  # ID3v2 original release date
-            tags["ORIGINALDATE"] = value
-    
-    # Calculate MD5 hash of the file content
-    md5_hash = hashlib.md5()
-    try:
-        with open(fname, "rb") as f:
-            for chunk in iter(lambda: f.read(4096), b""):
-                md5_hash.update(chunk)
-        md5sum = md5_hash.hexdigest()
-    except IOError as e:
-        print(f"Error reading file {fname}: {e}")
-        sys.exit(1)
-    
-    return md5sum, tags, format_tags
-
-
-def get_audio_metadata(fname: str) -> Tuple[str, Dict[str, str], Dict[str, str]]:
-    """
-    Get metadata from audio files. Supports both FLAC and MP3 formats.
-    Returns: (md5sum, normalized_tags, raw_tags)
-    """
-    if fname.lower().endswith('.flac'):
-        return metaflac_get_tags(fname)
-    elif fname.lower().endswith('.mp3'):
-        return ffprobe_get_tags(fname)
-    else:
-        raise ValueError(f"Unsupported file format: {fname}")
-
-
-def get_track_cache_key(fname: str) -> str:
-    return os.path.normcase(os.path.abspath(fname))
-
-
-def get_track_cache_signature(fname: str) -> Dict[str, int]:
-    stat = os.stat(fname)
-    return {
-        "size": stat.st_size,
-        "mtime_ns": stat.st_mtime_ns,
-    }
-
-
-def load_track_cache() -> Dict[str, Dict[str, object]]:
-    try:
-        with open(TRACK_CACHE_PATH, "r", encoding="utf-8") as f:
-            data = json.load(f)
-        if isinstance(data, dict):
-            return data
-    except FileNotFoundError:
-        pass
-    except json.JSONDecodeError:
-        pass
-    return {}
-
-
-def save_track_cache(cache: Dict[str, Dict[str, object]]) -> None:
-    with open(TRACK_CACHE_PATH, "w", encoding="utf-8") as f:
-        json.dump(cache, f, indent=2, sort_keys=True)
-
-
-def get_cached_track(
-    cache: Dict[str, Dict[str, object]], config: Config, fname: str
-) -> Track | None:
-    cache_key = get_track_cache_key(fname)
-    entry = cache.get(cache_key)
-    if not isinstance(entry, dict):
-        return None
-
-    signature = get_track_cache_signature(fname)
-    if entry.get("size") != signature["size"] or entry.get("mtime_ns") != signature["mtime_ns"]:
-        return None
-
-    try:
-        md5sum = str(entry["md5sum"])
-        return Track(
-            int(entry["year"]),
-            fname,
-            str(entry["title"]),
-            str(entry["artist"]),
-            md5sum,
-            config.url_prefix + md5sum + ".mp4",
-        )
-    except (KeyError, TypeError, ValueError):
-        return None
-
-
-def update_track_cache(
-    cache: Dict[str, Dict[str, object]], track: Track
-) -> None:
-    signature = get_track_cache_signature(track.fname)
-    cache[get_track_cache_key(track.fname)] = {
-        "artist": track.artist,
-        "md5sum": track.md5sum,
-        "mtime_ns": signature["mtime_ns"],
-        "size": signature["size"],
-        "title": track.title,
-        "year": track.year,
-    }
-
-
 def fix_mp3_metadata(fname: str, missing_tag: str, raw_tags: Dict[str, str]) -> bool:
     """
     Interactive function to fix MP3 metadata using improved ffmpeg utilities.
@@ -682,6 +508,54 @@ def update_mp3_tag(fname: str, tag_name: str, value: str) -> bool:
         return False
 
 
+def import_interactive(path):
+    fname = str(path)
+    print(f"Importing: {fname}")
+    warn_if_misleading_audio_extension(fname)
+    tags, raw_tags = songs.read_tags(path)
+    title = tags.get("TITLE")
+    artist = tags.get("ARTIST")
+    date = tags.get("ORIGINALDATE") or tags.get("DATE")
+
+    # Interactive fixing for missing tags
+    if title is None:
+        if not fix_mp3_metadata(fname, "TITLE", raw_tags):
+            return None
+        # Re-read metadata after fixing
+        tags, raw_tags = songs.read_tags(path)
+        title = tags.get("TITLE")
+
+    if artist is None:
+        if not fix_mp3_metadata(fname, "ARTIST", raw_tags):
+            return None
+        # Re-read metadata after fixing
+        tags, raw_tags = songs.read_tags(path)
+        artist = tags.get("ARTIST")
+
+    if date is None:
+        if not fix_mp3_metadata(fname, "DATE", raw_tags):
+            return None
+        # Re-read metadata after fixing
+        tags, raw_tags = songs.read_tags(path)
+        date = tags.get("ORIGINALDATE") or tags.get("DATE")
+
+    # Validate and fix date format
+    if date is not None:
+        # Try to extract a valid year from the date
+        year = extract_valid_year(fname, date, raw_tags)
+        if year is None:
+            return None
+    else:
+        year = None
+
+    # Final check
+    if title is None or artist is None or date is None or year is None:
+        print(f"✗ Still missing required metadata after fixing. Skipping {fname}")
+        return None
+
+    return artist, title, year
+
+
 class Track(NamedTuple):
     year: int
     fname: str
@@ -689,68 +563,6 @@ class Track(NamedTuple):
     artist: str
     md5sum: str
     url: str
-
-    @staticmethod
-    def load_interactive(
-        config: Config, fname: str, cache: Dict[str, Dict[str, object]] | None = None
-    ) -> Optional[Track]:
-        """
-        Create a track from an input filename with interactive metadata fixing.
-        Returns None if the file should be skipped.
-        """
-        if cache is not None:
-            cached_track = get_cached_track(cache, config, fname)
-            if cached_track is not None:
-                return cached_track
-
-        warn_if_misleading_audio_extension(fname)
-        md5sum, tags, raw_tags = get_audio_metadata(fname)
-        title = tags.get("TITLE")
-        artist = tags.get("ARTIST")
-        date = tags.get("ORIGINALDATE", tags.get("DATE"))
-        
-        # Interactive fixing for missing tags
-        if title is None:
-            if not fix_mp3_metadata(fname, "TITLE", raw_tags):
-                return None
-            # Re-read metadata after fixing
-            md5sum, tags, raw_tags = get_audio_metadata(fname)
-            title = tags.get("TITLE")
-            
-        if artist is None:
-            if not fix_mp3_metadata(fname, "ARTIST", raw_tags):
-                return None
-            # Re-read metadata after fixing
-            md5sum, tags, raw_tags = get_audio_metadata(fname)
-            artist = tags.get("ARTIST")
-            
-        if date is None:
-            if not fix_mp3_metadata(fname, "DATE", raw_tags):
-                return None
-            # Re-read metadata after fixing
-            md5sum, tags, raw_tags = get_audio_metadata(fname)
-            date = tags.get("ORIGINALDATE", tags.get("DATE"))
-
-        # Validate and fix date format
-        if date is not None:
-            # Try to extract a valid year from the date
-            year = extract_valid_year(fname, date, raw_tags)
-            if year is None:
-                return None
-        else:
-            year = None
-
-        # Final check
-        if title is None or artist is None or date is None or year is None:
-            print(f"✗ Still missing required metadata after fixing. Skipping {fname}")
-            return None
-
-        url = config.url_prefix + md5sum + ".mp4"
-
-        track = Track(year, fname, title, artist, md5sum, url)
-        if cache is not None:
-            update_track_cache(cache, track)
-        return track
 
     def out_fname(self) -> str:
         return self.md5sum + ".mp4"
@@ -1061,6 +873,7 @@ def render_text_svg(
     letter_spacing_mm: float = 0.0,
     line3_shift_mm: float = 0.0,
     line3_line_height_mm: float | None = None,
+    line3_font_scale: float = 1.0,
 ) -> Iterable[str]:
     """
     Render text broken across lines, vertically centred around y_mm.
@@ -1074,15 +887,18 @@ def render_text_svg(
         content would need 4+ lines); the entire block is scaled down uniformly
         around (x_mm, y_mm) so it fits in 3 lines without horizontal overflow.
 
-    line3_shift_mm/line3_line_height_mm: a plain 3rd line (each line still
-    under max_chars_per_line, so block_scale above doesn't trigger) is a
-    third case on its own -- the block is simply taller than a 1-2 line
-    block, but y_mm is a fixed anchor a caller chose assuming ~2 lines, so a
-    3rd line grows into whatever sits below (e.g. the artist block growing
-    into the year digits). When these are given and the text actually wraps
-    to 3 lines, y_mm is shifted up by line3_shift_mm and line3_line_height_mm
-    replaces line_height_mm, both only for that line count -- callers with
-    nothing below the block (e.g. title) can leave these at their defaults.
+    line3_shift_mm/line3_line_height_mm/line3_font_scale: a plain 3rd line
+    (each line still under max_chars_per_line, so block_scale above doesn't
+    trigger) is a third case on its own -- the block is simply taller than a
+    1-2 line block, but y_mm is a fixed anchor a caller chose assuming ~2
+    lines, so a 3rd line grows into whatever sits below (e.g. the artist
+    block growing into the year digits). When these are given and the text
+    actually wraps to 3 lines: y_mm shifts up by line3_shift_mm,
+    line3_line_height_mm replaces line_height_mm, and font_size_mm is
+    multiplied by line3_font_scale (shrinking the glyphs themselves --
+    tighter line spacing alone still leaves full-size glyphs overlapping).
+    All three only apply at that line count -- callers with nothing below
+    the block (e.g. title) can leave these at their defaults.
     """
     lines = line_break_text(s, max_chars_per_line)
 
@@ -1090,6 +906,8 @@ def render_text_svg(
         y_mm -= line3_shift_mm
         if line3_line_height_mm is not None:
             line_height_mm = line3_line_height_mm
+        font_size_mm *= line3_font_scale
+        letter_spacing_mm *= line3_font_scale
 
     # Detect overflow folded onto line 3 and compute a uniform block scale.
     block_scale = 1.0
@@ -1551,45 +1369,16 @@ def main() -> None:
     config = Config.load("mkhitsgame.toml")
     os.makedirs("out", exist_ok=True)
     os.makedirs("build", exist_ok=True)
-    track_dir = "tracks"
-    track_cache = load_track_cache()
-
     table = Table.new()
     tables: List[Table] = []
-    tracks: List[Track] = []
 
     year_counts: Counter[int] = Counter()
     decade_counts: Counter[int] = Counter()
 
-    # Get list of audio files
-    audio_files = []
-    for fname in os.listdir(track_dir):
-        if fname.lower().endswith(".flac") or fname.lower().endswith(".mp3"):
-            audio_files.append(fname)
-    
-    audio_files.sort()  # Process in alphabetical order
-    
-    print(f"Found {len(audio_files)} audio files to process.")
-    print("Processing files one by one. You can fix metadata as needed.\n")
-
-    for i, fname in enumerate(audio_files, 1):
-        fname_full = os.path.join(track_dir, fname)
-        print(f"\n[{i}/{len(audio_files)}] Processing: {fname}")
-        
-        track = Track.load_interactive(config, fname_full, track_cache)
-        if track is None:
-            print(f"Skipped: {fname}")
-            continue
-            
-        print(f"✓ Successfully processed: {track.title} by {track.artist} ({track.year})")
+    tracks = songs.load_tracks(config, Track, import_interactive)
+    for track in tracks:
+        print(f"Processing: {track.title} by {track.artist} ({track.year})")
         track.encode_to_out()
-        tracks.append(track)
-
-    if not tracks:
-        print("\nNo tracks were successfully processed. Exiting.")
-        return
-
-    tracks.sort()
 
     capacity = (CRICUT_COLS * CRICUT_ROWS) if config.cricut else (CARD_WIDTH * CARD_HEIGHT)
     for track in tracks:
@@ -1683,7 +1472,6 @@ def main() -> None:
         print("   SVG files are ready in build/ directory:")
         for svg_file in pdf_inputs:
             print(f"     {svg_file}")
-    save_track_cache(track_cache)
 
 
 if __name__ == "__main__":
