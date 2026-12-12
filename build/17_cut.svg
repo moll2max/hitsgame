@@ -1,0 +1,26 @@
+<svg version="1.1" width="210.0mm" height="297.0mm" viewBox="0 0 210.0 297.0" xmlns="http://www.w3.org/2000/svg">
+<rect width="210.0" height="297.0" fill="white" />
+<g id="cut">
+<rect x="22.75" y="38.50" width="53.5" height="53.5" rx="4.0" ry="4.0" fill="#1f6fff" />
+<rect x="78.25" y="38.50" width="53.5" height="53.5" rx="4.0" ry="4.0" fill="#1f6fff" />
+<rect x="133.75" y="38.50" width="53.5" height="53.5" rx="4.0" ry="4.0" fill="#1f6fff" />
+<rect x="22.75" y="94.00" width="53.5" height="53.5" rx="4.0" ry="4.0" fill="#1f6fff" />
+<rect x="78.25" y="94.00" width="53.5" height="53.5" rx="4.0" ry="4.0" fill="#1f6fff" />
+<rect x="133.75" y="94.00" width="53.5" height="53.5" rx="4.0" ry="4.0" fill="#1f6fff" />
+<rect x="22.75" y="149.50" width="53.5" height="53.5" rx="4.0" ry="4.0" fill="#1f6fff" />
+<rect x="78.25" y="149.50" width="53.5" height="53.5" rx="4.0" ry="4.0" fill="#1f6fff" />
+<rect x="133.75" y="149.50" width="53.5" height="53.5" rx="4.0" ry="4.0" fill="#1f6fff" />
+<rect x="22.75" y="205.00" width="53.5" height="53.5" rx="4.0" ry="4.0" fill="#1f6fff" />
+<rect x="78.25" y="205.00" width="53.5" height="53.5" rx="4.0" ry="4.0" fill="#1f6fff" />
+</g>
+<g id="alignment">
+<line x1="18.75" y1="38.50" x2="26.75" y2="38.50" stroke="#888888" stroke-width="0.3" />
+<line x1="22.75" y1="34.50" x2="22.75" y2="42.50" stroke="#888888" stroke-width="0.3" />
+<line x1="183.25" y1="38.50" x2="191.25" y2="38.50" stroke="#888888" stroke-width="0.3" />
+<line x1="187.25" y1="34.50" x2="187.25" y2="42.50" stroke="#888888" stroke-width="0.3" />
+<line x1="18.75" y1="258.50" x2="26.75" y2="258.50" stroke="#888888" stroke-width="0.3" />
+<line x1="22.75" y1="254.50" x2="22.75" y2="262.50" stroke="#888888" stroke-width="0.3" />
+<line x1="183.25" y1="258.50" x2="191.25" y2="258.50" stroke="#888888" stroke-width="0.3" />
+<line x1="187.25" y1="254.50" x2="187.25" y2="262.50" stroke="#888888" stroke-width="0.3" />
+</g>
+</svg>

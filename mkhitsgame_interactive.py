@@ -45,9 +45,9 @@ FRAME_INSET_MM = 5.0
 FIELD_RADIUS_MM = 3.0
 
 # --- Cricut cut-only mode (home duplex print + Cricut cuts) ------------------
-CRICUT_CARD_SIDE_MM = 55.0
+CRICUT_CARD_SIDE_MM = 53.5
 CRICUT_COLS = 3
-CRICUT_ROWS = 5
+CRICUT_ROWS = 4
 CRICUT_GAP_MM = 2.0
 CRICUT_BLEED_MM = 1.0
 CARD_CORNER_MM = 4.0
@@ -833,6 +833,13 @@ class Config(NamedTuple):
     cricut: bool = False
     cut_color: str = "#1f6fff"
 
+    # Horizontal correction for a printer/tray registration bias, applied only
+    # to the printed artwork+alignment marks (never to the Cricut cut file,
+    # which is positioned in Design Space and never passes through the
+    # printer). Positive shifts content right, negative shifts it left.
+    # Calibrate by printing a sheet and measuring the left vs. right margin.
+    print_offset_x_mm: float = 0.0
+
     @staticmethod
     def load(fname: str) -> Config:
         with open(fname, "rb") as f:
@@ -855,6 +862,7 @@ class Config(NamedTuple):
             confetti=toml.get("confetti", True),
             cricut=toml.get("cricut", False),
             cut_color=toml.get("cut_color", "#1f6fff"),
+            print_offset_x_mm=toml.get("print_offset_x_mm", 0.0),
         )
 
 
@@ -985,6 +993,61 @@ def estimate_text_width_mm(
     return width_mm
 
 
+def render_line_tspans(
+    x_mm: float,
+    y_mm: float,
+    line: str,
+    class_: str,
+    char_width_ratios: List[float],
+    font_size_mm: float,
+    letter_spacing_mm: float,
+    max_width_mm: float | None,
+) -> str:
+    """
+    Render one line as a single <text> with manually positioned <tspan>
+    children (explicit x per glyph, computed from real per-glyph advance
+    ratios) instead of a plain text run rsvg-convert lays out itself.
+
+    This works around a real bug in this rsvg-convert/Pango build: text runs
+    with several distinct glyphs sometimes get a spurious extra gap inserted
+    at a seemingly non-deterministic position (reproduces independent of
+    font, weight, and even with kerning disabled -- e.g. "OSTERMANN" alone
+    renders as "OSTER MANN"). The same investigation also found that
+    textLength/lengthAdjust -- which line-fitting previously relied on to
+    compress overflowing lines -- is completely inert on this build (tested:
+    textLength had zero effect on rendered width). Positioning glyphs
+    ourselves sidesteps both bugs at once: Pango only ever shapes one glyph
+    per tspan (nothing for the gap bug to trigger on), and compression is
+    just arithmetic we control directly.
+    """
+    total_w = estimate_text_width_mm(line, char_width_ratios, font_size_mm, letter_spacing_mm)
+    scale = min(1.0, max_width_mm / total_w) if (max_width_mm is not None and total_w > 0) else 1.0
+    eff_font_size = font_size_mm * scale
+    eff_letter_spacing = letter_spacing_mm * scale
+    fallback = max(char_width_ratios)
+
+    cursor = x_mm - total_w * scale / 2
+    tspans = []
+    for ch in line:
+        idx = ord(ch) - 0x20
+        ratio = char_width_ratios[idx] if 0 <= idx < len(char_width_ratios) else fallback
+        tspans.append(f'<tspan x="{cursor:.3f}" y="{y_mm:.3f}">{html.escape(ch)}</tspan>')
+        cursor += ratio * eff_font_size + eff_letter_spacing
+
+    # Inline style, not a presentation attribute: the CSS class rule (e.g.
+    # .artist { font-size: 4.9px }) would otherwise win the cascade and
+    # silently ignore any compression scale. letter-spacing:0 guards against
+    # it applying on top of the letter_spacing_mm already baked into cursor
+    # advancement above, though per-tspan explicit x should already leave
+    # nothing for it to add.
+    # "px" here matches the rest of this codebase's convention, not literal
+    # CSS pixels: the SVG viewBox maps 1 user unit to 1mm, and "mm" as an
+    # explicit CSS unit gets run through the standard 96dpi conversion
+    # instead of staying 1:1 with user units, inflating the rendered size.
+    style = f"font-size:{eff_font_size:.3f}px;letter-spacing:0"
+    return f'<text class="{class_}" style="{style}">{"".join(tspans)}</text>'
+
+
 def render_text_svg(
     x_mm: float,
     y_mm: float,
@@ -996,18 +1059,37 @@ def render_text_svg(
     char_width_ratios: List[float] | None = None,
     font_size_mm: float = 5.0,
     letter_spacing_mm: float = 0.0,
+    line3_shift_mm: float = 0.0,
+    line3_line_height_mm: float | None = None,
 ) -> Iterable[str]:
     """
     Render text broken across lines, vertically centred around y_mm.
     max_chars_per_line controls where lines are broken. Two scaling modes:
-      - Per-line textLength: when a line's estimated rendered width (from
-        char_width_ratios, or a char-count fallback if not given) exceeds
-        max_width_mm.
+      - Per-line: when char_width_ratios is given, each line is positioned
+        glyph-by-glyph (see render_line_tspans) and compressed to
+        max_width_mm if it would otherwise overflow. Without
+        char_width_ratios, falls back to a plain <text> run (no compression
+        available, since that relies on the same per-glyph width data).
       - Whole-block SVG scale: when overflow was folded onto line 3 (meaning the
         content would need 4+ lines); the entire block is scaled down uniformly
         around (x_mm, y_mm) so it fits in 3 lines without horizontal overflow.
+
+    line3_shift_mm/line3_line_height_mm: a plain 3rd line (each line still
+    under max_chars_per_line, so block_scale above doesn't trigger) is a
+    third case on its own -- the block is simply taller than a 1-2 line
+    block, but y_mm is a fixed anchor a caller chose assuming ~2 lines, so a
+    3rd line grows into whatever sits below (e.g. the artist block growing
+    into the year digits). When these are given and the text actually wraps
+    to 3 lines, y_mm is shifted up by line3_shift_mm and line3_line_height_mm
+    replaces line_height_mm, both only for that line count -- callers with
+    nothing below the block (e.g. title) can leave these at their defaults.
     """
     lines = line_break_text(s, max_chars_per_line)
+
+    if len(lines) == 3:
+        y_mm -= line3_shift_mm
+        if line3_line_height_mm is not None:
+            line_height_mm = line3_line_height_mm
 
     # Detect overflow folded onto line 3 and compute a uniform block scale.
     block_scale = 1.0
@@ -1024,24 +1106,19 @@ def render_text_svg(
             f' translate({-x_mm:.3f} {-y_mm:.3f})">'
         )
 
+    line_max_width_mm = max_width_mm if block_scale == 1.0 else None
     for i, line in enumerate(lines):
         dy_mm = line_height_mm * (1 + i) - h_mm / 2 - line_height_mm * 0.28
-        # Per-line textLength only when not already covered by block_scale.
-        needs_fit = False
-        if block_scale == 1.0 and max_width_mm is not None:
-            if char_width_ratios is not None:
-                needs_fit = (
-                    estimate_text_width_mm(line, char_width_ratios, font_size_mm, letter_spacing_mm) > max_width_mm
-                )
-            else:
-                needs_fit = len(line) > max_chars_per_line
-        line_scale = (
-            f' textLength="{max_width_mm:.1f}" lengthAdjust="spacingAndGlyphs"' if needs_fit else ""
-        )
-        yield (
-            f'<text x="{x_mm}" y="{y_mm + dy_mm}" text-anchor="middle"'
-            f' class="{class_}"{line_scale}>{html.escape(line)}</text>'
-        )
+        if char_width_ratios is not None:
+            yield render_line_tspans(
+                x_mm, y_mm + dy_mm, line, class_, char_width_ratios, font_size_mm, letter_spacing_mm,
+                line_max_width_mm,
+            )
+        else:
+            yield (
+                f'<text x="{x_mm}" y="{y_mm + dy_mm}" text-anchor="middle"'
+                f' class="{class_}">{html.escape(line)}</text>'
+            )
 
     if block_scale < 1.0:
         yield "</g>"
@@ -1249,6 +1326,11 @@ class Table(NamedTuple):
                 for part in render_text_svg(
                     cx_mm, cy_mm - 13.0, track.artist.upper(), "artist", max_width_mm=text_w, max_chars_per_line=16,
                     char_width_ratios=OSWALD_SEMIBOLD_CHAR_WIDTH, font_size_mm=4.9, letter_spacing_mm=0.4,
+                    # Scaled from the Cricut layout's tuned 6.0/3.8/0.75 by this
+                    # card's larger side_mm (62 vs 53.5mm); untested visually
+                    # since this non-Cricut path isn't in active use.
+                    line3_shift_mm=4.0 * side_mm / CRICUT_CARD_SIDE_MM,
+                    line3_line_height_mm=3.8 * side_mm / CRICUT_CARD_SIDE_MM, line3_font_scale=0.75,
                 ):
                     parts.append(part)
                 parts.append(
@@ -1372,6 +1454,7 @@ class Table(NamedTuple):
                 for part in render_text_svg(
                     cx, cy - 0.21 * side, track.artist.upper(), "artist", max_width_mm=text_w, max_chars_per_line=16,
                     char_width_ratios=OSWALD_SEMIBOLD_CHAR_WIDTH, font_size_mm=4.9, letter_spacing_mm=0.4,
+                    line3_shift_mm=4.0, line3_line_height_mm=3.8, line3_font_scale=0.75,
                 ):
                     art.append(part)
                 art.append(
@@ -1426,11 +1509,16 @@ class Table(NamedTuple):
         print_parts.append(page_svg_prefix())
         print_parts.append(render_page_style(config))
         render_page_background(print_parts, config)
+        # Shift only the printed artwork+alignment marks to compensate a
+        # printer/tray registration bias -- never the cut file below, which
+        # is positioned in Design Space and never passes through the printer.
+        print_parts.append(f'<g transform="translate({config.print_offset_x_mm:.2f}, 0)">')
         print_parts.append('<g id="print">')
         print_parts.extend(art)
         print_parts.append("</g>")
         print_parts.append('<g id="alignment">')
         print_parts.extend(align)
+        print_parts.append("</g>")
         print_parts.append("</g>")
         print_parts.append("</svg>")
 

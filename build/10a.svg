@@ -12,263 +12,216 @@
     </style>
     
 <rect x="0" y="0" width="210.0" height="297.0" fill="#ffffff" />
+<g transform="translate(-1.00, 0)">
 <g id="print">
-<rect x="19.50" y="6.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#f0a92e" />
-<rect x="25.50" y="12.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="38.92" cy="57.81" r="0.53" fill="#ffd23f" opacity="0.85" />
-<circle cx="22.93" cy="33.29" r="0.43" fill="#ffffff" opacity="0.85" />
-<circle cx="71.68" cy="43.18" r="0.37" fill="#ffffff" opacity="0.85" />
-<circle cx="23.57" cy="51.95" r="0.43" fill="#ffffff" opacity="0.85" />
-<circle cx="72.88" cy="13.37" r="0.57" fill="#ffffff" opacity="0.85" />
-<circle cx="54.45" cy="10.22" r="0.48" fill="#ffffff" opacity="0.85" />
-<circle cx="31.11" cy="57.48" r="0.72" fill="#ffffff" opacity="0.85" />
-<circle cx="71.93" cy="13.37" r="0.40" fill="#ffffff" opacity="0.85" />
-<circle cx="70.11" cy="25.08" r="0.68" fill="#ffffff" opacity="0.85" />
-<circle cx="22.73" cy="37.10" r="0.37" fill="#ffd23f" opacity="0.85" />
-<circle cx="31.06" cy="59.84" r="0.73" fill="#ffffff" opacity="0.85" />
-<text x="48.0" y="24.138" text-anchor="middle" class="artist" textLength="41.0" lengthAdjust="spacingAndGlyphs">KUHL UN DE GÄNG</text>
-<text x="48.0" y="40.27" text-anchor="middle" class="year">2014</text>
-<text x="48.0" y="48.113" text-anchor="middle" class="title">Ich han dä</text>
-<text x="48.0" y="53.513" text-anchor="middle" class="title">Millowitsch jesinn</text>
-<rect x="76.50" y="6.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#2c8f86" />
-<rect x="82.50" y="12.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="130.76" cy="18.67" r="0.48" fill="#ffd23f" opacity="0.85" />
-<circle cx="129.11" cy="27.16" r="0.46" fill="#ffd23f" opacity="0.85" />
-<circle cx="80.27" cy="55.36" r="0.34" fill="#ffffff" opacity="0.85" />
-<circle cx="121.92" cy="59.45" r="0.40" fill="#ffd23f" opacity="0.85" />
-<circle cx="102.38" cy="59.15" r="0.42" fill="#ffffff" opacity="0.85" />
-<circle cx="130.26" cy="11.32" r="0.49" fill="#ffd23f" opacity="0.85" />
-<circle cx="97.15" cy="11.46" r="0.41" fill="#ffffff" opacity="0.85" />
-<circle cx="129.61" cy="46.10" r="0.63" fill="#ffffff" opacity="0.85" />
-<circle cx="107.72" cy="8.58" r="0.52" fill="#ffffff" opacity="0.85" />
-<circle cx="123.46" cy="59.97" r="0.57" fill="#ffffff" opacity="0.85" />
-<circle cx="105.30" cy="58.75" r="0.80" fill="#ffffff" opacity="0.85" />
-<text x="105.0" y="24.138" text-anchor="middle" class="artist">KASALLA</text>
-<text x="105.0" y="40.27" text-anchor="middle" class="year">2014</text>
-<text x="105.0" y="50.813" text-anchor="middle" class="title">Kumm mer lääve</text>
-<rect x="133.50" y="6.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#d23f93" />
-<rect x="139.50" y="12.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="169.92" cy="8.80" r="0.50" fill="#ffd23f" opacity="0.85" />
-<circle cx="137.60" cy="24.82" r="0.75" fill="#ffd23f" opacity="0.85" />
-<circle cx="181.68" cy="9.55" r="0.42" fill="#ffffff" opacity="0.85" />
-<circle cx="158.85" cy="60.20" r="0.80" fill="#ffffff" opacity="0.85" />
-<circle cx="137.20" cy="52.77" r="0.65" fill="#ffd23f" opacity="0.85" />
-<circle cx="153.23" cy="10.58" r="0.56" fill="#ffffff" opacity="0.85" />
-<circle cx="153.92" cy="10.90" r="0.54" fill="#ffffff" opacity="0.85" />
-<circle cx="184.35" cy="48.91" r="0.70" fill="#ffffff" opacity="0.85" />
-<circle cx="149.62" cy="58.49" r="0.36" fill="#ffffff" opacity="0.85" />
-<circle cx="177.04" cy="9.86" r="0.32" fill="#ffffff" opacity="0.85" />
-<circle cx="143.67" cy="59.73" r="0.42" fill="#ffffff" opacity="0.85" />
-<text x="162.0" y="24.138" text-anchor="middle" class="artist">QUERBEAT</text>
-<text x="162.0" y="40.27" text-anchor="middle" class="year">2014</text>
-<text x="162.0" y="50.813" text-anchor="middle" class="title">Nie mehr Fastelovend</text>
-<rect x="19.50" y="63.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#6b3fa0" />
-<rect x="25.50" y="69.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="23.95" cy="82.22" r="0.36" fill="#ffffff" opacity="0.85" />
-<circle cx="23.94" cy="103.89" r="0.66" fill="#ffffff" opacity="0.85" />
-<circle cx="71.50" cy="84.26" r="0.74" fill="#ffffff" opacity="0.85" />
-<circle cx="71.23" cy="83.89" r="0.76" fill="#ffffff" opacity="0.85" />
-<circle cx="57.90" cy="114.45" r="0.40" fill="#ffd23f" opacity="0.85" />
-<circle cx="50.63" cy="67.88" r="0.57" fill="#ffffff" opacity="0.85" />
-<circle cx="31.38" cy="66.50" r="0.54" fill="#ffffff" opacity="0.85" />
-<circle cx="72.88" cy="92.22" r="0.33" fill="#ffffff" opacity="0.85" />
-<circle cx="31.39" cy="68.47" r="0.51" fill="#ffffff" opacity="0.85" />
-<circle cx="56.28" cy="113.74" r="0.42" fill="#ffffff" opacity="0.85" />
-<circle cx="55.33" cy="115.52" r="0.52" fill="#ffd23f" opacity="0.85" />
-<text x="48.0" y="81.138" text-anchor="middle" class="artist">BRINGS</text>
-<text x="48.0" y="97.28" text-anchor="middle" class="year">2014</text>
-<text x="48.0" y="105.113" text-anchor="middle" class="title">Polka, Polka, Polka</text>
-<text x="48.0" y="110.513" text-anchor="middle" class="title">- Single Version</text>
-<rect x="76.50" y="63.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#ec6a3a" />
-<rect x="82.50" y="69.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="129.85" cy="98.64" r="0.55" fill="#ffffff" opacity="0.85" />
-<circle cx="82.31" cy="91.12" r="0.34" fill="#ffffff" opacity="0.85" />
-<circle cx="79.72" cy="101.96" r="0.55" fill="#ffffff" opacity="0.85" />
-<circle cx="80.88" cy="101.29" r="0.36" fill="#ffffff" opacity="0.85" />
-<circle cx="121.77" cy="114.84" r="0.67" fill="#ffffff" opacity="0.85" />
-<circle cx="129.67" cy="74.92" r="0.73" fill="#ffffff" opacity="0.85" />
-<circle cx="116.13" cy="117.38" r="0.71" fill="#ffffff" opacity="0.85" />
-<circle cx="128.36" cy="72.64" r="0.64" fill="#ffffff" opacity="0.85" />
-<circle cx="118.80" cy="113.73" r="0.36" fill="#ffffff" opacity="0.85" />
-<circle cx="79.08" cy="86.63" r="0.52" fill="#ffffff" opacity="0.85" />
-<circle cx="79.94" cy="113.89" r="0.46" fill="#ffffff" opacity="0.85" />
-<text x="105.0" y="81.138" text-anchor="middle" class="artist">DIE FILUE</text>
-<text x="105.0" y="97.28" text-anchor="middle" class="year">2014</text>
-<text x="105.0" y="105.113" text-anchor="middle" class="title">Wenn et Trömmelche</text>
-<text x="105.0" y="110.513" text-anchor="middle" class="title">widder spillt</text>
-<rect x="133.50" y="63.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#f0a92e" />
-<rect x="139.50" y="69.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="161.06" cy="66.78" r="0.72" fill="#ffd23f" opacity="0.85" />
-<circle cx="138.82" cy="101.28" r="0.35" fill="#ffffff" opacity="0.85" />
-<circle cx="140.54" cy="67.07" r="0.37" fill="#ffd23f" opacity="0.85" />
-<circle cx="185.86" cy="87.97" r="0.41" fill="#ffd23f" opacity="0.85" />
-<circle cx="187.75" cy="104.68" r="0.63" fill="#ffd23f" opacity="0.85" />
-<circle cx="187.34" cy="71.27" r="0.64" fill="#ffffff" opacity="0.85" />
-<circle cx="187.23" cy="109.53" r="0.72" fill="#ffffff" opacity="0.85" />
-<circle cx="167.11" cy="68.15" r="0.69" fill="#ffffff" opacity="0.85" />
-<circle cx="140.27" cy="116.85" r="0.50" fill="#ffffff" opacity="0.85" />
-<circle cx="165.39" cy="115.44" r="0.55" fill="#ffd23f" opacity="0.85" />
-<circle cx="169.14" cy="67.50" r="0.57" fill="#ffffff" opacity="0.85" />
-<text x="162.0" y="81.138" text-anchor="middle" class="artist">KASALLA</text>
-<text x="162.0" y="97.28" text-anchor="middle" class="year">2015</text>
-<text x="162.0" y="107.813" text-anchor="middle" class="title">Alle Jläser huh</text>
-<rect x="19.50" y="120.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#2c8f86" />
-<rect x="25.50" y="126.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="24.32" cy="168.44" r="0.35" fill="#ffd23f" opacity="0.85" />
-<circle cx="72.80" cy="151.09" r="0.43" fill="#ffffff" opacity="0.85" />
-<circle cx="71.02" cy="165.08" r="0.39" fill="#ffffff" opacity="0.85" />
-<circle cx="73.12" cy="131.26" r="0.45" fill="#ffd23f" opacity="0.85" />
-<circle cx="71.97" cy="145.65" r="0.69" fill="#ffd23f" opacity="0.85" />
-<circle cx="26.44" cy="171.59" r="0.37" fill="#ffd23f" opacity="0.85" />
-<circle cx="43.34" cy="124.37" r="0.63" fill="#ffffff" opacity="0.85" />
-<circle cx="70.19" cy="128.52" r="0.41" fill="#ffffff" opacity="0.85" />
-<circle cx="72.28" cy="163.07" r="0.57" fill="#ffffff" opacity="0.85" />
-<circle cx="34.59" cy="174.69" r="0.71" fill="#ffd23f" opacity="0.85" />
-<circle cx="21.76" cy="125.33" r="0.68" fill="#ffffff" opacity="0.85" />
-<text x="48.0" y="138.13799999999998" text-anchor="middle" class="artist">CAT BALLOU</text>
-<text x="48.0" y="154.28" text-anchor="middle" class="year">2015</text>
-<text x="48.0" y="164.813" text-anchor="middle" class="title">Immer immer widder</text>
-<rect x="76.50" y="120.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#d23f93" />
-<rect x="82.50" y="126.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="128.94" cy="126.01" r="0.62" fill="#ffffff" opacity="0.85" />
-<circle cx="80.83" cy="126.00" r="0.35" fill="#ffffff" opacity="0.85" />
-<circle cx="130.17" cy="144.26" r="0.44" fill="#ffd23f" opacity="0.85" />
-<circle cx="94.26" cy="125.48" r="0.64" fill="#ffffff" opacity="0.85" />
-<circle cx="126.46" cy="122.73" r="0.78" fill="#ffffff" opacity="0.85" />
-<circle cx="81.69" cy="163.56" r="0.58" fill="#ffd23f" opacity="0.85" />
-<circle cx="129.09" cy="138.52" r="0.47" fill="#ffffff" opacity="0.85" />
-<circle cx="117.88" cy="124.14" r="0.79" fill="#ffd23f" opacity="0.85" />
-<circle cx="83.27" cy="123.36" r="0.69" fill="#ffffff" opacity="0.85" />
-<circle cx="125.27" cy="172.43" r="0.80" fill="#ffffff" opacity="0.85" />
-<circle cx="82.57" cy="137.27" r="0.73" fill="#ffd23f" opacity="0.85" />
-<text x="105.0" y="138.13799999999998" text-anchor="middle" class="artist">DOMSTÜRMER</text>
-<text x="105.0" y="154.28" text-anchor="middle" class="year">2015</text>
-<text x="105.0" y="162.113" text-anchor="middle" class="title">Ohne Dom ohne Rhing</text>
-<text x="105.0" y="167.513" text-anchor="middle" class="title">ohne Sunnesching</text>
-<rect x="133.50" y="120.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#6b3fa0" />
-<rect x="139.50" y="126.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="169.38" cy="125.50" r="0.51" fill="#ffffff" opacity="0.85" />
-<circle cx="137.34" cy="136.17" r="0.36" fill="#ffd23f" opacity="0.85" />
-<circle cx="151.99" cy="124.58" r="0.81" fill="#ffffff" opacity="0.85" />
-<circle cx="137.62" cy="171.44" r="0.82" fill="#ffffff" opacity="0.85" />
-<circle cx="179.55" cy="171.87" r="0.42" fill="#ffffff" opacity="0.85" />
-<circle cx="159.96" cy="125.67" r="0.70" fill="#ffffff" opacity="0.85" />
-<circle cx="186.60" cy="172.81" r="0.60" fill="#ffffff" opacity="0.85" />
-<circle cx="138.87" cy="130.60" r="0.40" fill="#ffd23f" opacity="0.85" />
-<circle cx="186.61" cy="149.44" r="0.78" fill="#ffffff" opacity="0.85" />
-<circle cx="171.45" cy="122.90" r="0.63" fill="#ffd23f" opacity="0.85" />
-<circle cx="174.28" cy="123.70" r="0.67" fill="#ffffff" opacity="0.85" />
-<text x="162.0" y="138.13799999999998" text-anchor="middle" class="artist">MILJÖ</text>
-<text x="162.0" y="154.28" text-anchor="middle" class="year">2015</text>
-<text x="162.0" y="162.113" text-anchor="middle" class="title">Su lang die Leechter</text>
-<text x="162.0" y="167.513" text-anchor="middle" class="title">noch brenne</text>
-<rect x="19.50" y="177.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#ec6a3a" />
-<rect x="25.50" y="183.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="57.85" cy="228.20" r="0.32" fill="#ffd23f" opacity="0.85" />
-<circle cx="37.55" cy="182.14" r="0.33" fill="#ffffff" opacity="0.85" />
-<circle cx="54.64" cy="181.95" r="0.51" fill="#ffffff" opacity="0.85" />
-<circle cx="62.82" cy="179.67" r="0.68" fill="#ffffff" opacity="0.85" />
-<circle cx="33.04" cy="179.98" r="0.35" fill="#ffffff" opacity="0.85" />
-<circle cx="23.35" cy="211.57" r="0.70" fill="#ffffff" opacity="0.85" />
-<circle cx="24.52" cy="202.37" r="0.56" fill="#ffd23f" opacity="0.85" />
-<circle cx="24.42" cy="209.52" r="0.51" fill="#ffffff" opacity="0.85" />
-<circle cx="22.85" cy="198.51" r="0.61" fill="#ffffff" opacity="0.85" />
-<circle cx="23.24" cy="211.04" r="0.53" fill="#ffffff" opacity="0.85" />
-<circle cx="72.04" cy="201.83" r="0.38" fill="#ffd23f" opacity="0.85" />
-<text x="48.0" y="195.13799999999998" text-anchor="middle" class="artist">FIASKO</text>
-<text x="48.0" y="211.28" text-anchor="middle" class="year">2015</text>
-<text x="48.0" y="221.813" text-anchor="middle" class="title">Su sin mir</text>
-<rect x="76.50" y="177.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#f0a92e" />
-<rect x="82.50" y="183.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="128.03" cy="205.99" r="0.69" fill="#ffd23f" opacity="0.85" />
-<circle cx="79.35" cy="213.49" r="0.36" fill="#ffd23f" opacity="0.85" />
-<circle cx="128.72" cy="206.98" r="0.46" fill="#ffd23f" opacity="0.85" />
-<circle cx="101.53" cy="181.67" r="0.68" fill="#ffffff" opacity="0.85" />
-<circle cx="128.50" cy="202.12" r="0.71" fill="#ffffff" opacity="0.85" />
-<circle cx="81.59" cy="214.19" r="0.51" fill="#ffffff" opacity="0.85" />
-<circle cx="80.19" cy="228.24" r="0.70" fill="#ffffff" opacity="0.85" />
-<circle cx="118.47" cy="230.79" r="0.38" fill="#ffd23f" opacity="0.85" />
-<circle cx="131.22" cy="220.23" r="0.43" fill="#ffffff" opacity="0.85" />
-<circle cx="79.26" cy="197.20" r="0.47" fill="#ffd23f" opacity="0.85" />
-<circle cx="123.65" cy="227.74" r="0.40" fill="#ffffff" opacity="0.85" />
-<text x="105.0" y="195.13799999999998" text-anchor="middle" class="artist">PAVEIER</text>
-<text x="105.0" y="211.28" text-anchor="middle" class="year">2015</text>
-<text x="105.0" y="221.813" text-anchor="middle" class="title">Uns jeiht et joot</text>
-<rect x="133.50" y="177.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#2c8f86" />
-<rect x="139.50" y="183.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="138.55" cy="212.51" r="0.32" fill="#ffd23f" opacity="0.85" />
-<circle cx="163.45" cy="182.10" r="0.76" fill="#ffffff" opacity="0.85" />
-<circle cx="187.27" cy="196.09" r="0.61" fill="#ffffff" opacity="0.85" />
-<circle cx="167.94" cy="179.62" r="0.62" fill="#ffffff" opacity="0.85" />
-<circle cx="185.30" cy="194.40" r="0.69" fill="#ffffff" opacity="0.85" />
-<circle cx="137.59" cy="195.31" r="0.50" fill="#ffd23f" opacity="0.85" />
-<circle cx="136.18" cy="189.78" r="0.69" fill="#ffffff" opacity="0.85" />
-<circle cx="136.57" cy="186.08" r="0.34" fill="#ffffff" opacity="0.85" />
-<circle cx="185.75" cy="211.56" r="0.68" fill="#ffd23f" opacity="0.85" />
-<circle cx="147.00" cy="180.71" r="0.63" fill="#ffffff" opacity="0.85" />
-<circle cx="149.26" cy="180.82" r="0.77" fill="#ffffff" opacity="0.85" />
-<text x="162.0" y="195.13799999999998" text-anchor="middle" class="artist">RÄUBER</text>
-<text x="162.0" y="211.28" text-anchor="middle" class="year">2016</text>
-<text x="162.0" y="221.813" text-anchor="middle" class="title">Dat es Heimat</text>
-<rect x="19.50" y="234.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#d23f93" />
-<rect x="25.50" y="240.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="68.97" cy="286.25" r="0.79" fill="#ffffff" opacity="0.85" />
-<circle cx="73.96" cy="238.22" r="0.37" fill="#ffffff" opacity="0.85" />
-<circle cx="26.85" cy="236.29" r="0.62" fill="#ffffff" opacity="0.85" />
-<circle cx="48.30" cy="238.56" r="0.40" fill="#ffffff" opacity="0.85" />
-<circle cx="27.14" cy="237.78" r="0.36" fill="#ffffff" opacity="0.85" />
-<circle cx="22.58" cy="238.62" r="0.71" fill="#ffd23f" opacity="0.85" />
-<circle cx="73.85" cy="277.38" r="0.57" fill="#ffffff" opacity="0.85" />
-<circle cx="42.39" cy="236.95" r="0.35" fill="#ffd23f" opacity="0.85" />
-<circle cx="24.73" cy="244.16" r="0.38" fill="#ffffff" opacity="0.85" />
-<circle cx="22.75" cy="241.79" r="0.39" fill="#ffd23f" opacity="0.85" />
-<circle cx="53.64" cy="284.91" r="0.57" fill="#ffffff" opacity="0.85" />
-<text x="48.0" y="252.13799999999998" text-anchor="middle" class="artist">QUERBEAT</text>
-<text x="48.0" y="268.27" text-anchor="middle" class="year">2016</text>
-<text x="48.0" y="278.813" text-anchor="middle" class="title">Dä Plan</text>
-<rect x="76.50" y="234.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#6b3fa0" />
-<rect x="82.50" y="240.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="127.12" cy="285.96" r="0.76" fill="#ffffff" opacity="0.85" />
-<circle cx="130.47" cy="248.38" r="0.37" fill="#ffd23f" opacity="0.85" />
-<circle cx="127.19" cy="252.93" r="0.66" fill="#ffd23f" opacity="0.85" />
-<circle cx="95.68" cy="286.20" r="0.34" fill="#ffffff" opacity="0.85" />
-<circle cx="130.62" cy="268.05" r="0.82" fill="#ffffff" opacity="0.85" />
-<circle cx="122.55" cy="287.05" r="0.59" fill="#ffffff" opacity="0.85" />
-<circle cx="127.91" cy="265.72" r="0.45" fill="#ffd23f" opacity="0.85" />
-<circle cx="91.71" cy="288.17" r="0.81" fill="#ffd23f" opacity="0.85" />
-<circle cx="113.50" cy="237.15" r="0.71" fill="#ffffff" opacity="0.85" />
-<circle cx="127.23" cy="283.12" r="0.36" fill="#ffd23f" opacity="0.85" />
-<circle cx="128.09" cy="251.42" r="0.43" fill="#ffd23f" opacity="0.85" />
-<text x="105.0" y="249.438" text-anchor="middle" class="artist">ROCKEMARIECHE,</text>
-<text x="105.0" y="254.838" text-anchor="middle" class="artist" textLength="41.0" lengthAdjust="spacingAndGlyphs">PEGGY SUGARHILL</text>
-<text x="105.0" y="268.27" text-anchor="middle" class="year">2016</text>
-<text x="105.0" y="276.113" text-anchor="middle" class="title">Ich han dat Marieche</text>
-<text x="105.0" y="281.513" text-anchor="middle" class="title">jebütz</text>
-<rect x="133.50" y="234.00" width="57.00" height="57.00" rx="5.00" ry="5.00" fill="#ec6a3a" />
-<rect x="139.50" y="240.00" width="45.00" height="45.00" rx="3.0" ry="3.0" fill="#ffffff" />
-<circle cx="184.21" cy="250.69" r="0.40" fill="#ffd23f" opacity="0.85" />
-<circle cx="171.65" cy="288.78" r="0.81" fill="#ffffff" opacity="0.85" />
-<circle cx="174.91" cy="239.62" r="0.70" fill="#ffd23f" opacity="0.85" />
-<circle cx="151.82" cy="238.45" r="0.57" fill="#ffffff" opacity="0.85" />
-<circle cx="160.08" cy="286.82" r="0.32" fill="#ffffff" opacity="0.85" />
-<circle cx="166.23" cy="287.29" r="0.49" fill="#ffd23f" opacity="0.85" />
-<circle cx="162.22" cy="237.32" r="0.66" fill="#ffffff" opacity="0.85" />
-<circle cx="137.56" cy="277.39" r="0.79" fill="#ffd23f" opacity="0.85" />
-<circle cx="186.79" cy="250.28" r="0.71" fill="#ffd23f" opacity="0.85" />
-<circle cx="151.94" cy="238.23" r="0.45" fill="#ffd23f" opacity="0.85" />
-<circle cx="138.68" cy="268.56" r="0.78" fill="#ffffff" opacity="0.85" />
-<text x="162.0" y="252.13799999999998" text-anchor="middle" class="artist">JUX FIDELIO</text>
-<text x="162.0" y="268.27" text-anchor="middle" class="year">2016</text>
-<text x="162.0" y="278.813" text-anchor="middle" class="title">Leev Marie</text>
+<rect x="21.75" y="37.50" width="55.50" height="55.50" rx="5.00" ry="5.00" fill="#6b3fa0" />
+<rect x="27.75" y="43.50" width="43.50" height="43.50" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="74.81" cy="73.21" r="0.47" fill="#ffd23f" opacity="0.85" />
+<circle cx="73.34" cy="73.41" r="0.70" fill="#ffffff" opacity="0.85" />
+<circle cx="72.51" cy="55.55" r="0.56" fill="#ffffff" opacity="0.85" />
+<circle cx="38.17" cy="88.13" r="0.65" fill="#ffd23f" opacity="0.85" />
+<circle cx="60.94" cy="90.15" r="0.50" fill="#ffd23f" opacity="0.85" />
+<circle cx="38.40" cy="40.82" r="0.53" fill="#ffd23f" opacity="0.85" />
+<circle cx="24.48" cy="79.62" r="0.66" fill="#ffffff" opacity="0.85" />
+<circle cx="23.99" cy="76.58" r="0.81" fill="#ffd23f" opacity="0.85" />
+<circle cx="25.13" cy="67.72" r="0.67" fill="#ffffff" opacity="0.85" />
+<circle cx="74.70" cy="56.52" r="0.49" fill="#ffd23f" opacity="0.85" />
+<circle cx="64.44" cy="41.20" r="0.58" fill="#ffffff" opacity="0.85" />
+<text class="artist" style="font-size:4.900px;letter-spacing:0"><tspan x="33.831" y="55.203">T</tspan><tspan x="36.378" y="55.203">O</tspan><tspan x="39.600" y="55.203">M</tspan><tspan x="43.406" y="55.203">M</tspan><tspan x="47.211" y="55.203">Y</tspan><tspan x="50.012" y="55.203"> </tspan><tspan x="51.637" y="55.203">E</tspan><tspan x="54.183" y="55.203">N</tspan><tspan x="57.298" y="55.203">G</tspan><tspan x="60.501" y="55.203">E</tspan><tspan x="63.047" y="55.203">L</tspan></text>
+<text x="49.5" y="70.87" text-anchor="middle" class="year">2007</text>
+<text class="title" style="font-size:5.000px;letter-spacing:0"><tspan x="38.335" y="81.151">D</tspan><tspan x="40.970" y="81.151">u</tspan><tspan x="43.170" y="81.151"> </tspan><tspan x="44.315" y="81.151">b</tspan><tspan x="46.550" y="81.151">e</tspan><tspan x="48.655" y="81.151">s</tspan><tspan x="50.525" y="81.151"> </tspan><tspan x="51.670" y="81.151">K</tspan><tspan x="54.145" y="81.151">ö</tspan><tspan x="56.270" y="81.151">l</tspan><tspan x="57.415" y="81.151">l</tspan><tspan x="58.560" y="81.151">e</tspan></text>
+<rect x="77.25" y="37.50" width="55.50" height="55.50" rx="5.00" ry="5.00" fill="#ec6a3a" />
+<rect x="83.25" y="43.50" width="43.50" height="43.50" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="81.62" cy="66.51" r="0.78" fill="#ffffff" opacity="0.85" />
+<circle cx="119.84" cy="89.58" r="0.74" fill="#ffffff" opacity="0.85" />
+<circle cx="83.56" cy="87.22" r="0.32" fill="#ffd23f" opacity="0.85" />
+<circle cx="104.07" cy="89.30" r="0.59" fill="#ffffff" opacity="0.85" />
+<circle cx="81.31" cy="80.00" r="0.40" fill="#ffffff" opacity="0.85" />
+<circle cx="93.06" cy="90.11" r="0.40" fill="#ffd23f" opacity="0.85" />
+<circle cx="80.89" cy="47.10" r="0.36" fill="#ffd23f" opacity="0.85" />
+<circle cx="80.83" cy="51.90" r="0.38" fill="#ffffff" opacity="0.85" />
+<circle cx="86.01" cy="42.49" r="0.50" fill="#ffffff" opacity="0.85" />
+<circle cx="128.26" cy="75.03" r="0.73" fill="#ffffff" opacity="0.85" />
+<circle cx="93.74" cy="42.63" r="0.76" fill="#ffffff" opacity="0.85" />
+<text class="artist" style="font-size:4.900px;letter-spacing:0"><tspan x="95.790" y="55.203">H</tspan><tspan x="99.130" y="55.203">Ö</tspan><tspan x="102.352" y="55.203">H</tspan><tspan x="105.692" y="55.203">N</tspan><tspan x="108.807" y="55.203">E</tspan><tspan x="111.353" y="55.203">R</tspan></text>
+<text x="105.0" y="70.87" text-anchor="middle" class="year">2007</text>
+<text class="title" style="font-size:5.000px;letter-spacing:0"><tspan x="91.162" y="75.751">M</tspan><tspan x="94.462" y="75.751">i</tspan><tspan x="95.607" y="75.751">r</tspan><tspan x="97.212" y="75.751"> </tspan><tspan x="98.357" y="75.751">k</tspan><tspan x="100.502" y="75.751">u</tspan><tspan x="102.702" y="75.751">m</tspan><tspan x="106.102" y="75.751">m</tspan><tspan x="109.502" y="75.751">e</tspan><tspan x="111.608" y="75.751"> </tspan><tspan x="112.752" y="75.751">m</tspan><tspan x="116.153" y="75.751">i</tspan><tspan x="117.297" y="75.751">t</tspan></text>
+<text class="title" style="font-size:5.000px;letter-spacing:0"><tspan x="90.720" y="81.151">a</tspan><tspan x="92.765" y="81.151">l</tspan><tspan x="93.910" y="81.151">l</tspan><tspan x="95.055" y="81.151">e</tspan><tspan x="97.160" y="81.151">m</tspan><tspan x="100.560" y="81.151">a</tspan><tspan x="102.605" y="81.151">n</tspan><tspan x="104.800" y="81.151">n</tspan><tspan x="106.995" y="81.151"> </tspan><tspan x="108.140" y="81.151">v</tspan><tspan x="110.065" y="81.151">o</tspan><tspan x="112.190" y="81.151">r</tspan><tspan x="113.795" y="81.151">b</tspan><tspan x="116.030" y="81.151">e</tspan><tspan x="118.135" y="81.151">i</tspan></text>
+<text class="title" style="font-size:5.000px;letter-spacing:0"><tspan x="93.438" y="86.550">(</tspan><tspan x="94.927" y="86.550">F</tspan><tspan x="96.882" y="86.550">e</tspan><tspan x="98.987" y="86.550">s</tspan><tspan x="100.858" y="86.550">t</tspan><tspan x="102.398" y="86.550">p</tspan><tspan x="104.628" y="86.550">i</tspan><tspan x="105.773" y="86.550">r</tspan><tspan x="107.378" y="86.550">a</tspan><tspan x="109.423" y="86.550">t</tspan><tspan x="110.963" y="86.550">e</tspan><tspan x="113.068" y="86.550">n</tspan><tspan x="115.263" y="86.550">)</tspan></text>
+<rect x="132.75" y="37.50" width="55.50" height="55.50" rx="5.00" ry="5.00" fill="#f0a92e" />
+<rect x="138.75" y="43.50" width="43.50" height="43.50" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="176.13" cy="43.83" r="0.36" fill="#ffffff" opacity="0.85" />
+<circle cx="179.14" cy="90.25" r="0.63" fill="#ffffff" opacity="0.85" />
+<circle cx="181.65" cy="87.60" r="0.42" fill="#ffffff" opacity="0.85" />
+<circle cx="176.80" cy="90.35" r="0.39" fill="#ffd23f" opacity="0.85" />
+<circle cx="172.94" cy="89.35" r="0.40" fill="#ffffff" opacity="0.85" />
+<circle cx="136.19" cy="70.08" r="0.56" fill="#ffffff" opacity="0.85" />
+<circle cx="173.03" cy="43.39" r="0.55" fill="#ffd23f" opacity="0.85" />
+<circle cx="182.27" cy="39.88" r="0.50" fill="#ffd23f" opacity="0.85" />
+<circle cx="138.82" cy="71.10" r="0.73" fill="#ffffff" opacity="0.85" />
+<circle cx="137.15" cy="61.09" r="0.55" fill="#ffffff" opacity="0.85" />
+<circle cx="138.72" cy="54.63" r="0.46" fill="#ffffff" opacity="0.85" />
+<text class="artist" style="font-size:4.900px;letter-spacing:0"><tspan x="151.959" y="55.203">B</tspan><tspan x="155.172" y="55.203">R</tspan><tspan x="158.428" y="55.203">I</tspan><tspan x="160.249" y="55.203">N</tspan><tspan x="163.364" y="55.203">G</tspan><tspan x="166.567" y="55.203">S</tspan></text>
+<text x="160.5" y="70.87" text-anchor="middle" class="year">2007</text>
+<text class="title" style="font-size:5.000px;letter-spacing:0"><tspan x="148.500" y="81.151">R</tspan><tspan x="151.095" y="81.151">i</tspan><tspan x="152.240" y="81.151">e</tspan><tspan x="154.345" y="81.151">s</tspan><tspan x="156.215" y="81.151">e</tspan><tspan x="158.320" y="81.151">n</tspan><tspan x="160.515" y="81.151">k</tspan><tspan x="162.660" y="81.151">a</tspan><tspan x="164.705" y="81.151">m</tspan><tspan x="168.105" y="81.151">e</tspan><tspan x="170.210" y="81.151">l</tspan><tspan x="171.355" y="81.151">l</tspan></text>
+<rect x="21.75" y="93.00" width="55.50" height="55.50" rx="5.00" ry="5.00" fill="#2c8f86" />
+<rect x="27.75" y="99.00" width="43.50" height="43.50" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="33.39" cy="142.53" r="0.51" fill="#ffffff" opacity="0.85" />
+<circle cx="74.36" cy="109.21" r="0.74" fill="#ffd23f" opacity="0.85" />
+<circle cx="74.55" cy="136.38" r="0.76" fill="#ffffff" opacity="0.85" />
+<circle cx="26.35" cy="110.98" r="0.72" fill="#ffd23f" opacity="0.85" />
+<circle cx="25.64" cy="121.71" r="0.79" fill="#ffffff" opacity="0.85" />
+<circle cx="44.72" cy="95.89" r="0.48" fill="#ffffff" opacity="0.85" />
+<circle cx="27.84" cy="125.30" r="0.42" fill="#ffd23f" opacity="0.85" />
+<circle cx="26.28" cy="139.72" r="0.38" fill="#ffd23f" opacity="0.85" />
+<circle cx="41.26" cy="98.62" r="0.68" fill="#ffffff" opacity="0.85" />
+<circle cx="26.03" cy="136.31" r="0.57" fill="#ffd23f" opacity="0.85" />
+<circle cx="24.11" cy="131.93" r="0.78" fill="#ffd23f" opacity="0.85" />
+<text class="artist" style="font-size:4.900px;letter-spacing:0"><tspan x="40.066" y="110.703">P</tspan><tspan x="43.170" y="110.703">A</tspan><tspan x="46.207" y="110.703">V</tspan><tspan x="49.164" y="110.703">E</tspan><tspan x="51.711" y="110.703">I</tspan><tspan x="53.532" y="110.703">E</tspan><tspan x="56.078" y="110.703">R</tspan></text>
+<text x="49.5" y="126.37" text-anchor="middle" class="year">2007</text>
+<text class="title" style="font-size:5.000px;letter-spacing:0"><tspan x="31.647" y="136.650">S</tspan><tspan x="34.012" y="136.650">c</tspan><tspan x="36.067" y="136.650">h</tspan><tspan x="38.292" y="136.650">ö</tspan><tspan x="40.417" y="136.650">n</tspan><tspan x="42.612" y="136.650"> </tspan><tspan x="43.758" y="136.650">i</tspan><tspan x="44.903" y="136.650">s</tspan><tspan x="46.773" y="136.650">t</tspan><tspan x="48.312" y="136.650"> </tspan><tspan x="49.458" y="136.650">d</tspan><tspan x="51.668" y="136.650">a</tspan><tspan x="53.713" y="136.650">s</tspan><tspan x="55.583" y="136.650"> </tspan><tspan x="56.728" y="136.650">L</tspan><tspan x="58.713" y="136.650">e</tspan><tspan x="60.818" y="136.650">b</tspan><tspan x="63.053" y="136.650">e</tspan><tspan x="65.157" y="136.650">n</tspan></text>
+<rect x="77.25" y="93.00" width="55.50" height="55.50" rx="5.00" ry="5.00" fill="#d23f93" />
+<rect x="83.25" y="99.00" width="43.50" height="43.50" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="92.84" cy="142.49" r="0.35" fill="#ffffff" opacity="0.85" />
+<circle cx="102.08" cy="143.36" r="0.74" fill="#ffffff" opacity="0.85" />
+<circle cx="82.99" cy="98.03" r="0.56" fill="#ffffff" opacity="0.85" />
+<circle cx="113.37" cy="98.36" r="0.60" fill="#ffffff" opacity="0.85" />
+<circle cx="85.28" cy="145.42" r="0.81" fill="#ffffff" opacity="0.85" />
+<circle cx="81.19" cy="125.96" r="0.63" fill="#ffd23f" opacity="0.85" />
+<circle cx="79.53" cy="111.69" r="0.76" fill="#ffffff" opacity="0.85" />
+<circle cx="127.18" cy="135.09" r="0.78" fill="#ffffff" opacity="0.85" />
+<circle cx="116.61" cy="142.26" r="0.41" fill="#ffffff" opacity="0.85" />
+<circle cx="126.98" cy="116.97" r="0.71" fill="#ffffff" opacity="0.85" />
+<circle cx="105.47" cy="95.37" r="0.50" fill="#ffd23f" opacity="0.85" />
+<text class="artist" style="font-size:4.900px;letter-spacing:0"><tspan x="89.557" y="110.703">B</tspan><tspan x="92.769" y="110.703">L</tspan><tspan x="95.291" y="110.703">Ä</tspan><tspan x="98.327" y="110.703">C</tspan><tspan x="101.437" y="110.703">K</tspan><tspan x="104.542" y="110.703"> </tspan><tspan x="106.167" y="110.703">F</tspan><tspan x="108.649" y="110.703">Ö</tspan><tspan x="111.872" y="110.703">Ö</tspan><tspan x="115.094" y="110.703">S</tspan><tspan x="117.969" y="110.703">S</tspan></text>
+<text x="105.0" y="126.37" text-anchor="middle" class="year">2008</text>
+<text class="title" style="font-size:5.000px;letter-spacing:0"><tspan x="90.075" y="136.650">J</tspan><tspan x="91.580" y="136.650">o</tspan><tspan x="93.705" y="136.650">m</tspan><tspan x="97.105" y="136.650">m</tspan><tspan x="100.505" y="136.650">e</tspan><tspan x="102.610" y="136.650">r</tspan><tspan x="104.215" y="136.650"> </tspan><tspan x="105.360" y="136.650">n</tspan><tspan x="107.555" y="136.650">o</tspan><tspan x="109.680" y="136.650">h</tspan><tspan x="111.905" y="136.650"> </tspan><tspan x="113.050" y="136.650">H</tspan><tspan x="115.855" y="136.650">u</tspan><tspan x="118.055" y="136.650">s</tspan></text>
+<rect x="132.75" y="93.00" width="55.50" height="55.50" rx="5.00" ry="5.00" fill="#6b3fa0" />
+<rect x="138.75" y="99.00" width="43.50" height="43.50" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="146.72" cy="146.28" r="0.54" fill="#ffd23f" opacity="0.85" />
+<circle cx="141.68" cy="143.61" r="0.37" fill="#ffffff" opacity="0.85" />
+<circle cx="154.93" cy="95.56" r="0.50" fill="#ffd23f" opacity="0.85" />
+<circle cx="173.58" cy="144.97" r="0.64" fill="#ffffff" opacity="0.85" />
+<circle cx="135.00" cy="99.99" r="0.45" fill="#ffffff" opacity="0.85" />
+<circle cx="172.60" cy="143.34" r="0.47" fill="#ffd23f" opacity="0.85" />
+<circle cx="139.97" cy="145.48" r="0.48" fill="#ffffff" opacity="0.85" />
+<circle cx="136.51" cy="100.89" r="0.79" fill="#ffd23f" opacity="0.85" />
+<circle cx="155.84" cy="144.81" r="0.43" fill="#ffd23f" opacity="0.85" />
+<circle cx="163.00" cy="99.24" r="0.36" fill="#ffd23f" opacity="0.85" />
+<circle cx="145.49" cy="145.68" r="0.56" fill="#ffffff" opacity="0.85" />
+<text class="artist" style="font-size:4.900px;letter-spacing:0"><tspan x="151.959" y="110.703">B</tspan><tspan x="155.172" y="110.703">R</tspan><tspan x="158.428" y="110.703">I</tspan><tspan x="160.249" y="110.703">N</tspan><tspan x="163.364" y="110.703">G</tspan><tspan x="166.567" y="110.703">S</tspan></text>
+<text x="160.5" y="126.37" text-anchor="middle" class="year">2008</text>
+<text class="title" style="font-size:5.000px;letter-spacing:0"><tspan x="143.135" y="133.951">N</tspan><tspan x="145.775" y="133.951">u</tspan><tspan x="147.975" y="133.951">r</tspan><tspan x="149.580" y="133.951"> </tspan><tspan x="150.725" y="133.951">n</tspan><tspan x="152.920" y="133.951">i</tspan><tspan x="154.065" y="133.951">c</tspan><tspan x="156.120" y="133.951">h</tspan><tspan x="158.345" y="133.951">t</tspan><tspan x="159.885" y="133.951"> </tspan><tspan x="161.030" y="133.951">a</tspan><tspan x="163.075" y="133.951">u</tspan><tspan x="165.275" y="133.951">s</tspan><tspan x="167.145" y="133.951"> </tspan><tspan x="168.290" y="133.951">L</tspan><tspan x="170.275" y="133.951">i</tspan><tspan x="171.420" y="133.951">e</tspan><tspan x="173.525" y="133.951">b</tspan><tspan x="175.760" y="133.951">e</tspan></text>
+<text class="title" style="font-size:5.000px;letter-spacing:0"><tspan x="154.157" y="139.351">w</tspan><tspan x="157.097" y="139.351">e</tspan><tspan x="159.202" y="139.351">i</tspan><tspan x="160.347" y="139.351">n</tspan><tspan x="162.542" y="139.351">e</tspan><tspan x="164.647" y="139.351">n</tspan></text>
+<rect x="21.75" y="148.50" width="55.50" height="55.50" rx="5.00" ry="5.00" fill="#ec6a3a" />
+<rect x="27.75" y="154.50" width="43.50" height="43.50" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="27.91" cy="159.81" r="0.32" fill="#ffffff" opacity="0.85" />
+<circle cx="27.97" cy="194.37" r="0.49" fill="#ffffff" opacity="0.85" />
+<circle cx="41.28" cy="154.36" r="0.77" fill="#ffffff" opacity="0.85" />
+<circle cx="66.83" cy="151.08" r="0.46" fill="#ffd23f" opacity="0.85" />
+<circle cx="74.14" cy="158.67" r="0.53" fill="#ffffff" opacity="0.85" />
+<circle cx="51.85" cy="151.33" r="0.61" fill="#ffffff" opacity="0.85" />
+<circle cx="25.83" cy="191.83" r="0.38" fill="#ffffff" opacity="0.85" />
+<circle cx="73.21" cy="154.28" r="0.80" fill="#ffffff" opacity="0.85" />
+<circle cx="28.58" cy="151.75" r="0.46" fill="#ffffff" opacity="0.85" />
+<circle cx="25.82" cy="191.82" r="0.65" fill="#ffffff" opacity="0.85" />
+<circle cx="75.01" cy="175.47" r="0.38" fill="#ffffff" opacity="0.85" />
+<text class="artist" style="font-size:4.900px;letter-spacing:0"><tspan x="41.884" y="166.203">H</tspan><tspan x="45.224" y="166.203">A</tspan><tspan x="48.260" y="166.203">N</tspan><tspan x="51.375" y="166.203">A</tspan><tspan x="54.411" y="166.203">K</tspan></text>
+<text x="49.5" y="181.87" text-anchor="middle" class="year">2009</text>
+<text class="title" style="font-size:5.000px;letter-spacing:0"><tspan x="38.038" y="192.150">H</tspan><tspan x="40.843" y="192.150">a</tspan><tspan x="42.888" y="192.150">i</tspan><tspan x="44.033" y="192.150">f</tspan><tspan x="45.468" y="192.150">i</tspan><tspan x="46.613" y="192.150">s</tspan><tspan x="48.483" y="192.150">c</tspan><tspan x="50.538" y="192.150">h</tspan><tspan x="52.763" y="192.150">z</tspan><tspan x="54.498" y="192.150">a</tspan><tspan x="56.543" y="192.150">h</tspan><tspan x="58.768" y="192.150">n</tspan></text>
+<rect x="77.25" y="148.50" width="55.50" height="55.50" rx="5.00" ry="5.00" fill="#f0a92e" />
+<rect x="83.25" y="154.50" width="43.50" height="43.50" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="113.93" cy="154.01" r="0.73" fill="#ffffff" opacity="0.85" />
+<circle cx="106.71" cy="154.32" r="0.73" fill="#ffffff" opacity="0.85" />
+<circle cx="82.42" cy="159.94" r="0.80" fill="#ffffff" opacity="0.85" />
+<circle cx="83.39" cy="180.75" r="0.45" fill="#ffffff" opacity="0.85" />
+<circle cx="82.66" cy="178.21" r="0.81" fill="#ffffff" opacity="0.85" />
+<circle cx="91.98" cy="154.23" r="0.34" fill="#ffd23f" opacity="0.85" />
+<circle cx="127.02" cy="152.55" r="0.43" fill="#ffd23f" opacity="0.85" />
+<circle cx="129.76" cy="166.23" r="0.43" fill="#ffffff" opacity="0.85" />
+<circle cx="118.91" cy="154.30" r="0.48" fill="#ffffff" opacity="0.85" />
+<circle cx="100.96" cy="197.82" r="0.52" fill="#ffffff" opacity="0.85" />
+<circle cx="130.13" cy="171.48" r="0.55" fill="#ffffff" opacity="0.85" />
+<text class="artist" style="font-size:4.900px;letter-spacing:0"><tspan x="95.790" y="166.203">H</tspan><tspan x="99.130" y="166.203">Ö</tspan><tspan x="102.352" y="166.203">H</tspan><tspan x="105.692" y="166.203">N</tspan><tspan x="108.807" y="166.203">E</tspan><tspan x="111.353" y="166.203">R</tspan></text>
+<text x="105.0" y="181.87" text-anchor="middle" class="year">2009</text>
+<text class="title" style="font-size:5.000px;letter-spacing:0"><tspan x="88.922" y="192.150">H</tspan><tspan x="91.728" y="192.150">i</tspan><tspan x="92.873" y="192.150">m</tspan><tspan x="96.273" y="192.150">m</tspan><tspan x="99.673" y="192.150">e</tspan><tspan x="101.778" y="192.150">l</tspan><tspan x="102.923" y="192.150">h</tspan><tspan x="105.148" y="192.150">o</tspan><tspan x="107.273" y="192.150">c</tspan><tspan x="109.328" y="192.150">h</tspan><tspan x="111.553" y="192.150"> </tspan><tspan x="112.698" y="192.150">H</tspan><tspan x="115.503" y="192.150">i</tspan><tspan x="116.648" y="192.150">g</tspan><tspan x="118.853" y="192.150">h</tspan></text>
+<rect x="132.75" y="148.50" width="55.50" height="55.50" rx="5.00" ry="5.00" fill="#2c8f86" />
+<rect x="138.75" y="154.50" width="43.50" height="43.50" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="174.37" cy="199.47" r="0.51" fill="#ffffff" opacity="0.85" />
+<circle cx="152.29" cy="151.36" r="0.70" fill="#ffd23f" opacity="0.85" />
+<circle cx="149.48" cy="153.20" r="0.77" fill="#ffffff" opacity="0.85" />
+<circle cx="152.81" cy="199.61" r="0.81" fill="#ffffff" opacity="0.85" />
+<circle cx="162.91" cy="198.56" r="0.42" fill="#ffffff" opacity="0.85" />
+<circle cx="168.60" cy="199.70" r="0.34" fill="#ffffff" opacity="0.85" />
+<circle cx="183.28" cy="200.94" r="0.82" fill="#ffd23f" opacity="0.85" />
+<circle cx="141.41" cy="153.65" r="0.81" fill="#ffffff" opacity="0.85" />
+<circle cx="135.68" cy="199.41" r="0.82" fill="#ffd23f" opacity="0.85" />
+<circle cx="136.71" cy="190.75" r="0.35" fill="#ffffff" opacity="0.85" />
+<circle cx="183.77" cy="159.03" r="0.79" fill="#ffd23f" opacity="0.85" />
+<text class="artist" style="font-size:4.900px;letter-spacing:0"><tspan x="145.804" y="166.203">C</tspan><tspan x="148.914" y="166.203">Ö</tspan><tspan x="152.136" y="166.203">L</tspan><tspan x="154.658" y="166.203">L</tspan><tspan x="157.180" y="166.203">N</tspan><tspan x="160.294" y="166.203"> </tspan><tspan x="161.919" y="166.203">G</tspan><tspan x="165.122" y="166.203">I</tspan><tspan x="166.943" y="166.203">R</tspan><tspan x="170.200" y="166.203">L</tspan><tspan x="172.721" y="166.203">S</tspan></text>
+<text x="160.5" y="181.87" text-anchor="middle" class="year">2009</text>
+<text class="title" style="font-size:5.000px;letter-spacing:0"><tspan x="145.735" y="189.451">M</tspan><tspan x="149.035" y="189.451">i</tspan><tspan x="150.180" y="189.451">r</tspan><tspan x="151.785" y="189.451"> </tspan><tspan x="152.930" y="189.451">s</tspan><tspan x="154.800" y="189.451">i</tspan><tspan x="155.945" y="189.451">n</tspan><tspan x="158.140" y="189.451"> </tspan><tspan x="159.285" y="189.451">j</tspan><tspan x="160.435" y="189.451">u</tspan><tspan x="162.635" y="189.451">n</tspan><tspan x="164.830" y="189.451">g</tspan><tspan x="167.035" y="189.451">,</tspan><tspan x="167.970" y="189.451"> </tspan><tspan x="169.115" y="189.451">m</tspan><tspan x="172.515" y="189.451">i</tspan><tspan x="173.660" y="189.451">r</tspan></text>
+<text class="title" style="font-size:5.000px;letter-spacing:0"><tspan x="154.178" y="194.851">s</tspan><tspan x="156.048" y="194.851">i</tspan><tspan x="157.193" y="194.851">n</tspan><tspan x="159.388" y="194.851"> </tspan><tspan x="160.533" y="194.851">f</tspan><tspan x="161.968" y="194.851">r</tspan><tspan x="163.573" y="194.851">e</tspan><tspan x="165.678" y="194.851">i</tspan></text>
+<rect x="21.75" y="204.00" width="55.50" height="55.50" rx="5.00" ry="5.00" fill="#d23f93" />
+<rect x="27.75" y="210.00" width="43.50" height="43.50" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="73.54" cy="228.19" r="0.64" fill="#ffd23f" opacity="0.85" />
+<circle cx="70.41" cy="253.51" r="0.51" fill="#ffffff" opacity="0.85" />
+<circle cx="24.82" cy="241.67" r="0.46" fill="#ffffff" opacity="0.85" />
+<circle cx="69.02" cy="207.60" r="0.71" fill="#ffd23f" opacity="0.85" />
+<circle cx="37.35" cy="207.52" r="0.41" fill="#ffffff" opacity="0.85" />
+<circle cx="27.70" cy="228.22" r="0.68" fill="#ffffff" opacity="0.85" />
+<circle cx="43.67" cy="256.88" r="0.72" fill="#ffffff" opacity="0.85" />
+<circle cx="25.36" cy="210.93" r="0.63" fill="#ffffff" opacity="0.85" />
+<circle cx="35.29" cy="210.19" r="0.64" fill="#ffffff" opacity="0.85" />
+<circle cx="72.31" cy="235.17" r="0.68" fill="#ffffff" opacity="0.85" />
+<circle cx="25.25" cy="245.62" r="0.69" fill="#ffd23f" opacity="0.85" />
+<text class="artist" style="font-size:4.900px;letter-spacing:0"><tspan x="40.290" y="221.703">H</tspan><tspan x="43.630" y="221.703">Ö</tspan><tspan x="46.852" y="221.703">H</tspan><tspan x="50.192" y="221.703">N</tspan><tspan x="53.307" y="221.703">E</tspan><tspan x="55.853" y="221.703">R</tspan></text>
+<text x="49.5" y="237.37" text-anchor="middle" class="year">2009</text>
+<text class="title" style="font-size:5.000px;letter-spacing:0"><tspan x="30.210" y="247.650">S</tspan><tspan x="32.575" y="247.650">c</tspan><tspan x="34.630" y="247.650">h</tspan><tspan x="36.855" y="247.650">e</tspan><tspan x="38.960" y="247.650">n</tspan><tspan x="41.155" y="247.650">k</tspan><tspan x="43.300" y="247.650"> </tspan><tspan x="44.445" y="247.650">m</tspan><tspan x="47.845" y="247.650">i</tspan><tspan x="48.990" y="247.650">r</tspan><tspan x="50.595" y="247.650"> </tspan><tspan x="51.740" y="247.650">d</tspan><tspan x="53.950" y="247.650">e</tspan><tspan x="56.055" y="247.650">i</tspan><tspan x="57.200" y="247.650">n</tspan><tspan x="59.395" y="247.650"> </tspan><tspan x="60.540" y="247.650">H</tspan><tspan x="63.345" y="247.650">e</tspan><tspan x="65.450" y="247.650">r</tspan><tspan x="67.055" y="247.650">z</tspan></text>
+<rect x="77.25" y="204.00" width="55.50" height="55.50" rx="5.00" ry="5.00" fill="#6b3fa0" />
+<rect x="83.25" y="210.00" width="43.50" height="43.50" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="92.05" cy="255.26" r="0.41" fill="#ffffff" opacity="0.85" />
+<circle cx="80.26" cy="207.14" r="0.35" fill="#ffffff" opacity="0.85" />
+<circle cx="79.52" cy="243.61" r="0.40" fill="#ffffff" opacity="0.85" />
+<circle cx="79.51" cy="215.20" r="0.34" fill="#ffffff" opacity="0.85" />
+<circle cx="117.21" cy="208.74" r="0.34" fill="#ffffff" opacity="0.85" />
+<circle cx="108.37" cy="206.79" r="0.60" fill="#ffd23f" opacity="0.85" />
+<circle cx="127.91" cy="240.86" r="0.56" fill="#ffd23f" opacity="0.85" />
+<circle cx="100.08" cy="253.38" r="0.63" fill="#ffd23f" opacity="0.85" />
+<circle cx="81.80" cy="206.46" r="0.82" fill="#ffffff" opacity="0.85" />
+<circle cx="83.27" cy="237.36" r="0.55" fill="#ffd23f" opacity="0.85" />
+<circle cx="111.13" cy="254.57" r="0.53" fill="#ffffff" opacity="0.85" />
+<text class="artist" style="font-size:4.900px;letter-spacing:0"><tspan x="93.401" y="221.703">Q</tspan><tspan x="96.623" y="221.703">U</tspan><tspan x="99.855" y="221.703">E</tspan><tspan x="102.401" y="221.703">R</tspan><tspan x="105.658" y="221.703">B</tspan><tspan x="108.871" y="221.703">E</tspan><tspan x="111.417" y="221.703">A</tspan><tspan x="114.453" y="221.703">T</tspan></text>
+<text x="105.0" y="237.37" text-anchor="middle" class="year">2010</text>
+<text class="title" style="font-size:5.000px;letter-spacing:0"><tspan x="89.213" y="244.951">C</tspan><tspan x="91.788" y="244.951">o</tspan><tspan x="93.913" y="244.951">l</tspan><tspan x="95.058" y="244.951">o</tspan><tspan x="97.183" y="244.951">n</tspan><tspan x="99.377" y="244.951">i</tspan><tspan x="100.522" y="244.951">a</tspan><tspan x="102.567" y="244.951"> </tspan><tspan x="103.712" y="244.951">T</tspan><tspan x="105.777" y="244.951">r</tspan><tspan x="107.382" y="244.951">o</tspan><tspan x="109.507" y="244.951">p</tspan><tspan x="111.737" y="244.951">i</tspan><tspan x="112.882" y="244.951">c</tspan><tspan x="114.938" y="244.951">a</tspan><tspan x="116.983" y="244.951">l</tspan><tspan x="118.127" y="244.951"> </tspan><tspan x="119.272" y="244.951">-</tspan></text>
+<text class="title" style="font-size:5.000px;letter-spacing:0"><tspan x="95.903" y="250.351">R</tspan><tspan x="98.498" y="250.351">a</tspan><tspan x="100.543" y="250.351">d</tspan><tspan x="102.752" y="250.351">i</tspan><tspan x="103.897" y="250.351">o</tspan><tspan x="106.022" y="250.351"> </tspan><tspan x="107.167" y="250.351">E</tspan><tspan x="109.202" y="250.351">d</tspan><tspan x="111.412" y="250.351">i</tspan><tspan x="112.557" y="250.351">t</tspan></text>
+<rect x="132.75" y="204.00" width="55.50" height="55.50" rx="5.00" ry="5.00" fill="#ec6a3a" />
+<rect x="138.75" y="210.00" width="43.50" height="43.50" rx="3.0" ry="3.0" fill="#ffffff" />
+<circle cx="182.06" cy="245.28" r="0.33" fill="#ffffff" opacity="0.85" />
+<circle cx="163.94" cy="255.61" r="0.76" fill="#ffd23f" opacity="0.85" />
+<circle cx="136.68" cy="238.04" r="0.67" fill="#ffffff" opacity="0.85" />
+<circle cx="139.01" cy="226.36" r="0.58" fill="#ffffff" opacity="0.85" />
+<circle cx="148.90" cy="256.87" r="0.67" fill="#ffffff" opacity="0.85" />
+<circle cx="183.72" cy="210.91" r="0.71" fill="#ffffff" opacity="0.85" />
+<circle cx="138.39" cy="250.61" r="0.62" fill="#ffffff" opacity="0.85" />
+<circle cx="182.38" cy="232.93" r="0.67" fill="#ffffff" opacity="0.85" />
+<circle cx="177.14" cy="208.15" r="0.82" fill="#ffffff" opacity="0.85" />
+<circle cx="135.78" cy="219.02" r="0.75" fill="#ffffff" opacity="0.85" />
+<circle cx="160.89" cy="255.37" r="0.62" fill="#ffffff" opacity="0.85" />
+<text class="artist" style="font-size:4.900px;letter-spacing:0"><tspan x="151.959" y="221.703">B</tspan><tspan x="155.172" y="221.703">R</tspan><tspan x="158.428" y="221.703">I</tspan><tspan x="160.249" y="221.703">N</tspan><tspan x="163.364" y="221.703">G</tspan><tspan x="166.567" y="221.703">S</tspan></text>
+<text x="160.5" y="237.37" text-anchor="middle" class="year">2010</text>
+<text class="title" style="font-size:5.000px;letter-spacing:0"><tspan x="145.125" y="244.951">H</tspan><tspan x="147.930" y="244.951">a</tspan><tspan x="149.975" y="244.951">l</tspan><tspan x="151.120" y="244.951">l</tspan><tspan x="152.265" y="244.951">e</tspan><tspan x="154.370" y="244.951">l</tspan><tspan x="155.515" y="244.951">u</tspan><tspan x="157.715" y="244.951">j</tspan><tspan x="158.865" y="244.951">a</tspan><tspan x="160.910" y="244.951"> </tspan><tspan x="162.055" y="244.951">-</tspan><tspan x="163.570" y="244.951"> </tspan><tspan x="164.715" y="244.951">S</tspan><tspan x="167.080" y="244.951">i</tspan><tspan x="168.225" y="244.951">n</tspan><tspan x="170.420" y="244.951">g</tspan><tspan x="172.625" y="244.951">l</tspan><tspan x="173.770" y="244.951">e</tspan></text>
+<text class="title" style="font-size:5.000px;letter-spacing:0"><tspan x="153.715" y="250.351">V</tspan><tspan x="156.240" y="250.351">e</tspan><tspan x="158.345" y="250.351">r</tspan><tspan x="159.950" y="250.351">s</tspan><tspan x="161.820" y="250.351">i</tspan><tspan x="162.965" y="250.351">o</tspan><tspan x="165.090" y="250.351">n</tspan></text>
 </g>
 <g id="alignment">
-<line x1="16.50" y1="7.00" x2="24.50" y2="7.00" stroke="#888888" stroke-width="0.3" />
-<line x1="20.50" y1="3.00" x2="20.50" y2="11.00" stroke="#888888" stroke-width="0.3" />
-<line x1="185.50" y1="7.00" x2="193.50" y2="7.00" stroke="#888888" stroke-width="0.3" />
-<line x1="189.50" y1="3.00" x2="189.50" y2="11.00" stroke="#888888" stroke-width="0.3" />
-<line x1="16.50" y1="290.00" x2="24.50" y2="290.00" stroke="#888888" stroke-width="0.3" />
-<line x1="20.50" y1="286.00" x2="20.50" y2="294.00" stroke="#888888" stroke-width="0.3" />
-<line x1="185.50" y1="290.00" x2="193.50" y2="290.00" stroke="#888888" stroke-width="0.3" />
-<line x1="189.50" y1="286.00" x2="189.50" y2="294.00" stroke="#888888" stroke-width="0.3" />
+<line x1="18.75" y1="38.50" x2="26.75" y2="38.50" stroke="#888888" stroke-width="0.3" />
+<line x1="22.75" y1="34.50" x2="22.75" y2="42.50" stroke="#888888" stroke-width="0.3" />
+<line x1="183.25" y1="38.50" x2="191.25" y2="38.50" stroke="#888888" stroke-width="0.3" />
+<line x1="187.25" y1="34.50" x2="187.25" y2="42.50" stroke="#888888" stroke-width="0.3" />
+<line x1="18.75" y1="258.50" x2="26.75" y2="258.50" stroke="#888888" stroke-width="0.3" />
+<line x1="22.75" y1="254.50" x2="22.75" y2="262.50" stroke="#888888" stroke-width="0.3" />
+<line x1="183.25" y1="258.50" x2="191.25" y2="258.50" stroke="#888888" stroke-width="0.3" />
+<line x1="187.25" y1="254.50" x2="187.25" y2="262.50" stroke="#888888" stroke-width="0.3" />
+</g>
 </g>
 </svg>
